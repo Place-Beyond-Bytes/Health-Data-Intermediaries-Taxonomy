@@ -1,0 +1,10 @@
+firecrawl-py==1.0.0
+openai==1.56.2
+pandas>=2.1.0
+python-dotenv==1.0.0
+requests==2.31.0
+pydantic>=2.8.0
+pydantic-settings>=2.4.0
+click==8.1.7
+tenacity==8.2.3
+tqdm==4.66.1
