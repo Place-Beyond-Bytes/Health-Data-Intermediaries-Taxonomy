@@ -34,7 +34,7 @@ class HealthDataCrawler:
             '/stories/': {'limit': 3}
         }
     
-    def crawl_company_website(self, company_name: str, url: str) -> CrawlResult:
+    def crawl_company_website(self, company_name: str, url: str, country: str) -> CrawlResult:
         """Crawl a single company website with strict limits on blog/news content."""
         self.logger.info(f"Starting crawl for {company_name}: {url}")
         
@@ -102,6 +102,7 @@ class HealthDataCrawler:
                 company_name=company_name,
                 url=url,
                 success=True,
+                country=country,
                 pages_crawled=len(final_data),
                 total_content_length=total_content_length,
                 error_message=None
@@ -113,6 +114,7 @@ class HealthDataCrawler:
             return CrawlResult(
                 company_name=company_name,
                 url=url,
+                country=country,
                 success=False,
                 pages_crawled=0,
                 total_content_length=0,
@@ -129,6 +131,7 @@ class HealthDataCrawler:
             try:
                 company_name = company_info.get('company_name', company_info.get('name', 'Unknown'))
                 url = company_info.get('url', company_info.get('website', ''))
+                country = company_info.get('country')
                 
                 if not url:
                     self.logger.warning(f"No URL provided for {company_name}")
@@ -139,14 +142,15 @@ class HealthDataCrawler:
                     url = 'https://' + url
                 
                 # Crawl the company website
-                crawl_result, markdown_content = self.crawl_company_website(company_name, url)
+                crawl_result, markdown_content = self.crawl_company_website(company_name, url, country)
                 
                 # Create CompanyData object
                 company_data = CompanyData(
                     name=company_name,
                     url=url,
                     domain=extract_domain(url),
-                    raw_markdown=markdown_content
+                    raw_markdown=markdown_content,
+                    country=country
                 )
                 
                 results.append(company_data)
@@ -173,6 +177,7 @@ class HealthDataCrawler:
             csv_data.append({
                 'company_name': company_data.name,
                 'url': str(company_data.url),
+                'country': company_data.country or '',
                 'domain': company_data.domain,
                 'raw_markdown': company_data.raw_markdown or '',
                 'content_length': len(company_data.raw_markdown or '')

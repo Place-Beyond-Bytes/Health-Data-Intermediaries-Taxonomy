@@ -9,6 +9,7 @@ class CompanyData(BaseModel):
     
     name: str = Field(..., description="Company name")
     url: HttpUrl = Field(..., description="Company website URL")
+    country: str = Field(..., description="Country of operation or headquarters")
     domain: str = Field(..., description="Domain name extracted from URL")
     raw_markdown: Optional[str] = Field(None, description="Raw markdown content from crawling")
     slimmed_text: Optional[str] = Field(None, description="Text relevant to analysis fields")
@@ -85,6 +86,7 @@ class CrawlResult(BaseModel):
     
     company_name: str
     url: str
+    country: str
     success: bool
     pages_crawled: int = 0
     total_content_length: int = 0
