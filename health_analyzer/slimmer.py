@@ -203,6 +203,7 @@ Content to analyze:"""
                 result = {
                     'company_name': company_data.name,
                     'url': str(company_data.url),
+                    'country': company_data.country or '',
                     'domain': company_data.domain,
                     'original_length': len(company_data.raw_markdown or ""),
                     'slimmed_length': len(slimmed_text),
@@ -215,6 +216,7 @@ Content to analyze:"""
                 results.append({
                     'company_name': company_data.name,
                     'url': str(company_data.url),
+                    'country': company_data.country or '',
                     'domain': company_data.domain,
                     'original_length': len(company_data.raw_markdown or ""),
                     'slimmed_length': 0,
@@ -248,6 +250,7 @@ Content to analyze:"""
                 company_data = CompanyData(
                     name=row['company_name'],
                     url=row['url'],
+                    country=row.get('country', ''),
                     domain=row.get('domain', ''),
                     raw_markdown=row.get('raw_markdown', '')
                 )
@@ -348,6 +351,7 @@ if __name__ == "__main__":
                 company_data = CompanyData(
                     name=row['company_name'],
                     url=row['url'],
+                    country=row.get('country', ''),
                     domain=row.get('domain', ''),
                     raw_markdown=row.get('raw_markdown', '')
                 )

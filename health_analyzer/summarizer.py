@@ -306,6 +306,7 @@ Content to summarize:"""
                 result = {
                     'company_name': company_name,
                     'url': company.get('url', ''),
+                    'country': company.get('country', ''),
                     'domain': company.get('domain', ''),
                     'slimmed_length': len(slimmed_text),
                     'summarized_length': len(summarized_text),
@@ -322,6 +323,7 @@ Content to summarize:"""
                 results.append({
                     'company_name': company.get('company_name', 'Unknown'),
                     'url': company.get('url', ''),
+                    'country': company.get('country', ''),
                     'domain': company.get('domain', ''),
                     'slimmed_length': len(company.get('slimmed_text', '')),
                     'summarized_length': 0,

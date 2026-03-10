@@ -141,7 +141,8 @@ Now analyze this company's content:
             # Create AnalysisResult with validation
             return AnalysisResult(
                 company_name=data.get('company_name', company_name),
-                url=data.get('url', url),  # Use the URL from input data
+                url=url,  # Always use the original URL from the pipeline
+                country=data.get('country', 'Unknown'),
                 services_provided=data.get('services_provided', 'Unknown'),
                 data_types_handled=data.get('data_types_handled', 'Unknown'),
                 data_categories_handled=data.get('data_categories_handled', 'Unknown'),
@@ -172,6 +173,7 @@ Now analyze this company's content:
         return AnalysisResult(
             company_name=company_name,
             url=url,  # Include the URL in error results too
+            country="Unknown",
             services_provided=f"ERROR: {error_msg}",
             data_types_handled="Unknown",
             data_categories_handled="Unknown",

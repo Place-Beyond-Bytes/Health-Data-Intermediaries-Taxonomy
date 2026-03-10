@@ -24,6 +24,8 @@ class AnalysisResult(BaseModel):
     """Model for the final analysis results per company."""
     
     company_name: str = Field(..., description="Company name")
+    url: str = Field(..., description="Company website URL")
+    country: str = Field(default="Unknown", description="Country of operation or headquarters")
     services_provided: str = Field(default="Unknown", description="Core health data services")
     data_types_handled: str = Field(default="Unknown", description="Types of health data handled")
     data_categories_handled: str = Field(default="Unknown", description="Categories of data")
@@ -44,6 +46,8 @@ class AnalysisResult(BaseModel):
         """Get CSV headers for the analysis results."""
         return [
             "Company Name",
+            "URL",
+            "Country",
             "Services Provided", 
             "Data Types Handled",
             "Data Categories Handled",
@@ -64,6 +68,8 @@ class AnalysisResult(BaseModel):
         """Convert the analysis result to a CSV row."""
         return [
             self.company_name,
+            self.url,
+            self.country,
             self.services_provided,
             self.data_types_handled, 
             self.data_categories_handled,
