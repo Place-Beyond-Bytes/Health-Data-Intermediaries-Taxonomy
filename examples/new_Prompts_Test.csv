@@ -1,0 +1,663 @@
+AllesHealth,https://www.alleshealth.com/,alleshealth.com,26451,4187,"## AllesHealth Summary
+
+AllesHealth provides a next-gen, AI-powered EHR platform (AllesHealth Connect - AHC) with an integrated patient app, focused on improving clinical workflows and patient outcomes. They offer solutions for clinics, hospitals, and participate in initiatives like Program SUNITA (cervical cancer prevention in India) aiming to detect, protect, and connect millions of patients. 
+
+**Data Handling:** Collects personal & sensitive patient data (medical history, device info, location - with consent) for service provision, research (anonymized), and sharing with providers/third-party services (with consent). Data is HIPAA compliant & secured via encryption/access controls.
+
+**Transparency/Access:** Users have rights to access, correct, or delete their data. 
+
+**Monetization:** Not explicitly stated, likely subscription-based for premium AHC features.
+
+**Key Clients/Partners:** Broad range of healthcare professionals globally; sponsors for Program SUNITA.
+
+**Contact:** info@alleshealth.com, Telegram (@alleshealth), Office in Basel, Switzerland.
+
+
+
+**(Character Count: 1388)**
+
+AllesHealth delivers healthcare services focused on patient empowerment & data control. Core principles include transparency, security, and patient-centricity. 
+
+The company boasts a team with expertise in healthcare leadership, AI/ML, blockchain, clinical research, UX design, and software development. 
+
+They emphasize data ownership for patients, though specific data *types* handled aren’t detailed here. Monetization & key clients/partners aren’t mentioned in this segment.
+
+Contact info is not provided in this excerpt. Response time to inquiries is within 24 hours.
+
+
+
+(398 characters)
+
+AllesHealth is a HealthTech platform for patients, carers, and healthcare providers, digitizing health management & increasing brand visibility. It offers a digital companion for patients to track health, manage records, & receive reminders. Carers gain insights into patient wellbeing. 
+
+**Data Handled:** Medical records, health data from 200+ lab tests (hormonal, metabolic, cardiovascular, etc.), device/website access data (IP, OS), and potentially health-related data for tailored newsletters (with consent).
+
+**Transparency/Access:** Complete data usage transparency is promised. Users can access/manage records & control data consent. Privacy Policy available; contact: info@alleshealth.com.
+
+**Monetization:** Likely subscription-based (595 annual membership mentioned) with potential for data monetization for hospitals/clinics.
+
+**Clients/Partners:** Targets patients, carers, hospitals, and clinics. Partners with labs for testing (Aeonix).
+
+**Legal:** Governed by Swiss law (Basel Land). EULA outlines terms, termination, & limitations of liability. 
+
+**Contact:** info@alleshealth.com; AllesHealth GmbH, Apfhalterstrasse 7B, Muttenz 4132, Switzerland.
+
+
+
+(498 characters)
+
+This company utilizes cookies & Google Analytics to analyze website activity & improve user experience. Data collected includes IP addresses, used for reporting & usability enhancements. 
+
+Data retention is limited to necessary periods; automatically collected data is deleted immediately after use, & user-provided data upon request (e.g., newsletter unsubscription). 
+
+Data processing is based on consent, performance of services, or legitimate interests (website security/usability). Data transfers to countries outside the EEA are protected via Standard Data Protection Clauses. Users can manage cookie preferences & opt-out of Google Analytics tracking via browser settings & provided links.
+
+
+
+(398 characters)
+
+AllesHealth offers digital healthcare solutions including a comprehensive EHR system (AllesHealth Connect - AHC) for clinics & patient-facing apps for features like telehealth, EMR, invoicing, AI analysis, & personal health planning. AHC is FHIR-HL7 compliant. 
+
+Data handled includes patient records, biomarkers, & potentially telehealth communication data. 
+
+Transparency: GDPR compliant, offering Standard Data Protection Clauses upon request. 
+
+Monetization: Subscription-based with a 7-day refund policy if services are unused.
+
+Contact: info@alleshealth.com.
+
+
+
+(288 characters)",semantic,ollama,gemma3:27b,openai
+AlpyX,https://www.alpyx.fr/,alpyx.fr,4264,1273,"AlpyX designs & produces X-Ray crystal optics for analysis systems (spectrometry - WDXRF/EDXRF, diffractometry). These optics shape & monochromatize X-Ray beams to optimize detector information. Key parameters include 2D spacing, reflectivity, & wavelength resolution. AlpyX offers Johann & Johansson optics for beam focusing.
+
+**Contact:** contact@alpyx.fr, 354 voie Magellan, 73800 Sainte-Hélène-du-Lac, France. 
+
+**Note:** This content focuses on *components* for analysis, not direct health data handling, monetization, clients, or access methods.
+
+AlpyX SAS designs & manufactures high-precision X-Ray optics (channel cut, flat plates, 2D curved crystals, & zero background diffraction plates) optimized for analyzing systems. They offer modeling/optimization services & custom/standard optic production, focusing on crystal quality & lattice control. 
+
+**Data Handled:** Primarily crystal geometry & properties (Ge, Si, Quartz) for X-Ray analysis.
+
+**Monetization:** Sale of custom & standard X-Ray optics & design/modeling services.
+
+**Contact:** contact@alpyx.fr, +33 4 79 26 67 41, [https://www.alpyx.fr/products-1](https://www.alpyx.fr/products-1)
+
+**Address:** Bâtiment Cleanspace, 354 voie Magellan, 73800 Sainte-Hélène-du-Lac, FRANCE. SIRET: 811 719 681 00017.",semantic,ollama,gemma3:27b,openai
+Alto Health,https://www.altohealth.io/,altohealth.io,28674,5014,"## Alto Health Summary
+
+Alto Health offers an AI-powered automation platform for specialist medical practices, streamlining referral processing & patient preparation. It aims to reduce administrative workload (by 75%) & accelerate referral-to-treatment times (by 85%). 
+
+**Data Handling:** Processes referral data, clinical guidelines, & patient information (health metrics like heart rate, sleep, activity). Data is used for automated triage, scheduling, & care planning. 
+
+**Transparency & Access:** Users control evaluation rules via uploaded protocols; AI provides transparent, auditable reasoning. 
+
+**Monetization:** Platform aims to increase revenue & patient growth by improving operational efficiency.
+
+**Compliance:** GDPR-compliant, Cyber Essential certified, & certified as a medical device (EU/UK).
+
+**Access:** Book a demo: [https://calendar.app.google/RfcKsMaij34XjEyE6](https://calendar.app.google/RfcKsMaij34XjEyE6) or join the waitlist.
+
+Alto Health is a company registered in both the Republic of Ireland (753717) and the United Kingdom (NI724606). They are currently building a waitlist to prioritize access to their services; information collected includes name, email, company, and job title, alongside referral source. The provided text does not detail specific services, data types handled, monetization, clients, or access methods beyond the waitlist signup. Contact information is limited to the waitlist form.
+
+## Alto Health - Data Practices Summary
+
+**Services:** Alto Health offers a telemedicine platform providing convenient healthcare access.
+
+**Data Collected:** Collects name, email, address, phone number, date of birth, business name, financial details, website usage data (IP address, browsing activity), marketing preferences, and data from contact forms/surveys. *Does not* collect sensitive data (race, religion, health, etc.) or criminal conviction information.
+
+**Data Use:** Data is used for order processing, customer communication, contract fulfillment, marketing (with consent or legitimate interest), website personalization/monitoring, analytics, legal compliance, and business administration.
+
+**Transparency & Access:** Individuals can request access, correction, erasure, restriction, portability, or object to processing of their data. Contact: marita@altohealth.io.  Detailed privacy & cookie policies available at altohealth.io.
+
+**Monetization:** Not explicitly stated, but implied through processing financial details for purchases of goods/services.
+
+**Data Sharing:** Shares data with service providers (IT, legal, accounting), government bodies, market researchers, fraud prevention agencies, and potential business acquirers. 
+
+**International Transfers:** Transfers data outside the EEA with adequate safeguards (approved countries, Privacy Framework, or contracts).
+
+**Key Resources:** [https://www.dataprotection.ie/](https://www.dataprotection.ie/), [altohealth.io/cookies](altohealth.io/cookies)
+
+Alto Health offers personalized virtual healthcare & wellness plans leveraging data analytics & AI for proactive health management (weight loss, chronic disease, overall wellness). Services include mental health coaching, personalized fitness & nutrition plans, & emotional wellness support—available to individuals & corporate clients. 
+
+They utilize AI to predict health risks based on medical history & lifestyle. Pricing tiers: Basic ($99), Intermediate ($149), Advanced ($199). They streamline clinical operations via automation, improving data quality & reducing administrative burden. 
+
+**Contact:** email@example.com, (555) 555-5555. Offers free 30-minute consultations.
+
+
+
+(388 characters)
+
+Alto Health Ltd (Republic of Ireland, #753717, VAT #4266146EH) & Alto Health UK Ltd (NI724606) offer a telemedicine platform & health monitoring systems focused on proactive, holistic wellness. 
+
+**Services:** Comprehensive health screenings, nutrition/fitness plans, health tracking (wearables), virtual consultations (primary/mental care), & AI-powered health monitoring. They integrate mental & physical wellness, offering virtual therapy & mindfulness practices.
+
+**Data:** Real-time health metrics collected via wearables & patient consultations. 
+
+**Transparency/Access:** Privacy notice available at altohealth.io/privacy.
+
+**Partners:** Collaborations with leading wellness companies.
+
+**Contact:** marita@altohealth.io or via post at Dogpatch Labs, Dublin 1 or Ormeau Labs, Belfast. See altohealth.io for details.
+
+Alto Health provides personalized exercise and nutrition plans focused on holistic wellbeing (body & mind). 
+
+**Services:** Custom wellness programs.
+
+**Data:** (Not specified in this segment - no data handling details provided).
+
+**Transparency/Access:** Website provides general information.
+
+**Monetization:** (Not specified in this segment).
+
+**Clients/Partners:** (Not specified in this segment).
+
+**Contact:** https://www.altohealth.io; News/Blog: https://www.altohealth.io/news-and-blog/category/News
+
+
+
+(178 characters)",semantic,ollama,gemma3:27b,openai
+Anamnese,https://www.anamnese.care/,anamnese.care,77954,13525,"## Anamnèse Summary
+
+Anamnèse offers a modular e-health platform & software suite (Citana, Médana, Prévana) to digitize & coordinate patient pathways, focusing on prevention, care coordination, & telehealth. 
+
+**Key Features:** AI-powered platform, medical reasoning modeling, interoperability, & data analysis for improved efficiency & patient outcomes. Supports various use cases: chronic disease management (diabetes, pain), rehabilitation, mental health, preventative care, & territorial health organization. 
+
+**Data Handled:** Patient data including medical history, symptoms, test results, questionnaires, & care plans. Collects PROM/PREM data & offers statistical analysis.
+
+**Transparency/Access:** Platform facilitates data sharing between healthcare professionals (CPTS, hospitals, etc.) & patients.
+
+**Monetization:** Software licensing & potentially custom solution development.
+
+**Clients/Partners:** CHU Bordeaux, NEUROSTIM, various CPTS & healthcare organizations.
+
+**Contact:** Via website form (name, email, phone, organization, request details).
+
+
+
+**(Character Count: 998)**
+
+Citana/Anamnese/Prevana/Medana offers a SaaS platform digitizing healthcare pathways—from prevention (companies, schools) to city/hospital care—using AI & medical reasoning (est. 2017). 
+
+**Data Handled:** Patient pathways, multi-professional coordination, screening/diagnostic (BPCO, cystitis etc.), & preventive health data (vaccination, pre-diabetes). Supports secure tracking, reporting (CPAM), & shared scheduling. Offers specific tools for midwives (digital patient records).
+
+**Monetization:** SaaS, licensing/subscription models, partnerships, & project bids.
+
+**Clients:** Healthcare professionals, CPTS, MSP, hospitals, & organizations for preventative services. 
+
+**Access/Contact:** [https://www.citana.care](https://www.citana.care), [https://www.anamnese.care](https://www.anamnese.care), [https://www.prevana.care](https://www.prevana.care), demo requests available via website. Located in Paris.
+
+Citana is a platform for midwives offering a shared patient record, appointment scheduling, and telehealth capabilities. It handles patient data for prenatal & postnatal care, including medical history & consultation details. 
+
+**Services:** Appointment management, waitlist qualification, secure telehealth (video, chat, screen sharing), tele-expertise, and referral tools (DDI). It integrates with RPPS & ProSanté Connect, ensuring HDS compliance & interoperability with CPTS software. 
+
+**Data:** Patient medical history, consultation notes, appointment details.
+
+**Pricing:** Offers ""Basic"" (free) & ""Pro"" (€24.90/month) tiers.
+
+**Access/Transparency:** Patients access via web; midwives use platform/app. Notifications via email/SMS.
+
+**Clients/Partners:** Targets midwives & CPTS networks.
+
+**Contact:** Demo/Offers/Subscription: [https://www.anamnese.care/citana/profession/sage-femme-logicielcontact](https://www.anamnese.care/citana/profession/sage-femme-logicielcontact) & [https://www.anamnese.care/citana/profession/sage-femme-logicieloffres](https://www.anamnese.care/citana/profession/sage-femme-logicieloffres)
+
+
+
+(Character count: 1789)
+
+## Citana - Summary
+
+Citana is a comprehensive telehealth platform designed for CPTS, healthcare professionals (doctors, nurses, speech therapists), and patients. **Services** include secure teleconsultations, coordinated care via a shared platform, and patient demand management. 
+
+**Data handled** encompasses patient medical history, consultations, exam results, and anamnesis data collected via integrated questionnaires. Features include a virtual waiting room, interactive tools (screen/mouse sharing, whiteboard), secure messaging, and integrated billing/prescription access. 
+
+**Transparency/Access:**  Patients access via a no-download link; professionals utilize a web-based platform. Data is HDS-hosted, RPPS/ProSanté Connect compliant, ensuring security & interoperability.
+
+**Monetization:** Offers tiered subscriptions: *Basic* (free), *Pro* (€24.90/month) with varying features.
+
+**Clients/Partners:** CPTS, URPS, PPSO, Healphi, Hopi Medical, and a network of over 1000 doctors.
+
+**Contact:** [https://www.citana.care/contactez-nous](https://www.citana.care/contactez-nous) (multiple links for different roles).
+
+
+
+(Character count: 1487)
+
+## Anamnèse Summary:
+
+Anamnèse is a French e-health software platform established in 2017, focused on digitizing and improving healthcare. They serve various sectors including private practices, hospitals, corporate health, and research. 
+
+The company offers software solutions (details unspecified in this segment) and seeks partnerships with home healthcare providers, e-health solution publishers, and consultants. 
+
+**Contact:** Website provides a form for inquiries from healthcare professionals, potential partners, press, and investors. Form requests name, email, phone, organization, job title, and a detailed description of the request. 
+
+**Monetization:** Not detailed in this segment, implied through software sales & partnerships.
+
+
+
+(Character count: 824)
+
+Okay, this is a *lot* of information! You've provided a comprehensive overview of Anamnèse, a health-tech company. Here's a breakdown of the key takeaways, and how to approach understanding this information, geared towards a potential role (likely Product Owner, Business Analyst, or similar) where you'd need to synthesize this for decision-making.  I'll also highlight what's *most* important.
+
+**I. Core Business & Value Proposition**
+
+*   **What they do:** Anamnèse develops SaaS solutions to digitize patient journeys and improve healthcare. They focus on three areas: hospital, city (local healthcare), and preventative medicine.
+*   **Key Products/Services:**
+    *   **CITANA:**  A digital platform for coordinating healthcare professionals and patients. Features include shared agendas, SAS interfacing, secure messaging, patient records, intervention requests, and digital protocols.  This seems to be the *core* product.
+    *   **AI-powered tools:**  Diagnostic support, risk profiling, and personalized recommendations.
+    *   **Remote Patient Monitoring:**  Chronic disease management, pre/post-operative care.
+    *   **Teleconsultation:** Virtual doctor visits.
+*   **Target Customers:**
+    *   **Healthcare Professionals:** Doctors, hospitals, specialists.
+    *   **Patients:** Individuals seeking better healthcare management.
+    *   **MSP/CPTS:** (Maisons de Santé Pluriprofessionnelles / Communautés Professionnelles de Santé) - These are collaborative healthcare structures in France.  A key focus area.
+*   **Value Proposition:** Improved coordination of care, better patient engagement, data-driven insights for healthcare professionals, and streamlined workflows.
+
+**II. Technical & Data Considerations**
+
+*   **Data Security & Compliance:**  Strong emphasis on data privacy and security.  They use a Niwanet-hosted solution, which is HDS (Hébergeur de Données de Santé) certified – a critical requirement for handling health data in France.
+*   **Data Collection:** They collect a wide range of patient data, including personal information, health history, and lifestyle details.
+*   **Data Usage:** Data is used for creating patient records, providing personalized recommendations, and supporting diagnostic tools.
+*   **AI/ML:**  They leverage AI for diagnostic support, risk profiling, and personalized recommendations.
+*   **Integration:**  Integration with SAS (likely a French healthcare data exchange system) is mentioned, indicating interoperability is a priority.
+
+**III. Business & Legal Aspects**
+
+*   **Company Structure:** SAS (Société par Actions Simplifiée) – a common type of French company.
+*   **Legal Compliance:**  They adhere to French data privacy laws (Loi Informatique et Libertés) and regulations related to health data.
+*   **Terms of Service & Privacy Policy:**  They have established terms of service and a privacy policy to govern data collection and usage.
+*   **Data Sharing:**  Data is not sold or rented to third parties.  Sharing is limited to legal requirements and anonymized data for statistical purposes.
+
+
+
+**IV. Key Takeaways & Prioritization (What's Most Important)**
+
+1.  **CITANA is the Core Product:**  Focus your understanding here.  What are its features?  How does it solve problems for healthcare professionals and patients?  What is the user experience like?
+2.  **Data Security & Compliance are Paramount:**  HDS certification is *critical*.  Any new feature or product must prioritize data privacy and security.
+3.  **Interoperability is Important:**  Integration with SAS and other healthcare systems is a key differentiator.
+4.  **MSP/CPTS Focus:**  Understanding the needs of these collaborative healthcare structures is crucial.  They are a key target market.
+5.  **AI/ML Potential:**  The use of AI/ML is a growing area, but it must be implemented responsibly and ethically.
+
+**V.  How to Use This Information (For a Role Like Product Owner/BA)**
+
+*   **User Story Creation:**  Use the information to create user...
+
+Anamnèse allows users to request data deletion. Data transferred to healthcare professionals with patient consent is retained for 10-20 years (depending on the professional’s setting - private practice vs. public/private establishment). Unauthorised data will be deleted within three days of request. Users can request full data restitution if not already transferred to a physician with consent, ensuring data portability & control.
+
+Okay, this is a *lot* of information! It's a mix of marketing materials for several products from Anamnèse: Medana, Citana (focused on telehealth), and general descriptions of their capabilities.  Here's a breakdown of the key takeaways, organized for clarity, and then a summary of the ideal candidate profile based on the information provided.
+
+**I. Core Business: Anamnèse - What They Do**
+
+Anamnèse is a healthcare technology company focused on **extending the medical act** – improving care *before, during, and after* consultations.  They achieve this through:
+
+*   **Patient Interviewing/Data Collection:**  Their core technology involves interviewing patients *before* appointments (via smartphone or caregiver's device) to gather structured medical history, symptoms, and relevant information. This data is standardized (ICD-10, MOS-NOS) for interoperability.
+*   **Workflow Optimization:**  They aim to streamline healthcare workflows by automating data collection, prioritizing patients, directing them to the appropriate specialists, and providing decision support to clinicians.
+*   **Telehealth Integration:**  They offer robust telehealth capabilities (Citana) including video consultations, remote monitoring, and integration with connected medical devices.
+*   **Data Standardization & Research Support:**  Their platform facilitates research by collecting structured data, making it easier to analyze and share.
+
+**II. Key Products & Features**
+
+*   **Medana:**  This appears to be their flagship platform, a comprehensive solution for hospitals and clinics. It integrates with existing systems and offers modules for:
+    *   **Urgences (Emergency):**  Patient admission, triage, diagnosis support, and discharge planning.
+    *   **Anesthésie (Anesthesiology):**  Pre-operative assessment, patient regulation, and workflow optimization.
+    *   **Specialty-Specific Modules:**  They offer tailored solutions for various medical specialties.
+*   **Citana:**  A telehealth platform focused on:
+    *   **Video Consultations:**  Secure and feature-rich video conferencing.
+    *   **Remote Monitoring:**  Tracking patient health data remotely.
+    *   **Connected Devices:**  Integration with medical devices (e.g., blood pressure monitors, scales).
+    *   **Tele-orthophonie:** Specific features for speech therapy.
+*   **Common Features Across Products:**
+    *   **Patient Prioritization & Routing:** Directing patients to the right care.
+    *   **Automated Data Collection:**  Using pre-consultation interviews.
+    *   **Decision Support:** Providing clinicians with relevant information.
+    *   **Interoperability:**  Integrating with existing hospital systems.
+    *   **Secure Messaging:**  Facilitating communication between healthcare providers and patients.
+
+
+
+**III. Target Customers**
+
+*   **Hospitals:**  Large hospital systems, including military hospitals (SSA), university hospitals (CHU Bordeaux, Hospices Civils de Lyon), and private hospitals (Groupe hospitalier Paris Saint Joseph).
+*   **Clinics & Specialty Practices:**  Anesthesiology, emergency medicine, and other specialties.
+*   **Healthcare Providers:**  Doctors, nurses, and other healthcare professionals.
+*   **Researchers:**  Those involved in clinical research.
+
+**IV. Ideal Candidate Profile (Based on the Information)**
+
+Given the extensive product offerings and target customers, here's a breakdown of the types of roles Anamnèse likely hires for:
+
+*   **Software Engineers:**  Full-stack, front-end, back-end, mobile developers.  Experience with healthcare data standards (HL7, FHIR, DICOM) would be a plus.
+*   **Data Scientists/Machine Learning Engineers:**  Developing algorithms for patient prioritization, diagnosis support, and predictive analytics.
+*   **Product Managers:**  Defining and launching new features and products.
+*   **UX/UI Designers:**  Creating user-friendly interfaces for healthcare professionals and patients.
+*   **Sales & Marketing Professionals:**  Targeting h...",semantic,ollama,gemma3:27b,openai
+Apenio,https://www.apenio.de/,apenio.de,77499,11750,"## apenio Summary (under 2000 characters)
+
+apenio offers a digital patient documentation system for hospitals, streamlining workflows & enhancing care. It supports diverse user groups (nursing, physicians, therapists) with customizable modules & integrates with existing KIS via SSO. 
+
+**Data:** Captures comprehensive patient data (anamnesis, interventions, medications) for interdisciplinary access. Supports structured electronic documentation & digital medication management.
+
+**Services:** Includes AI-powered physician letter generation, speech recognition/control, & KHZG (hospital future act) compliance solutions. Offers tools for digital admission/discharge, clinical decision support, & automated processes.
+
+**Transparency/Access:** Data accessible to authorized personnel with real-time updates.
+
+**Monetization:** Software as a service (SaaS).
+
+**Clients/Partners:** Serving hospitals (examples: Eichsfeld Klinikum, Klinikum Bremen-Mitte, GENO).
+
+**Contact:**
+vertrieb@apenio.de
+Tel: +49 (0)421 365 122 30
+https://www.apenio.de/kontakt.html
+
+ཆོས་ལུགས་དང་འཇིག་རྟེན་གྱི་དོན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་ཞིག་ལ་བརྩི་བཞིན་པའི་གློག་ཕྲིན་གྱི་འདི་འདྲ་བ་...
+
+## apenio Summary:
+
+apenio offers semantic data preparation & a terminology server to enhance KIS/PDMS (hospital information/documentation) systems with AI. They transform unstructured medical data (text, PDFs) into structured, machine-readable formats. 
+
+**Services:** Data hub integration (doctor’s notes, imaging, lab results), AI-powered report generation & risk assessment, data flow coordination. They *integrate* with existing systems, rather than compete.
+
+**Data:** Handles diverse medical data – clinical notes, images, lab values, medication records.
+
+**Clients:** KIS/PDMS providers & specialists; hospitals seeking improved data integration & AI capabilities.
+
+**Transparency/Access:** Offers full-service integration or a terminology server.
+
+**Contact:** [https://www.apenio.de/kontakt.html](https://www.apenio.de/kontakt.html) or felix.dorn@apenio.de / +49 (0) 421 365 122 92.
+
+
+
+(Character count: 997)
+
+## 10xD / atacama - Event Summary
+
+This segment details presentations from an event hosted/featuring 10xD and atacama. Key topics include: **interoperability & platform visions** for connected healthcare data exchange; **AI applications** (diagnosis assistance, automated medical reports); **digital speech recognition** in emergency settings; and **intelligent data management** for improved hospital workflow (“Station Process 4.0”). 
+
+Presenters represent companies like **CGM Clinical Europe, apenio, atacama blooms, dianovi, Corti, and ZeQ**, alongside hospital leadership (Eichsfeld Klinikum, Universitätsklinikum Essen). The focus is on leveraging technology & data for improved clinical processes & patient care. No specific data types, monetization, or client details are provided in this excerpt.
+
+## apenio & DigiCare Summit Summary
+
+**apenio** offers digital healthcare solutions focused on nursing documentation, care planning, and patient data management. Key modules include PAL, NFR, and therapy unit-based systems. They are developing an AI-Hub (datenschutzkonform, self-hosted) for intelligent assistance in nursing, exploring LLM & GPT applications. User feedback drives development via surveys & direct engagement.
+
+**DigiCare Summit** showcased a range of partner companies offering solutions in areas like: medical communication (AMC), IT consulting (codecentric), AI-powered diagnostics (Corti AI, dianovi), document management (d.velop), patient portals (m.Doc), consulting (Oberender, ZEQ), and medical devices (Welch Allyn, HUAWEI). 
+
+**Contact:** vertrieb@apenio.de, +49 (0) 421 365 122 30. Links provided for Datenschutz, Kontakt, & Impressum. Regular webinars are offered for product demonstrations.
+
+
+
+**(Character count: 998)**
+
+## apenio - Summary
+
+apenio offers digital care planning & documentation solutions specifically for nursing schools, based on its established hospital & rehabilitation facility platforms. The nursing school version includes all modules from its other offerings, differing primarily in the scope of integrated nursing terminology & process workflows. 
+
+**Contact:** Felix Dorn, Director Sales & Business Development - felix.dorn@apenio.de, +49 (0) 421 365 122 92.
+
+**Data Handled:** (Implied) Patient care plans, documentation data, nursing terminology.
+
+**Monetization:** (Implied) Software licensing/subscription for educational institutions.
+
+## apenio Summary (Character Count: 1988)
+
+apenio offers comprehensive digital healthcare documentation solutions, particularly for nursing homes, hospitals & rehab facilities. Core features include documentation aligned with the “Strukturmodell” & SIS, a complete nursing process workflow (assessment, planning, evaluation), & standardized anamnesis/wound documentation. 
+
+**Data & Features:**  apenio utilizes a knowledge base of 3600+ care phenomena, causes & interventions, based on ICNP & WHO guidelines. It supports medication management with AMTS integration, a visual medical-nursing curve, & automated PPR classification.  
+
+**Transparency & Access:** Cloud-based access via web browser; free access for nursing schools (limited stations/users). 
+
+**Monetization:** Free access for schools; paid training/consulting for implementation & digital documentation topics.  apenio ScriptAI automates physician letter generation.
+
+**Key Contacts:**
+* Lekisha Borrek (Office Manager): lekisha.borrek@apenio.de, +49 421 365 122 42
+* Felix Dorn (Sales/Business Development): felix.dorn@apenio.de, +49 421 365 122 92
+
+**Resources:** [https://www.apenio.de/kontakt.html](https://www.apenio.de/kontakt.html) (contact), data protection & legal info available on website.
+
+## apenio - Summary
+
+apenio is a web-based clinical documentation software for hospitals, supporting nursing & medical teams with patient care. It offers a complete solution including digital patient records, medication management, wound care, & care planning. 
+
+**Data & Services:** The system handles patient demographics, vital signs, medication lists, wound images/data, care plans, assessments (Braden, Norton), PKMS/OPS data, & detailed nursing/medical documentation. It supports specialized documentation for geriatrics, palliative care, pediatrics, & intensive care. 
+
+**Transparency & Access:** Accessible via web browser & mobile devices (tablets, smartphones), apenio integrates with existing KIS systems (Orbis, ClinicCentre, CGM, iMedOne etc.) via HL7/IHE, Webservices, REST & FHIR, offering Single Sign-On.
+
+**Monetization:** Not explicitly stated, but implied as a software license/subscription for hospitals.
+
+**Key Clients:** Leopoldina-Krankenhaus Schweinfurt, Augusta Hospital Anholt, EMCO-Privatklinik, Klinikum i.d. Pfeifferschen Stiftungen.
+
+**Contact:** Felix Dorn, felix.dorn@apenio.de, +49 (0) 421 365 122 92. [https://www.apenio.de/kontakt.html](https://www.apenio.de/kontakt.html) 
+
+The system utilizes AI (semantic networks, machine learning) for decision support & offers extensive reporting/analytics (via atacama blooms GmbH). It aims to reduce administrative burden, improve care quality, & optimize resource allocation.
+
+## apenio Summary:
+
+apenio develops a nursing classification system & software solutions rooted in research from the University of Bremen & IPP Institute for Public Health. Their system focuses on enabling efficient nursing support & secondary data use within intelligent software. 
+
+**Key Features:** Nursing classification accessible via software & the apenio NKS knowledge server for integration by other software vendors. Registered as a standard in the Gematik VESTA interoperability directory. A wiki is under development.
+
+**Contact:** Felix Dorn, Director Sales Business Development, felix.dorn@apenio.de, +49 (0) 421 365 122 92.
+
+## apenio Summary:
+
+apenio offers cloud-based software & a standardized nursing data classification system (integrated into the software) for use in education & research. It’s freely available to universities & colleges – no installation needed, accessible via web browser. 
+
+**Key Activities:** Collaborative research projects with numerous universities (UMIT Hall/Tirol, Göttingen, Münster etc.) including “ZIEL” (AI-driven healing – funded by BMBF) & “DiViFaG” (digital learning in healthcare - BMBF funded). 
+
+**Data Focus:** Standardized nursing data, covering the entire care process, derived from routine documentation in hospitals & care facilities.
+
+**Monetization:** Free access for educational institutions. Revenue generated through training/lectures (travel costs + reduced rates) & potentially data access for research (not explicitly stated).
+
+**Contact:** Felix Dorn, Director Sales & Business Development, +49 (0) 421 365 122 92, felix.dorn@apenio.de.",semantic,ollama,gemma3:27b,openai
+Honic,https://honic.eu/en,honic.eu,31670,4924,"Honic provides a health data ecosystem linking EHR, lab, & mortality data for research, including AI applications. They normalize data to FHIR, ensuring quality & secure access via analysis environments or statistical reports/dashboards. 
+
+**Data:** Linkable, anonymized real-world data (RWD) from various providers (labs, GPs, specialists) – near-time data.
+
+**Access:** Secure analysis environment, anonymized data packages, dashboards & statistics.
+
+**Monetization:** Enables research; data providers participate when their data is used.
+
+**Partners:** Seeking data providers to join their ecosystem. 
+
+**Transparency/Control:** Data providers retain control & transparency.
+
+**Contact:** https://honic.eu/en/contact-0
+
+Honic (Health Data Technologies GmbH) offers a GDPR-compliant data platform enabling secondary use of health data while ensuring data quality & transformation. They focus on improving detection of chronic kidney disease & offer a Post-COVID monitoring prototype. 
+
+Clients retain full data control & define usage purposes, with a commitment to serving the common good (developed with patient organizations). 
+
+**Key Contacts:** Nora Sagel (CPO, MD), Dr. Jan Müller (Data Provider Manager).
+
+**Partners:** Stackit, Bundesdruckerei, secunet, medatixx, GWQ, BIH, BMC, Flying Health.
+
+**Contact:** Via website: [https://honic.eu/en/contact-0](https://honic.eu/en/contact-0)
+
+## Honic - Company Summary
+
+**Honic (Health Data Technologies GmbH)** is a Germany-based health data company offering GDPR-compliant, near-time Real-World Data (RWD) for research purposes. Located in Neckarsulm, they provide access to data from various sources including outpatient care (2.5M patients), labs (150K results/day), hospitals (0.5M DRG cases), claims (8M patients), direct contracts (1M patients), and mortality data (95% coverage).
+
+**Data & Services:** Honic offers cleaned, standardized, and linkable data via a pseudonymized token system. Data is accessible within a secure, German-hosted platform, with no data leaving Honic's environment. They focus on medical research and maintain strict data privacy through pseudonymization, external trust centers (Bundesdruckerei), and an external compliance board.
+
+**Transparency & Access:** Data is pseudonymized before access is granted to researchers, with anonymization following the Five Saves framework.  Access is provided within Honic's secure analytics environment.
+
+**Monetization:**  The model appears to be based on providing data access to research organizations.
+
+**Key Partners:** Bundesdruckerei, secunet, medatixx, GWQ, BIH, BMC, Flying Health, STACKIT.
+
+**Contact:** info@honic.eu, +49 (0)7132 89 986-0, [https://honic.eu](https://honic.eu)
+
+## Honic - Company Summary
+
+**Honic** is a health data platform providing research data access & analytics. They receive near-time data directly from healthcare providers, maintaining data control via a compliance architecture co-developed with data privacy authorities. 
+
+**Data & Services:** Honic processes pseudonymized health data (diagnostics, lab results, demographics) for statistical analysis & scientific research. They offer access to data via a secure platform, providing anonymized datasets & analytical tools. Specific use cases include chronic kidney disease & post-COVID monitoring, offering live dashboards & cohort statistics. They transform data into FHIR Common Data Model.
+
+**Transparency & Access:** Researchers access data through a 6-step process including cohort definition, feasibility checks & compliance reviews. Data is anonymized before access.
+
+**Monetization:** Honic serves pharma research clients & federal ministries, offering data access & analytical solutions.
+
+**Contact:** info@honic.eu, datenschutz@honic.eu, https://honic.eu/en/contact-0.
+
+**Key Personnel:** Nora Sagel (CPO Managing Director), Philipp Hessenberger (VP Growth), Dr. Jan Müller (Data Provider Manager).
+
+This company provides consulting services to governmental & healthcare organizations (OECD, German government, local authorities, national institutions, foundations) focusing on health data utilization, data privacy, and digital health/tech implementation. Key personnel include Founder/CEO Dr. Henrik Matthies, Founder/CTO Ralf Schramm, and CPO/Managing Director Nora Sagel. No specific data types, monetization, clients beyond those listed, or access methods are detailed in this segment. 
+
+(178 characters)
+
+## honic.eu - Team & Contact Summary
+
+honic.eu is a health-focused company with a team spanning Data Science, Data Engineering, Development, Legal/Compliance, Finance/Operations, and Customer Success. Key personnel include founders Jörg F. Debatin, Ralf König, and Denitza Larsen. 
+
+The company offers expertise in data-driven solutions for the healthcare sector, though specific services aren’t detailed in this segment. 
+
+**Contact:** info@honic.eu or via https://honic.eu/en/contact-0.",semantic,ollama,gemma3:27b,openai
+K2 Medical Systems,https://www.k2ms.com/,k2ms.com,25888,4310,"K2 Medical Systems provides digital maternity solutions – K2 Athena (EHR/ePHR) & K2 INFANT-Guardian – to enhance safety & efficiency across the pregnancy journey. 
+
+**Data:** Systems capture comprehensive data incl. self-referrals, risk assessments, fetal growth, & complete intrapartum/antenatal/postnatal care. Data is used for clinical decision support, risk stratification & reporting (incl. MSDS). 
+
+**Transparency/Access:** *My Pregnancy Notes* provides patients with access to their records. Offline access is available. Integrates with NHS Digital, PAS, PDS, & other hospital systems via HL7/FHIR.
+
+**Monetization:** Not specified in text.
+
+**Clients/Partners:** NHS services (implied).
+
+**Contact:** Not specified in text.
+
+
+
+(288 characters)
+
+K2MS offers comprehensive implementation & support services including project management, solution architecture, data migration & training. 
+
+Their core product is the K2 Perinatal Training Programme (PTP), an online e-learning tool for fetal monitoring & maternity crisis management, offering certification & competency assessment. The PTP includes features like CTG image upload & a Training Simulator v3 with case review & feedback.
+
+The K2 Athena system prioritizes data integrity & audit trails, specifically addressing concerns around clinical record inaccuracies & overwritten records as highlighted in NHS patient safety notices. 
+
+Contact: https://www.k2ms.com/contact
+
+K2 Medical Systems offers digital solutions for maternity care, including **Athena** (paperless medico-legal record), **INFANT-Guardian**, **Hampton** (remote monitoring of BP, urine protein, glucose), **My Pregnancy Notes**, & **Perinatal Training Programme (PTP)**. 
+
+**Data:** Systems track pregnancy data, linking minimal patient info (address, GP) with detailed clinical/social data, maintaining a history of updates. Data is linked to pregnancies, with unique & multiple instances stored.
+
+**Access/Transparency:** Systems aim for comprehensive record-keeping for retrospective review of clinical decisions.
+
+**Monetization:** Products sold to hospitals & maternity services.
+
+**Clients/Partners:** Ministry of National Guard Health Affairs (KSA), PRAIO (South Africa), K2 Australia, T2 Experts (UAE/MENA).
+
+**Contact:** sales@k2ms.com, support@k2ms.com, ptpsupport@k2ms.com, +44 (0)1752 397800, The Apex, Derriford Business Park, Plymouth PL6 5FL.
+
+
+
+(388 characters)
+
+K2 Medical Systems offers a paperless, end-to-end Maternity Information System designed to improve clinical decision-making & support environmental goals. Services include project management, implementation, training, quality systems & support. 
+
+**Data Handling:** Collects comments & associated data (IP address, browser info) for spam detection; may use anonymized email hashes via Gravatar. Website visitors uploading images should avoid embedded location data. Collects IP address, OS & browser type via cookies (Google Analytics) for statistical reporting.
+
+**Transparency/Access:** Provides a privacy policy (http://www.k2ms.com). Google Analytics usage allows opting out of tracking (https://web.archive.org/web/20230401002129/https://tools.google.com/dlpage/gaoptout).
+
+**Solutions:** K2 Athena, K2 Fetal Wellbeing Assessment, K2 INFANT-Guardian, K2 Hampton, K2 My Pregnancy Notes, K2 Perinatal Training Programme.
+
+**Contact:** https://www.k2ms.com/contact
+
+K2 Medical Systems (K2MS) offers the K2 Perinatal Training Programme (PTP), an online platform educating healthcare professionals on fetal monitoring. The program standardizes interpretation of fetal heart traces, improving consistency & collaboration across disciplines (obstetricians, midwives, nurses). 6 hospitals within the Ministry of National Guard Health Affairs (MNGHA) in KSA (including King Abdulaziz Medical City, Jeddah & Women’s Health Hospital, Riyadh) have implemented K2 PTP, training over 1000 professionals. 
+
+K2MS also offers K2 Athena, a system focused on interoperability with hospital systems (Cerner, EPIC) for data exchange – demographics, ADT, baby registration, radiology/pathology results, & alerts. 
+
+**Contact:** k2msuae@yahoo.com or https://www.k2ms.com/k2-perinatal-training-programme for PTP info; https://web.archive.org/web/20230202145901/https://www.k2ms.com/athena/ for Athena.
+
+
+
+(498 characters)",semantic,ollama,gemma3:27b,openai
+Meierhofer,https://www.meierhofer.com/,meierhofer.com,18,610,"Meierhofer provides data solutions focused on healthcare claims and encounter data, specializing in risk adjustment, quality measurement, and value-based care analytics. They offer data aggregation, normalization, and enrichment services, handling UB04, 837, and other standard claim formats. Meierhofer emphasizes data quality and compliance, supporting HEDIS, Star Ratings, and CMS Hierarchical Condition Categories (HCC). Their services are utilized by health plans, provider groups, and accountable care organizations. Contact information, including address and phone number, is available on their website.",semantic,ollama,gemma3:27b,openai
+Omda (OSL: OMDA),https://omda.com/,omda.com,94899,10142,"Okay, here's a breakdown of the services offered by Omda, categorized and summarized from the provided text.  I've focused on extracting the core offerings and their key features.
+
+**I. Emergency Services (Omda Readiness, Incident, Response, Performance)**
+
+*   **Omda Readiness:**  Focuses on *proactive* emergency preparedness.
+    *   **Key Features:**  Simulation software for resource planning, ""what-if"" scenario modeling, real-time resource management, predictive analytics, and long-term strategic planning.  Includes a ""Look Ahead"" view for anticipating incidents.
+*   **Omda Incident:**  Provides systems for managing *active* emergency incidents.
+    *   **Key Features:**  CoordCom platform for large-scale 112 systems, support for multi-agency operations, high availability, and integration of new technologies like Real-Time-Text (RTT), Next Generation eCall, live video from incident/resources, and Speech-to-Text.
+*   **Omda Response:**  Focuses on *mobile* emergency response.
+    *   **Key Features:**  Mobile solution for rescue vehicles/ambulances, case handling/routing, electronic medical records, navigation, communication with emergency centers, and hospital handover workflows.
+*   **Omda Performance:**  Provides *analytical* tools for emergency service evaluation.
+    *   **Key Features:**  Detailed reporting, performance analysis, data visualization, and identification of key metrics/trends.
+
+**II. Connected Healthcare (Interoperability Focus)**
+
+*   **Core Concept:**  Improving integration and connectivity between healthcare systems to enhance patient outcomes and streamline workflows.
+*   **Key Benefits:**
+    *   Better care coordination
+    *   Improved patient outcomes
+    *   Cost savings
+    *   Data-driven insights
+    *   Compliance with regulations
+*   **Stakeholder Benefits:**
+    *   **Medical Professionals:** Streamlined workflows, reduced administrative burden.
+    *   **Pharmacies:** Simplified prescription filling and medication manufacturing.
+    *   **Patients:** Improved access to data, patient-facing portals.
+    *   **Administrative Staff:** Quicker, more efficient processes.
+    *   **Healthcare IT Professionals:** Simplified system maintenance and integration.
+*   **Examples of Interoperability:**
+    *   Connecting radiotherapy devices and analysis tools.
+    *   Centralized Electronic Health Records.
+    *   Real-time data exchange between emergency responders and hospitals.
+    *   Patient-facing solutions and portals.
+*   **Levels of Interoperability (HIMSS):**
+    *   Foundational
+    *   Structural
+    *   Semantic
+    *   Organizational
+*   **Challenges:**
+    *   Data silos
+    *   Data complexity
+    *   Regulatory compliance
+    *   Cost
+*   **Steps to Improve:**
+    *   Adopt standardized data formats (FHIR).
+    *   Invest in interoperable solutions.
+    *   Develop a comprehensive interoperability strategy.
+    *   Consider compliance.
+
+
+
+**In essence, Omda provides a comprehensive suite of solutions for both emergency response and connected healthcare, with a strong emphasis on data integration, analytics, and proactive planning.**...
+
+This company utilizes and supports HL7 and FHIR standards for electronic health data exchange, integration, and communication. FHIR, a component of the HL7 framework, is highlighted as a particularly advantageous solution due to its open-source nature, ease of implementation, and rapid learning curve. These standards facilitate interoperability within healthcare data systems.
+
+Omda offers a range of healthcare solutions including Omda Blood Establishment (LIMS for blood, cell & tissue management), Omda Fertility, Omda Maternity, and Omda Wellme (a digital pregnancy platform). These solutions prioritize data security, traceability, and interoperability, integrating with hospital systems and medical technology. 
+
+Omda’s offerings cover areas like donor management, laboratory analysis, patient care, and data-driven insights, supporting workflows from donation to transfusion and throughout the pregnancy journey. They facilitate data sharing, reporting to registries, and offer customizable interfaces. 
+
+Contact information includes Sverre Flatby (CEO, sverre.flatby@omda.com), Lilly Marit Angermo (Business Unit Leader, Maternity/Fertility, lilly.marit.angermo@omda.com), and Daniel Wiman (Business Area Manager, LIMS, daniel.wiman@omda.com). Omda AS is ISO 13485:2016 certified and headquartered in Oslo, Norway.
+
+Omda operates entities in multiple countries including Norway, Sweden, Finland, Spain, New Zealand, the UK, and the US, with headquarters located at Drammensveien 288, 0283 Oslo, Norway. Each entity has unique organizational and identification numbers (Org. Number, VAT ID, etc.) listed for invoicing purposes, with primary invoice email addresses provided for most entities, and alternate contacts for UK and US operations. Paper invoices are discouraged; correct legal names and references are required. Omda AS is ISO 13485:2016 certified and provides links to their LinkedIn profile, Vimeo channel, and Privacy Policy. Most entities utilize Maventa for invoice processing.
+
+Predicare, founded in 2011 and now part of Omda, developed RETTS, an emergency triage system used in Sweden and Norway with significant market share (80% & 65% respectively). RETTS is a decision support tool utilizing vital signs and symptoms to standardize patient prioritization in emergency settings, accessible via an online portal. Omda’s portfolio expands with RETTS into in-hospital emergency care, complementing existing solutions for pre-hospital response. 
+
+Omda also offers the Readiness suite – Predict (What-If modeling), Live (real-time dispatch support), and Playback (incident replay & analysis) – designed to optimize resource use, improve patient outcomes, and reduce costs for emergency services. 
+
+Contact Sverre Flatby (sverre.flatby@omda.com) for general inquiries or Martin Clark (martin.clark@omda.com) and Tef Jansma (tef.jansma@omda.com) to discuss the Readiness portfolio. Omda is headquartered in Oslo, Norway.
+
+regenerating response...
+Omda is a company comprised of seven business areas focused on medical fields and emergency services, offering tools to support patients and save lives. They provide solutions ranging from health analytics and biobank management (with G-Cloud 14 approval for UK public sector access) to readiness solutions for emergency services, including dispatch support, simulation software, and performance analysis. 
+
+Key offerings include: Readiness Playback (incident replay for audit & training), Readiness Live (real-time dispatch decision support), and Readiness Predict (simulation software for resource allocation). They also offer tailored consulting and analysis services. Omda serves a global customer base, including organizations like UCL, Oxford University, and various EMS/Fire agencies in Canada, USA, Europe, Australia, and New Zealand. 
+
+The company is ISO 13485:2016 certified and maintains headquarters in Oslo, Norway, with additional offices in Reading, UK. Contact points include Sverre Flatby (CEO), Tef Jansma (Business Unit Leader, Omda Readiness), and Einar Bonnevie (CFO).
+
+Omda AS, headquartered in Oslo, Norway, is a health technology company composed of an interdisciplinary team with expertise in both technology and clinical domains. They focus on providing solutions to improve efficiency and care delivery for their customers. Omda is ISO 13485:2016 certified and actively seeks to acquire companies with 100% owned code, an established customer base with recurring revenue, and a proven support/upgrade cycle. They offer a framework for auditing, evaluation, and integration, alongside toolkits to support growth for acquired firms. Contact for acquisition inquiries can be made through the company, and links to their LinkedIn and Vimeo profiles are available. Their Chief Quality Officer is Leif-Egil Buen (leif-egil.buen@omda.com).
+
+Omda AS acquires companies specializing in healthcare IT, including Aweria AB, an emergency department information system provider, and Dermicus AB, offering AI-enhanced telemedicine solutions. The company focuses on standardized hospital healthcare IT provision with in-house software development, prioritizing integration via APIs and adherence to privacy regulations like GDPR. 
+
+Omda is ISO 13485:2016 certified and headquartered in Oslo, Norway (Drammensveien 288, 0283 Oslo). Key contacts include Svere Flatby (CEO), Einar Bonnevie (CFO), Glenn Kenneth Bruun (CSO), and Helen Døcker (EVP Marketing & Communications). Support is available via a support portal or email at support@omda.com. Further information can be requested from Knut Ivar Rodningen.
+
+Omda AS, formerly CSAM Health Group AS, develops and provides focused software solutions for health and emergency professionals, offering sustained support and technology upgrade advice. The company positions itself as a leader with specialist developers in the Nordic region. They serve healthcare institutions as clients and partners, and can be contacted via LinkedIn (https://www.linkedin.com/company/omda) and Vimeo (https://vimeo.com/omdaofficial). The company rebranded on September 27, 2023.
+
+Founded in 2008, Omda is a healthcare software provider executing a growth strategy of acquisition, integration, and development. The company, listed on the Oslo Stock Exchange (OMDA), operates in 10 countries including Scandinavia, North America, New Zealand and the Philippines. Acquisitions target companies with complete IP ownership, established customer bases, and existing support/upgrade cycles. 
+
+Omda focuses on long-term customer relationships, driving recurring revenue through cross-selling and continuous product development. Recent acquisitions include Aweria AB (emergency department information systems) and Dermicus AB (AI-enhanced telemedicine). 
+
+Omda AS is ISO 13485:2016 certified and headquartered in Oslo, Norway (Drammensveien 288, 0283 Oslo). Contact for queries is Einar Bonnevie, Chief Financial Officer (einar.bonnevie@omda.com). Further information is available via LinkedIn and Vimeo.",semantic,ollama,gemma3:27b,openai

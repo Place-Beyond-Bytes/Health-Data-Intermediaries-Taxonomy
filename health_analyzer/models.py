@@ -30,7 +30,8 @@ class AnalysisResult(BaseModel):
     data_types_handled: str = Field(default="Unknown", description="Types of health data handled")
     data_categories_handled: str = Field(default="Unknown", description="Categories of data")
     transparency_level: str = Field(default="Unknown", description="Data practice transparency")
-    data_intermediary: str = Field(default="Unknown", description="Does The company act as a data intermediary providing health data to other companies (B2B)?")
+    health_data_transaction_platform: str = Field(default="Unknown", description="Whether the company qualifies as a digital health-data transaction platform")
+    data_intermediary: str = Field(default="Unknown", description="Whether the company acts as a data intermediary connecting distinct organizations around health data sharing")
     datasets_available: str = Field(default="Unknown", description="Whether datasets are offered")
     dataset_description: str = Field(default="Unknown", description="Description of available datasets")
     access_methods: str = Field(default="Unknown", description="How to access datasets")
@@ -52,6 +53,7 @@ class AnalysisResult(BaseModel):
             "Data Types Handled",
             "Data Categories Handled",
             "Transparency Level",
+            "Health-Data Transaction Platform",
             "Data Intermediary",
             "Datasets Available",
             "Dataset Description",
@@ -74,6 +76,7 @@ class AnalysisResult(BaseModel):
             self.data_types_handled, 
             self.data_categories_handled,
             self.transparency_level,
+            self.health_data_transaction_platform,
             self.data_intermediary,
             self.datasets_available,
             self.dataset_description,

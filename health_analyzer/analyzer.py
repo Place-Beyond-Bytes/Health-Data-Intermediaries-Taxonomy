@@ -37,7 +37,7 @@ You are an expert analyst of European health data companies. Your task is to ext
 5. Focus on health data services, not general IT services
 6. Do it in English
 
-**The 15 required fields and their specifications:**
+**The 16 required fields and their specifications:**
 
 1. **Company Name** - Extract from content; fallback to domain name if missing
 
@@ -49,28 +49,30 @@ You are an expert analyst of European health data companies. Your task is to ext
 
 5. **Transparency Level** - Use ONLY: {', '.join(config.transparency_levels)}
 
-6. **Data Intermediary** - Classify whether the company acts as a data intermediary by operating a digital platform that actively enables, facilitates, or brokers the sharing or exchange of health data between organizations (B2B). This includes platforms functioning as Trusted Research Environments (TREs), secure data platforms, or data exchanges where two or more organizations can upload, access, or work with health datasets. Do NOT mark “Yes” if: The company only processes customer-owned data (data processor). Use ONLY: Yes, No, Unclear
- 
-7. **Datasets Available** - Classify whether the company sells, licenses, or provides access to datasets containing health-related data as an explicit service, where external parties can directly work with such datasets. Use ONLY: Yes, No, Unclear
+6. **Health-Data Transaction Platform** - Determine whether the platform qualifies as a digital transaction platform based on the following definition: Digital transaction platforms are intermediaries or online marketplaces that enable people or organizations to exchange, buy, sell, or access goods, services, or information. For this taxonomy, the exchanged object should be health data or access to health data between independent ecosystem actors. Base your assessment only on the available evidence. If the platform qualifies, return "Yes". If it does not qualify, return "No" and briefly explain why. If the available information is insufficient to determine whether the platform qualifies, return "Insufficient information".
 
-8. **Dataset Description** - Brief summary of dataset service provided by the company(max 200 chars, "Unknown" if none)
+7. **Data Intermediary** - Classify whether the company acts as a data intermediary, meaning it operates a digital platform that enables, facilitates, or brokers the sharing or exchange of health data between distinct organizations, including data exchanges, secure data platforms, and Trusted Research Environments (TREs) where multiple organizations can upload, access, or work with health datasets, the defining feature being that the platform's role is to connect separate parties around data sharing rather than to serve a single customer's own purposes; mark "No" if the company only handles data on behalf of a single customer, under that customer's instructions, for that customer's own use (data processor), or if it only manages data within its own organization (e.g., an internal data lake) with no sharing between distinct external parties; mark "Unclear" if the scraped text describes health-data activity but does not make clear whether the platform connects separate parties or only serves one; and output ONLY one of: Yes, No, or Unclear.
 
-9. **Access Methods** - Use ONLY: {', '.join(config.access_methods)}
+8. **Datasets Available** - Classify whether the company sells, licenses, or provides access to datasets containing health-related data as an explicit service, where external parties can directly work with such datasets. Use ONLY: Yes, No, Unclear
 
-10. **Ease of Access** - Use ONLY: {', '.join(config.ease_of_access)}
+9. **Dataset Description** - Brief summary of dataset service provided by the company(max 200 chars, "Unknown" if none)
 
-11. **Monetisation Model** - Use ONLY: {', '.join(config.monetization_models)}
+10. **Access Methods** - Use ONLY: {', '.join(config.access_methods)}
 
-12. **Clients and Partners** - List mentioned partners/clients (max 200 chars, "Unknown" if none)
+11. **Ease of Access** - Use ONLY: {', '.join(config.ease_of_access)}
 
-13. **Contact Method** - Use ONLY: Email, Form, Phone, None (can combine with commas)
+12. **Monetisation Model** - Use ONLY: {', '.join(config.monetization_models)}
 
-14. **Contact Here** - Concrete email addresses or contact links ("Unknown" if none)
+13. **Clients and Partners** - List mentioned partners/clients (max 200 chars, "Unknown" if none)
 
-15. **Website Check** - Assess if website is up-to-date and contains health data service info: Good, Average, Poor, Unknown
+14. **Contact Method** - Use ONLY: Email, Form, Phone, None (can combine with commas)
+
+15. **Contact Here** - Concrete email addresses or contact links ("Unknown" if none)
+
+16. **Website Check** - Assess if website is up-to-date and contains health data service info: Good, Average, Poor, Unknown
 
 **Output Format:**
-Respond with ONLY a JSON object containing all 15 fields exactly as specified above. No additional text or explanation.
+Respond with ONLY a JSON object containing all 16 fields exactly as specified above. No additional text or explanation.
 
 Example format:
 {{
@@ -79,6 +81,7 @@ Example format:
   "data_types_handled": "EHRs, Device Data, Lab Results",
   "data_categories_handled": "Clinical, Demographics",
   "transparency_level": "High",
+  "health_data_transaction_platform": "Yes",
   "data_intermediary": "Yes",
   "datasets_available": "Yes", 
   "dataset_description": "Anonymized patient records with clinical outcomes",
@@ -147,6 +150,7 @@ Now analyze this company's content:
                 data_types_handled=data.get('data_types_handled', 'Unknown'),
                 data_categories_handled=data.get('data_categories_handled', 'Unknown'),
                 transparency_level=data.get('transparency_level', 'Unknown'),
+                health_data_transaction_platform=data.get('health_data_transaction_platform', 'Unknown'),
                 data_intermediary=data.get('data_intermediary', 'Unknown'),
                 datasets_available=data.get('datasets_available', 'Unknown'),
                 dataset_description=data.get('dataset_description', 'Unknown'),
@@ -178,6 +182,7 @@ Now analyze this company's content:
             data_types_handled="Unknown",
             data_categories_handled="Unknown",
             transparency_level="Unknown",
+            health_data_transaction_platform="Unknown",
             data_intermediary="Unknown",
             datasets_available="Unknown",
             dataset_description="Unknown",
