@@ -19,6 +19,7 @@ class Config(BaseSettings):
     # API Keys
     firecrawl_api_key: str = Field(default="", env="FIRECRAWL_API_KEY")
     openai_api_key: str = Field(default="", env="OPENAI_API_KEY")
+    academic_cloud_api_key: str = Field(default="", env="ACADEMIC_CLOUD_API_KEY")
     
     # Ollama Configuration
     ollama_base_url: str = Field(default="http://localhost:11434", env="OLLAMA_BASE_URL")
@@ -27,6 +28,10 @@ class Config(BaseSettings):
     # OpenAI Configuration (ADD THESE)
     openai_base_url: str = Field(default="https://api.openai.com/v1", env="OPENAI_BASE_URL")
     openai_model: str = Field(default="gpt-3.5-turbo", env="OPENAI_MODEL")
+
+    # Academic Cloud API Configuration
+    academic_cloud_base_url: str = Field(default="https://chat-ai.academiccloud.de/v1", env="ACADEMIC_CLOUD_BASE_URL")
+    academic_cloud_model: str = Field(default="deepseek-v4-flash", env="ACADEMIC_CLOUD_MODEL")
     
     # Processing Configuration
     max_pages_per_company: int = Field(default=35, env="MAX_PAGES_PER_COMPANY")

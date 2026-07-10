@@ -1,4 +1,4 @@
-"""Table analyzer module using GPT-4 for final structured data extraction."""
+"""Table analyzer module using DeepSeek v4 Flash model for final structured data extraction."""
 
 import logging
 import json
@@ -16,12 +16,16 @@ from .utils import save_to_csv, load_from_csv, ensure_output_dir
 
 
 class TableAnalyzer:
-    """Analyzer for extracting structured data using GPT-4."""
+    """Analyzer for extracting structured data using DeepSeek v4 Flash."""
     
     def __init__(self, api_key: str = None):
         """Initialize the table analyzer."""
-        self.api_key = api_key or config.openai_api_key
-        self.client = OpenAI(api_key=self.api_key)
+        self.api_key = api_key or config.academic_cloud_api_key
+        # Initialize OpenAI client with Academic Cloud base URL
+        self.client = OpenAI(
+            api_key=self.api_key,
+            base_url= config.academic_cloud_base_url
+        )
         self.logger = logging.getLogger(__name__)
     
     def _create_analysis_prompt(self) -> str:
@@ -97,12 +101,12 @@ Example format:
 Now analyze this company's content:
 """
     
-    def _call_gpt4(self, prompt: str, max_retries: int = 3) -> Optional[str]:
-        """Call GPT-4 API with retry logic."""
+    def _call_deepseek(self, prompt: str, max_retries: int = 3) -> Optional[str]:
+        """Call DeepSeek v4 Flash API with retry logic."""
         for attempt in range(max_retries):
             try:
                 response = self.client.chat.completions.create(
-                    model="gpt-4",
+                    model="deepseek-v4-flash",  # DeepSeek v4 Flash model
                     messages=[
                         {
                             "role": "system", 
@@ -120,14 +124,14 @@ Now analyze this company's content:
                 return response.choices[0].message.content.strip()
                 
             except Exception as e:
-                self.logger.error(f"Error calling GPT-4 (attempt {attempt + 1}): {e}")
+                self.logger.error(f"Error calling DeepSeek API (attempt {attempt + 1}): {e}")
                 if attempt < max_retries - 1:
                     time.sleep(2 ** attempt)  # Exponential backoff
                     
         return None
     
-    def _parse_gpt4_response(self, response: str, company_name: str, url: str) -> AnalysisResult:
-        """Parse GPT-4 response into AnalysisResult object."""
+    def _parse_deepseek_response(self, response: str, company_name: str, url: str) -> AnalysisResult:
+        """Parse DeepSeek response into AnalysisResult object."""
         try:
             # Try to extract JSON from response
             response = response.strip()
@@ -206,11 +210,11 @@ Now analyze this company's content:
         # Create full prompt
         full_prompt = self._create_analysis_prompt() + "\n\n" + slimmed_text
         
-        # Call GPT-4
-        response = self._call_gpt4(full_prompt)
+        # Call DeepSeek
+        response = self._call_deepseek(full_prompt)
         
         if response:
-            result = self._parse_gpt4_response(response, company_name, url)
+            result = self._parse_deepseek_response(response, company_name, url)
             self.logger.info(f"Successfully analyzed {company_name}")
             return result
         else:
@@ -327,7 +331,7 @@ if __name__ == "__main__":
         parser = argparse.ArgumentParser(description="Health Data Companies Table Analyzer")
         parser.add_argument("slimmed_csv", help="CSV file containing slimmed text data")
         parser.add_argument("-o", "--output", help="Output CSV file path")
-        parser.add_argument("--api-key", help="OpenAI API key")
+        parser.add_argument("--api-key", help="Academic Cloud API key")
         parser.add_argument("--log-level", default="INFO", help="Logging level")
         
         args = parser.parse_args()
@@ -338,7 +342,7 @@ if __name__ == "__main__":
         try:
             # Set API key if provided
             if args.api_key:
-                config.openai_api_key = args.api_key
+                config.academic_cloud_api_key = args.api_key
             
             # Run analysis pipeline
             output_path = run_table_analysis_pipeline(args.slimmed_csv, args.output)

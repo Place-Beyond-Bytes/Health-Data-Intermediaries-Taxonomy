@@ -29,7 +29,7 @@ def main():
     try:
         # Set API key if provided
         if args.api_key:
-            config.openai_api_key = args.api_key
+            config.academic_cloud_api_key = args.api_key
         
         # Run analysis pipeline
         output_path = run_table_analysis_pipeline(args.slimmed_csv, args.output)

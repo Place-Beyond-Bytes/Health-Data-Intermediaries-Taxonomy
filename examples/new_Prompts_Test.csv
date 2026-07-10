@@ -1,3 +1,4 @@
+company_name,url,domain,slimmed_length,summarized_length,summarized_text,chunking_method,llm_provider,llm_model,embedding_provider
 AllesHealth,https://www.alleshealth.com/,alleshealth.com,26451,4187,"## AllesHealth Summary
 
 AllesHealth provides a next-gen, AI-powered EHR platform (AllesHealth Connect - AHC) with an integrated patient app, focused on improving clinical workflows and patient outcomes. They offer solutions for clinics, hospitals, and participate in initiatives like Program SUNITA (cervical cancer prevention in India) aiming to detect, protect, and connect millions of patients. 
