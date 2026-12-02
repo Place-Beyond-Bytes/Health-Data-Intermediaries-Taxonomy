@@ -1,0 +1,64 @@
+company_name,url,country,domain,slimmed_length,summarized_length,summarized_text,chunking_method,llm_provider,llm_model,embedding_provider
+Honic,https://honic.eu/en,Germany,honic.eu,31670,4924,"Honic provides a health data ecosystem linking EHR, lab, & mortality data for research, including AI applications. They normalize data to FHIR, ensuring quality & secure access via analysis environments or statistical reports/dashboards. 
+
+**Data:** Linkable, anonymized real-world data (RWD) from various providers (labs, GPs, specialists) – near-time data.
+
+**Access:** Secure analysis environment, anonymized data packages, dashboards & statistics.
+
+**Monetization:** Enables research; data providers participate when their data is used.
+
+**Partners:** Seeking data providers to join their ecosystem. 
+
+**Transparency/Control:** Data providers retain control & transparency.
+
+**Contact:** https://honic.eu/en/contact-0
+
+Honic (Health Data Technologies GmbH) offers a GDPR-compliant data platform enabling secondary use of health data while ensuring data quality & transformation. They focus on improving detection of chronic kidney disease & offer a Post-COVID monitoring prototype. 
+
+Clients retain full data control & define usage purposes, with a commitment to serving the common good (developed with patient organizations). 
+
+**Key Contacts:** Nora Sagel (CPO, MD), Dr. Jan Müller (Data Provider Manager).
+
+**Partners:** Stackit, Bundesdruckerei, secunet, medatixx, GWQ, BIH, BMC, Flying Health.
+
+**Contact:** Via website: [https://honic.eu/en/contact-0](https://honic.eu/en/contact-0)
+
+## Honic - Company Summary
+
+**Honic (Health Data Technologies GmbH)** is a Germany-based health data company offering GDPR-compliant, near-time Real-World Data (RWD) for research purposes. Located in Neckarsulm, they provide access to data from various sources including outpatient care (2.5M patients), labs (150K results/day), hospitals (0.5M DRG cases), claims (8M patients), direct contracts (1M patients), and mortality data (95% coverage).
+
+**Data & Services:** Honic offers cleaned, standardized, and linkable data via a pseudonymized token system. Data is accessible within a secure, German-hosted platform, with no data leaving Honic's environment. They focus on medical research and maintain strict data privacy through pseudonymization, external trust centers (Bundesdruckerei), and an external compliance board.
+
+**Transparency & Access:** Data is pseudonymized before access is granted to researchers, with anonymization following the Five Saves framework.  Access is provided within Honic's secure analytics environment.
+
+**Monetization:**  The model appears to be based on providing data access to research organizations.
+
+**Key Partners:** Bundesdruckerei, secunet, medatixx, GWQ, BIH, BMC, Flying Health, STACKIT.
+
+**Contact:** info@honic.eu, +49 (0)7132 89 986-0, [https://honic.eu](https://honic.eu)
+
+## Honic - Company Summary
+
+**Honic** is a health data platform providing research data access & analytics. They receive near-time data directly from healthcare providers, maintaining data control via a compliance architecture co-developed with data privacy authorities. 
+
+**Data & Services:** Honic processes pseudonymized health data (diagnostics, lab results, demographics) for statistical analysis & scientific research. They offer access to data via a secure platform, providing anonymized datasets & analytical tools. Specific use cases include chronic kidney disease & post-COVID monitoring, offering live dashboards & cohort statistics. They transform data into FHIR Common Data Model.
+
+**Transparency & Access:** Researchers access data through a 6-step process including cohort definition, feasibility checks & compliance reviews. Data is anonymized before access.
+
+**Monetization:** Honic serves pharma research clients & federal ministries, offering data access & analytical solutions.
+
+**Contact:** info@honic.eu, datenschutz@honic.eu, https://honic.eu/en/contact-0.
+
+**Key Personnel:** Nora Sagel (CPO Managing Director), Philipp Hessenberger (VP Growth), Dr. Jan Müller (Data Provider Manager).
+
+This company provides consulting services to governmental & healthcare organizations (OECD, German government, local authorities, national institutions, foundations) focusing on health data utilization, data privacy, and digital health/tech implementation. Key personnel include Founder/CEO Dr. Henrik Matthies, Founder/CTO Ralf Schramm, and CPO/Managing Director Nora Sagel. No specific data types, monetization, clients beyond those listed, or access methods are detailed in this segment. 
+
+(178 characters)
+
+## honic.eu - Team & Contact Summary
+
+honic.eu is a health-focused company with a team spanning Data Science, Data Engineering, Development, Legal/Compliance, Finance/Operations, and Customer Success. Key personnel include founders Jörg F. Debatin, Ralf König, and Denitza Larsen. 
+
+The company offers expertise in data-driven solutions for the healthcare sector, though specific services aren’t detailed in this segment. 
+
+**Contact:** info@honic.eu or via https://honic.eu/en/contact-0.",semantic,ollama,gemma3:27b,openai

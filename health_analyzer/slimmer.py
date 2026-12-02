@@ -17,7 +17,7 @@ class TextSlimmer:
         """Initialize the text slimmer."""
         self.api_key = api_key or config.openai_api_key
         self.base_url = base_url or config.openai_base_url or "https://api.openai.com/v1"
-        self.model = model or config.openai_model or "gpt-3.5-turbo"
+        self.model = model or config.openai_model or "gpt-5-mini"
         self.logger = logging.getLogger(__name__)
         
         if not self.api_key:

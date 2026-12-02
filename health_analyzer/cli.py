@@ -93,6 +93,46 @@ def analyze(slimmed_csv_file: str, output: Optional[str]):
         click.echo(f"Error: {e}", err=True)
 
 
+@cli.command('analyze-value')
+@click.argument('slimmed_csv_file', type=click.Path(exists=True))
+@click.option('--output-dir', '-d', type=str, help='Directory for the four output files')
+@click.option('--prefix', '-p', type=str, help='File name prefix (default: name of the input file)')
+@click.option('--combined-output', '-o', type=str, help='Path of the combined CSV')
+def analyze_value(slimmed_csv_file: str, output_dir: Optional[str], prefix: Optional[str], combined_output: Optional[str]):
+    """
+    Run Value Creation, Value Delivery and Value Capture on one slimmed CSV.
+
+    Writes the three individual tables plus one combined table (joined on Company Name).
+    """
+    from .taxonomy_combiner import run_combined_analysis_pipeline
+
+    try:
+        paths = run_combined_analysis_pipeline(slimmed_csv_file, output_dir, prefix, combined_output)
+        for name, path in paths.items():
+            click.echo(f"{name}: {path}")
+    except Exception as e:
+        logging.getLogger(__name__).error(f"Value analysis failed: {e}")
+        click.echo(f"Error: {e}", err=True)
+
+
+@cli.command('combine-value')
+@click.argument('result_csv_files', nargs=-1, required=True, type=click.Path(exists=True))
+@click.option('--output', '-o', type=str, required=True, help='Path of the combined CSV')
+def combine_value(result_csv_files, output: str):
+    """
+    Combine existing Value Creation / Delivery / Capture result tables by Company Name.
+
+    RESULT_CSV_FILES are the tables to merge, in the column order wanted.
+    """
+    from .taxonomy_combiner import combine_result_tables
+
+    try:
+        click.echo(f"Combined table saved to: {combine_result_tables(list(result_csv_files), output)}")
+    except Exception as e:
+        logging.getLogger(__name__).error(f"Combining failed: {e}")
+        click.echo(f"Error: {e}", err=True)
+
+
 @cli.command()
 @click.argument('companies_file', type=click.Path(exists=True))
 @click.option('--output-dir', '-d', type=str, help='Output directory for all files')

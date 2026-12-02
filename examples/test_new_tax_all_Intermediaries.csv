@@ -1,0 +1,293 @@
+company_name,url,country,domain,slimmed_length,summarized_length,summarized_text,chunking_method,llm_provider,llm_model,embedding_provider
+IOMED,https://www.iomed.health/,,iomed.health,66470,11471,"IOMED is a health data platform enabling secure data sharing & secondary use, ensuring compliance. They offer Data Space enablement & mediation, leveraging AI to provide contextual depth from clinical data. 
+
+**Data:** Structured, normalized clinical data (OMOP CDM standard) from a federated hospital network. Validated by expert annotators & statistical tests.
+
+**Transparency/Access:** Data access via the IOMED network; DPO contact: dpo@iomed.health.
+
+**Monetization:** Not explicitly stated, focuses on enabling data utility.
+
+**Partners/Clients:** Hospitals within their federated network; OHDSI, CB Insights (Top 50), EHDEN.
+
+**Contact:** https://www.iomed.health/contact-us, LinkedIn/GitHub/YouTube links provided. Certified ISO 9001:2015.
+
+
+
+(Character count: 987)
+
+IOMED Medical Solutions provides a Data Space Platform transforming healthcare through real-world data (RWD) access & analysis. They offer solutions for population profiling, retrospective studies, outcome-based agreements, patient journey analysis, & disease understanding. 
+
+**Data:** IOMED leverages structured & unstructured hospital data, standardizing it to OMOP CDM using AI (NLP, automated terminology mapping) via a federated model – data remains within hospitals. 
+
+**Transparency/Access:** Data is GDPR compliant; access/rectification requests to dpo@iomed.health. 
+
+**Clients:** Healthcare organizations, CROs, & life science companies.
+
+**Contact:** https://www.iomed.health/contact-us.
+
+
+
+(388 characters)
+
+IOMED is a digital health company focused on transforming clinical research with Real-World Data (RWD) and AI. They offer solutions for health data activation & standardization (OMOP-CDM) and have impacted over 450,000 patients. 
+
+**Data Handling:** IOMED processes health data, sharing it with IT, marketing & advertising providers, including international transfers. Users can withdraw consent via newsletter unsubscribe. Data access, rectification, deletion, & portability requests can be made to dpo@iomed.health.
+
+**Partnerships:** Key collaborations include Google Cloud. They actively participate in & sponsor industry events (HIMSS, Health Revolution Congress, OHDSI Symposium) and collaborate with hospitals & research institutions.
+
+**Compliance/Transparency:** IOMED is ISO 9001:2015 certified, compliant with EHDS, and has received the EU Seal of Excellence. 
+
+**Contact:** dpo@iomed.health, [https://www.iomed.health/contact-us](https://www.iomed.health/contact-us), LinkedIn: [https://www.linkedin.com/company/iomed](https://www.linkedin.com/company/iomed) , GitHub: [https://github.com/iomedhealth](https://github.com/iomedhealth)
+
+Okay, here's a breakdown of the key information from the provided text, categorized for clarity.  I'll focus on what IOMED does, how they handle data, and key details about their services.
+
+**1. What IOMED Does: Core Business**
+
+*   **Clinical Data Mediation:** IOMED specializes in accessing, mediating, and providing access to real-world data (RWD) from a federated network of hospitals.  They aim to make this data available for research, commercialization, and policy-making.
+*   **Data Access & Platform:** They offer a subscription-based platform that provides secure and compliant access to this data, removing the need for manual data collection.
+*   **AI & NLP Focus:** They heavily utilize Artificial Intelligence (AI) and Natural Language Processing (NLP) to extract and structure data from electronic health records (EHRs) and other sources.  This includes identifying relevant information, classifying it, and mapping it to standardized data models (like OMOP CDM).
+*   **Specific Applications:**  The provided text highlights numerous projects focused on:
+    *   Rare disease diagnosis (Alport Syndrome, others)
+    *   Cancer research (Breast Cancer, Lung Cancer, Thyroid Cancer, CAR-T therapy)
+    *   Multiple Sclerosis
+    *   Chronic Kidney Disease
+    *   Improving clinical pathways and decision support.
+*   **Data Standardization:** They use and promote the OMOP Common Data Model (CDM) for data standardization, making it easier to analyze data from different sources.
+
+**2. Data Handling & Compliance**
+
+*   **Data Sources:** They access data from a network of hospitals.
+*   **Data Types:** They work with both structured data (e.g., from databases) and *unstructured* data (e.g., clinical notes, text reports).  NLP is crucial for processing the unstructured data.
+*   **Compliance & Security:**  They emphasize data security and compliance with privacy regulations.  Their platform is designed to minimize legal and financial risks associated with handling sensitive data.
+*   **Consent:** They state they will process data for newsletters based on user consent.
+*   **Data Mapping:** They perform automated mapping of data to standardized concepts (OMOP CDM).
+
+**3. Key Technologies & Approaches**
+
+*   **NLP (Natural Language Processing):**  A core technology for extracting information from unstructured text.
+*   **AI/Machine Learning:** Used for data analysis, prediction, and decision support.
+*   **OMOP CDM (Observational Medical Outcomes Partnership Common Data Model):**  A standardized data model for observational healthcare data.
+*   **NER/NEL (Named Entity Recognition/Linking):** Identifying and linking clinical concepts in text.
+*   **ContextMEL:** A specific NLP tool for classifying contextual modifiers in clinical text.
+
+**4.  Recent Projects/Publications (as of the provided text)**
+
+The text includes a long list of projects and publications, dating from 2020 to 2025. These demonstrate their ongoing work in various areas of healthcare data analysis.
+
+
+
+**In essence, IOMED is a company that leverages AI and NLP to unlock the value of clinical data, making it accessible and usable for improving healthcare outcomes.**...
+
+IOMED Medical Solutions facilitates access to a federated health data network within the European Health Data Space (EHDS), supporting clinical research, system sustainability, & innovation. They offer a Data Space Platform with features like Data Space Enablement & Mediation, targeting healthcare organizations, CROs & life science companies. 
+
+IOMED provides a transparent Data Catalog detailing activated medical concepts & hospital network visibility. Data is shared with service providers & international transfers occur. Users can access/rectify data via dpo@iomed.health or via their privacy policy: https://www.iomed.health/policies/privacy-policy. 
+
+**Contact:** https://www.iomed.health/contact-us **Social:** LinkedIn, GitHub, YouTube.
+
+交稿：
+
+## IOMED - Key Information & Summary
+
+Here's a consolidated summary of key information about IOMED, extracted from the provided text.  This is organized for clarity and easy reference.
+
+**1. Core Business & Mission:**
+
+*   **What they do:** IOMED is a global Data Space Mediation Infrastructure. They securely and compliantly activate healthcare data using Artificial Intelligence and mediate between Data Holders and Data Users.
+*   **Mission:** To lay the foundation for data-driven medicine and ensure medical practice is based on evidence and real-world data.
+*   **Focus:** Enabling the use of real-world data (from routine clinical practice) for clinical research, better care decisions, and advancing healthcare.
+
+**2. Key Statistics & Scale:**
+
+*   **Patients impacted:** 11 Million
+*   **Strategic Partners:** 50
+*   **Years of Data:** 30
+*   **Primary Care Sites:** 175
+*   **Research Projects:** 45
+*   **Active Hospitals:** 13
+
+**3. Technology & Services:**
+
+*   **Data Mediation:**  Facilitate secure and compliant data exchange between data holders (hospitals) and data users (researchers, etc.).
+*   **AI-Powered Activation:** Utilize Artificial Intelligence to unlock the potential of healthcare data.
+*   **Data Structuring & Normalization:** Prepare data for use.
+*   **Compliance:**  Ensure data handling adheres to regulations (GDPR, etc.).
+*   **Data Pseudonymization/Anonymization:** Protect patient privacy.
+*   **OMOP CDM:** Utilize the Observational Medical Outcomes Partnership Common Data Model.
+*   **NLP:** Natural Language Processing for data analysis.
+
+**4.  Benefits for Hospitals:**
+
+*   **Technical Readiness:** Prepare hospitals for secondary use of data.
+*   **Compliance:** Ensure data handling is compliant.
+*   **Research Participation:** Enable participation in multicentric research projects.
+*   **Industry Engagement:** Facilitate engagement with pharmaceutical and biotech companies.
+*   **Improved Patient Care:** Optimize care pathways and improve patient outcomes.
+*   **Operational Efficiency:** Streamline processes and reduce costs.
+*   **Alignment with EHDS:** Prepare for the European Health Data Space framework.
+
+**5.  Recognition & Certifications:**
+
+*   Top 50 CB Insights
+*   EU Seal of Excellence
+*   ISO 9001:2015
+*   EHDEN Certified SME
+*   OHDSI Partners
+
+**6.  Recent Publications (Peer-Reviewed):**
+
+*   **07/2025:** Clinical Data Mediation Federated Platform for Clinical Data Mediation: Enhancing Interoperability with OMOP and NLP
+*   **07/2025:** Accelerating Rare Disease Diagnosis: A Patient Finder Study for Alport Syndrome Using NLP and OMOP CDM
+*   **06/2025:** Leveraging AI for Early Detection of Chronic Kidney and Hereditary Kidney Diseases: A Focus on Alport Syndrome
+
+**7.  Contact Information:**
+
+*   **Website:** [https://www.iomed.health](https://www.iomed.health/)
+*   **Email:** dpo@iomed.health
+*   **LinkedIn:** [https://www.linkedin.com/company/iomed](https://www.linkedin.com/company/iomed)
+*   **GitHub:** [https://github.com/iomedhealth](https://github.com/iomedhealth)
+*   **YouTube:** [https://www.youtube.com/channel/UCF6ZPy0c8WaTYI1ZN2Jre-w/videos](https://www.youtube.com/channel/UCF6ZPy0c8WaTYI1ZN2Jre-w/videos)
+
+**8.  Data Privacy & Security:**
+
+*   **GDPR Compliance:**  IOMED adheres to GDPR regulations.
+*   **Data Security Measures:** Implements technical and organizational measures to protect data.
+*   **Data Sharing:** Shares data with financial institutions, investors, service providers, and public authorities when legally required.
+*   **Data Retention:** Retains data only as long as necessary.
+
+**9.  Core Value:**
+
+*   **Transparency:** Commitment to openness and honesty in all interactions.
+
+
+
+This summary provides a comprehensive overview of IOMED, its services, and its commitment to data-driven healthcare....
+
+IOMED Medical Solutions specializes in transforming unstructured clinical data into coded databases using AI & NLP, enabling access to real-world data (RWD) & evidence (RWE) for research. They offer a multi-dimensional validation process (conformance, completeness, plausibility) combining automated & manual review to ensure data quality & clinical meaning. 
+
+IOMED participates in EHDEN, a European federated clinical research network prioritizing data privacy through anonymization & governance. They provide technology (free of charge in some cases, like Clinica Universidad de Navarra) to facilitate data access & collaboration while maintaining patient data protection. 
+
+**Data Handling:** Unstructured EHR data, transformed into coded databases.
+**Transparency/Access:** Federated network approach, data anonymization.
+**Partners/Clients:** Clinica Universidad de Navarra, EHDEN participants.
+**Contact:** dpo@iomed.health, [https://www.iomed.health/contact-us](https://www.iomed.health/contact-us) , LinkedIn/GitHub/YouTube links available.
+
+
+
+(398 characters)",semantic,ollama,gemma3:27b,openai
+Andaman7,https://www.andaman7.com/,,andaman7.com,45104,7783,"## Andaman7 Summary
+
+Andaman7 is a patient-centric health platform enabling individuals to collect, manage, and control their personal health data from 7000+ US healthcare facilities (80% coverage). It offers a mobile app & HIP (Health Intermediation Platform) for secure data exchange. 
+
+**Key Features:** Data aggregation from various sources (hospitals, devices, etc.), secure storage on user devices (peer-to-peer), and controlled sharing with trusted parties. 
+
+**Services:** Supports remote monitoring, clinical trials, research (RWE/RWD), and integrates partner services via three data exchange types (identification, outbound/inbound data). 
+
+**Compliance:** GDPR, HIPAA, FHIR, LOINC, SNOMED, CDISC, ODM, Omnipro, DEKRA compliant.
+
+**Monetization:** Free for individual users; B2B model focused on healthcare organizations & research.
+
+**Partners:** Includes InteropEHRate, Johnson & Johnson JLBAS, and numerous European healthcare/research institutions.
+
+**Contact:** B2B@andaman7.com; EU Office: Rue Wagner 127, 4100 Boncelles, Belgium; US Office: 24 Garden Place, Brooklyn, NY 11201.
+
+
+
+(Character count: 1599)
+
+Andaman7 offers a public API for data access (http://developers.andaman7.com/). They partner with organizations including EORTC (cancer research), LeanSquare (startup accelerator), Liege University Hospital, and Patients Power. 
+
+Contact: +32 4 330 37 30 (Belgium), +1 (518) 320-2613 (US), B2B@andaman7.com. 
+
+Mobile apps are available on iOS (https://apps.apple.com/be/app/andaman7/id955402686) and Android (https://play.google.com/store/apps/details?id=com.andaman7.android). Further info: http://press.andaman7.com.
+
+## Andaman7 Summary
+
+Andaman7 is a free, patient-centric eHealth platform allowing users to collect, manage, and share their health data. It aggregates data from 7000+ US hospitals/facilities, connected devices, and manual entry, storing it *only* on the user’s mobile device. 
+
+**Services/Products:** PHR (Personal Health Record) & Health Intermediation Platform (HIP) facilitating research/care with patient consent. White-label platform available.
+
+**Data Types:** Lab results, medications, allergies, immunizations, medical history, appointment notes, data from connected devices.
+
+**Transparency/Access:** Users control data access & sharing. Data is stored locally on devices; Andaman7 has no access. Explicit consent required for data sharing.
+
+**Monetization:** Free for individual users. Revenue generated through partnerships with organizations accessing anonymized/consented patient data & potential white-label licensing.
+
+**Key Partners:** InteropEHRate, Johnson & Johnson JLBAS, POLA, Ergo 2.0, DataVaults, AlloLouise, BioWin, CHU Liège, Doctor Anytime, Eit Health, EORTC.
+
+**Contact:** founders@andaman7.com, AngelList/Crunchbase links available.
+
+**Apps:** iOS & Android (links provided).
+
+
+
+**Character Count:** 1674
+
+Andaman7 empowers patients to centrally manage comprehensive health data (medical, fitness, nutrition, genetics, etc.) while prioritizing privacy. The company *does not* access, process, or store user health data; it solely facilitates secure, user-controlled sharing for care improvement or research, with explicit consent. 
+
+Health data remains stored on the user’s device; only encrypted data transits their servers during sharing. They store limited, encrypted personal data (name, email, location) for platform functionality & security. 
+
+Andaman7 is HIPAA & GDPR compliant. The platform is free for individual users.
+
+**Support:** support@andaman7.com
+**Privacy Policy:** http://bit.ly/A7PrivacyPolicy
+**Terms of Use:** https://bit.ly/A7GCUEN
+**Downloads:** iOS: https://apps.apple.com/be/app/andaman7/id955402686 ; Android: https://play.google.com/store/apps/details?id=com.andaman7.android
+
+## Andaman7 Summary
+
+Andaman7 is a patient-centric platform enabling data exchange between patients, healthcare providers, researchers, and device manufacturers. It offers a Personal Health Record (PHR) accessible via iOS & Android, **free for individuals**. 
+
+**Data handled:** RWE, PRO, wearable data, questionnaires, exam results, medical device data, and general health information. 
+
+**Key Features:** Remote patient monitoring, secure data sharing via a peer-to-peer HIP (Health Intermediation Platform) – **no centralized data storage**. Supports standards like GDPR, HIPAA, FHIR, LOINC, SNOMED, CDISC.
+
+**Monetization:** Offers services (white labeling, integration) to hospitals & research organizations.
+
+**Clients/Partners:** Hundreds of hospitals, plus partnerships with InteroperEHRate, Johnson & Johnson, POLA, Eit Health, and others.
+
+**Contact:** B2B@andaman7.com, +32 4 330 37 30 (Europe), +1 (518) 320-2613 (US). 
+
+**Website/Downloads:** [https://apps.apple.com/be/app/andaman7/id955402686](https://apps.apple.com/be/app/andaman7/id955402686), [https://play.google.com/store/apps/details?id=com.andaman7.android](https://play.google.com/store/apps/details?id=com.andaman7.android)
+
+
+
+**Character Count:** 1716
+
+Andaman7 is a mobile platform enabling patients to collect & share health data, functioning as both a Personal Health Record (PHR) & ePRO tool for clinical studies. It prioritizes patient control; users explicitly consent to data sharing, retaining storage on their devices (not Andaman7’s servers). 
+
+**Data Handling:** Primarily facilitates sharing *patient-controlled* health data. Limited personal data (name, email, location) is stored & encrypted for platform functionality. Data transmission is encrypted.
+
+**Services:** Offers a free mobile app (iOS & Android) for individual use & a platform for clinical trials (data collection, eConsent, patient engagement). Supports multilingual questionnaires & data from connected devices.
+
+**Privacy/Compliance:** Aligned with GDPR & HIPAA; no health data stored in the cloud.
+
+**Monetization:** Free for individual users. Clinical study services are offered to CROs & sponsors.
+
+**Contact:** support@andaman7.com 
+**Privacy Policy:** http://bit.ly/A7PrivacyPolicy
+**Terms of Use:** https://bit.ly/A7GCUEN
+
+Andaman7 is a patient-centric platform aiming to improve health data access & contribute to medical research. It offers a free mobile app enabling patients to manage their health data locally (on-device, no cloud storage), prioritizing privacy & security. 
+
+**Services:** Patient data access, PRO/RWE data for research/trials, & tools for remote monitoring/home care. 
+
+**Data:** Collects patient-reported outcomes & real-world evidence via the app. Data remains on the user’s device; Andaman7 has no direct access.
+
+**Monetization:** Seeks financial contributions from pharma, medical device companies (for research data), & healthcare providers (for remote monitoring services).
+
+**Contact:** [https://www.andaman7.com](https://www.andaman7.com), [vincent.keunen@andaman7.com](mailto:vincent.keunen@andaman7.com).
+
+Andaman7 provides an ePRO solution facilitating Virtual Clinical Trials (VCTs) for CROs & pharmaceutical companies. It collects patient data via mobile app, connected devices, & questionnaires (PROs) – including quality of life, symptoms, & treatment compliance – in over 20 languages. 
+
+Key benefits include faster, less expensive trials, increased patient engagement/retention (up to 97%), & broader patient access. 
+
+Andaman7 was used in Sanofi’s VERKKO study (Europe’s first VCT) & Pfizer’s REMOTE trial. Data is securely collected & integrated. 
+
+Available on iOS & Android. The company is seeking strategic investment to expand impact.
+
+[https://apps.apple.com/be/app/andaman7/id955402686](https://apps.apple.com/be/app/andaman7/id955402686)
+[https://play.google.com/store/apps/details?id=com.andaman7.android](https://play.google.com/store/apps/details?id=com.andaman7.android)
+
+
+
+(398 characters)",semantic,ollama,gemma3:27b,openai

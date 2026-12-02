@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Secrets (config.py loads API keys from .env)
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

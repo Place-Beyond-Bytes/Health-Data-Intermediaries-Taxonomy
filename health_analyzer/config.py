@@ -31,7 +31,7 @@ class Config(BaseSettings):
 
     # Academic Cloud API Configuration
     academic_cloud_base_url: str = Field(default="https://chat-ai.academiccloud.de/v1", env="ACADEMIC_CLOUD_BASE_URL")
-    academic_cloud_model: str = Field(default="deepseek-v4-flash", env="ACADEMIC_CLOUD_MODEL")
+    academic_cloud_model: str = Field(default="deepseek-v4-flash-0731", env="ACADEMIC_CLOUD_MODEL")
     
     # Processing Configuration
     max_pages_per_company: int = Field(default=35, env="MAX_PAGES_PER_COMPANY")
@@ -55,7 +55,7 @@ class Config(BaseSettings):
         "Omics(includes: Genetic & Genomic Data, Molecular Data (Omics), Biobank Data)", "Demographics(includes: Health Determinants, Health Workforce Data, Research Cohorts & Surveys)",
         "Clinical(includes: Patient Summaries, E-Prescriptions, E-Dispensations, Medical Imaging Studies & Reports, Test & Diagnostic Results, Discharge Reports, Electronic Health Records (EHRs), Medical & Mortality Registry Data, Clinical Research Data, Medical Device Data)",
         "Wellness(includes: Device-Generated Health Data, Wellness App Data)", "Administrative(includes: Administrative & Claims Data,Product & Device Registry Data, Healthcare Resource & Access Data, Health Workforce Data)", 
-        "Aggregate(includes: Pathogen Data, Public Health Registry Data, Research Cohorts & Surveys)"
+        "Aggregate(includes: Pathogen Data, Public Health Registry Data)"
     ])
     
     transparency_levels: list = Field(default_factory=lambda: [

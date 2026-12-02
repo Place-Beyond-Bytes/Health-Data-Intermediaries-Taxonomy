@@ -1,5 +1,5 @@
-company_name,url,domain,slimmed_length,summarized_length,summarized_text,chunking_method,llm_provider,llm_model,embedding_provider
-4myHealth,https://4myhealth.eu/,4myhealth.eu,43258,6152,"4myHealth is a comprehensive practice management software for various medical specialties. It offers a digital patient record including consultations, images, prescriptions & billing. Key features include appointment scheduling, integrated registration cash desk, secure data storage (GDPR compliant, ISO-certified data center), and telemedicine capabilities. 
+company_name,url,country,domain,slimmed_length,summarized_length,summarized_text,chunking_method,llm_provider,llm_model,embedding_provider
+4myHealth,https://4myhealth.eu/,,4myhealth.eu,43258,6152,"4myHealth is a comprehensive practice management software for various medical specialties. It offers a digital patient record including consultations, images, prescriptions & billing. Key features include appointment scheduling, integrated registration cash desk, secure data storage (GDPR compliant, ISO-certified data center), and telemedicine capabilities. 
 
 The software supports specialty-specific features (orthopedics, dermatology, surgery, etc.) with tailored templates & workflows. It offers online appointment booking via a website applet, automated reminders (SMS/email), and synchronization with smartphones. 
 
@@ -96,7 +96,7 @@ Partners include Atrust, Anexia, WebSMS, HCS, A1, Apotheker Verlag, BLS, & Kaise
 
 
 **(Character Count: 1387)**",semantic,ollama,gemma3:27b,openai
-Abakus (Medical Records Systems),https://www.incura.nl/,incura.nl,60552,10835,"## Incura Summary (under 2000 characters)
+Abakus (Medical Records Systems),https://www.incura.nl/,,incura.nl,60552,10835,"## Incura Summary (under 2000 characters)
 
 Incura provides a comprehensive EPD (Electronic Patient Record) software solution for healthcare professionals, serving 7,500+ providers & 2M+ patients, particularly within GGZ (mental healthcare). 
 
@@ -270,7 +270,7 @@ Incura offers web-based EPD software solutions tailored for physiotherapy & spee
 
 
 **(Character Count: 1387)**",semantic,ollama,gemma3:27b,openai
-Acalta,https://www.acalta.de/,acalta.de,55125,8578,"Acalta Health Platform offers a digital solution for healthcare providers, focusing on standardized care plans & comprehensive patient documentation via the Acalta Clinics browser application & Patienta app. 
+Acalta,https://www.acalta.de/,,acalta.de,55125,8578,"Acalta Health Platform offers a digital solution for healthcare providers, focusing on standardized care plans & comprehensive patient documentation via the Acalta Clinics browser application & Patienta app. 
 
 **Data:** Handles patient medical history & treatment progress. 
 
@@ -392,7 +392,7 @@ Registered in Germany (HRB 18573, Amtsgericht Fürth).
 
 
 (Character count: 888)",semantic,ollama,gemma3:27b,openai
-Actimi,https://actimi.com/,actimi.com,55515,9913,"## ACTIMI GmbH - Summary
+Actimi,https://actimi.com/,,actimi.com,55515,9913,"## ACTIMI GmbH - Summary
 
 ACTIMI GmbH offers reimbursable remote patient monitoring (RPM) solutions, primarily for heart failure, kidney insufficiency, and nursing home residents. They provide complete telemedicine kits (devices & software) and a Signals API for medical device integration. 
 
@@ -501,7 +501,7 @@ ACTIMI is a digital health platform offering solutions for remote patient monito
 **Clients/Partners:** Targets cardiologists, emergency rooms, medical device manufacturers, research institutions, pharmaceutical companies, insurers, startups, agencies, & software developers. Partners include universities & research organizations (Technical University of Munich, Fraunhofer, etc.).
 
 **Contact:** Julian Charisius, VP Sales, ACTIMI GmbH, Albert-Schäffle St 119, 70186 Stuttgart. [https://actimi.com/en/plattform](https://actimi.com/en/plattform)",semantic,ollama,gemma3:27b,openai
-Acute,https://www.vitec-acute.com/,vitec-acute.com,47084,8211,"## Acute - Summary
+Acute,https://www.vitec-acute.com/,,vitec-acute.com,47084,8211,"## Acute - Summary
 
 Acute is a cloud-based patient information system (PIS) used by 600+ locations across Finland. It offers flexible data management, accessibility, and scalability for healthcare providers. 
 
@@ -626,7 +626,7 @@ Vitec Acute Oy provides patient data system solutions, including SMS communicati
 * **Key Personnel:** Janne Vainio (CEO), Jyri Mäkinen (CSMO) - contact details provided.
 * **Address:** Åkerlundinkatu 11 D 2, FI-33100 Tampere, Finland
 * **Invoicing:** Specific e-invoicing & paper invoice details provided.",semantic,ollama,gemma3:27b,openai
-AD Swiss Net,https://www.ad-swiss.ch/,ad-swiss.ch,36198,4679,"## AD Swiss Net AG - Summary
+AD Swiss Net,https://www.ad-swiss.ch/,,ad-swiss.ch,36198,4679,"## AD Swiss Net AG - Summary
 
 **Services & Products:** AD Swiss Net AG offers digital health applications (dGAs) under the “Benecura” brand (COPD & Heart Failure) and access to the Swiss Electronic Patient Dossier (EPD) via the AD Swiss EPD Community.
 
@@ -692,7 +692,7 @@ AD Swiss facilitates interoperability between healthcare providers via its elect
 * General/Benecura: benecura@ad-swiss.ch / support@ad-swiss.ch
 * Technical Integration: epd@ad-swiss.ch
 * EPD Community: Contact form available on website.",semantic,ollama,gemma3:27b,openai
-Adapcare,https://www.adapcare.nl/,adapcare.nl,8029,2071,"Pluriform Zorg offers a comprehensive Electronic Care Record (ECD) system, detailed in their “Functionaliteiten” whitepaper. The ECD covers both clinical care & administrative functions, serving as a complete reference guide for the system’s capabilities. No information on data types, monetization, clients, or access methods is present in this segment. 
+Adapcare,https://www.adapcare.nl/,,adapcare.nl,8029,2071,"Pluriform Zorg offers a comprehensive Electronic Care Record (ECD) system, detailed in their “Functionaliteiten” whitepaper. The ECD covers both clinical care & administrative functions, serving as a complete reference guide for the system’s capabilities. No information on data types, monetization, clients, or access methods is present in this segment. 
 
 (Character count: 218)
 
@@ -721,7 +721,7 @@ Adapcare offers Pluriform Zorg, software connecting healthcare stakeholders to i
 **Clients:** ZuidZorg (home care provider with 2000+ staff) is a key client. 
 
 **Contact:** https://www.adapcare.nl/contact/ or via email (mailto:?bcc&subject=Contact%20aanvraag%20...).",semantic,ollama,gemma3:27b,openai
-ADDI Medical,https://www.addimedical.se/,addimedical.se,72083,9053,"<unused4095>
+ADDI Medical,https://www.addimedical.se/,,addimedical.se,72083,9053,"<unused4095>
 Based on the provided text, ADDI Medical improves patient health and wellbeing through a comprehensive platform called HOPE. Here's a breakdown of *how* they achieve this:
 
 *   **Patient Empowerment:** They make patients *active participants* in their own care. Patients input data (values, answers to questions) directly into the system via the HOPE App, contributing significantly to their own medical record.
@@ -828,7 +828,7 @@ HOPE Platform offers clinical decision support tools integrated into its platfor
 **Transparency/Access:** ROP scores are accessible to caregivers via the HOPE App.
 
 **Focus:** Prioritizes patients needing specific advice & enables rapid configuration of care plans.",semantic,ollama,gemma3:27b,openai
-Ademrius,https://www.ademrius.com/,ademrius.com,94272,10799,"Ademrius offers a suite of tools for managing patient appointments & health history, including 24/7 online scheduling, automated reminders, & telemedicine capabilities. Features include an electronic medical card, customizable online consultation forms, & automatically generated clinic websites with booking widgets. 
+Ademrius,https://www.ademrius.com/,,ademrius.com,94272,10799,"Ademrius offers a suite of tools for managing patient appointments & health history, including 24/7 online scheduling, automated reminders, & telemedicine capabilities. Features include an electronic medical card, customizable online consultation forms, & automatically generated clinic websites with booking widgets. 
 
 Data handled includes patient health history & appointment details, stored on local servers within each country to ensure data residency & security. 
 
@@ -983,7 +983,7 @@ Ademrius offers a platform for medical clinics, providing appointment booking, t
 **Future Development:** Includes template generation, lab integration, statistics, billing/payment features, & referral programs.
 
 **Contact:** 44 20 3286 8405, info@ademrius.com. Website: [https://de.ademrius.com/registration/doctor?lang=de](https://de.ademrius.com/registration/doctor?lang=de)",semantic,ollama,gemma3:27b,openai
-Advlsory.Doctor,https://advisory.doctor/,advisory.doctor,2727,1086,"This company offers several services including custom user assignment policies (“Generic Assignment”), incident/helpdesk management (“Generic Request”), and tag management (“Generic Tag”) via crnd.pro. They also provide a chatbot platform (“ChatBot v3”) through kitworks.systems, enabling customizable chatbots integrated with Odoo. 
+Advlsory.Doctor,https://advisory.doctor/,,advisory.doctor,2727,1086,"This company offers several services including custom user assignment policies (“Generic Assignment”), incident/helpdesk management (“Generic Request”), and tag management (“Generic Tag”) via crnd.pro. They also provide a chatbot platform (“ChatBot v3”) through kitworks.systems, enabling customizable chatbots integrated with Odoo. 
 
 Contact is available via a web form (links provided in multiple languages: Ukrainian, Russian, German, English) for general inquiries regarding the company & services. No specific data types or monetization details are provided in this segment.
 
@@ -994,7 +994,7 @@ Contact is available via a web form (links provided in multiple languages: Ukrai
 ## Advisory.Doctor - Contact Information
 
 Advisory.Doctor provides a contact form for inquiries regarding their company and services via their website (https://ceo@advisory.doctor). Users can submit questions through a form requiring name, phone number, email, company, subject, and question. Contact pages are available in Ukrainian, Russian, German, and English. No specific services, data types, monetization, clients or partners are detailed in this segment – only contact methods.",semantic,ollama,gemma3:27b,openai
-Aeli,https://www.aeli.io/,aeli.io,4298,1599,"## Aeli Summary:
+Aeli,https://www.aeli.io/,,aeli.io,4298,1599,"## Aeli Summary:
 
 Aeli provides a platform for therapists to enhance client care *between* sessions. Core features include a therapeutic resource toolkit (worksheets, videos), AI-powered personalized care plan & resource generation, a digital journal (text/audio), and progress tracking. Clients gain 24/7 portal access to materials.
 
@@ -1023,7 +1023,7 @@ Aeli employs encryption (TLS/SSL), access controls, & audit logging for data sec
 
 
 (Character count: 989)",semantic,ollama,gemma3:27b,openai
-Aenduo,https://www.aenduo.com/,aenduo.com,114918,15839,"Please provide the text you want me to summarize! I need the content after ""Content to summarize:"" to be able to complete your request. I'm ready when you are!
+Aenduo,https://www.aenduo.com/,,aenduo.com,114918,15839,"Please provide the text you want me to summarize! I need the content after ""Content to summarize:"" to be able to complete your request. I'm ready when you are!
 
 ## Aenduo - Company Summary
 
@@ -1280,7 +1280,7 @@ Here are the answers to your questions, based on the provided text:
 
 8.  **What does the provided information suggest about Aenduo's commitment to quality and compliance?**
     Aenduo demonstrates a strong co...",semantic,ollama,gemma3:27b,openai
-Aiomic,https://www.aiomic.com/,aiomic.com,36856,6049,"This research utilized Danish electronic health records (2017-2021) to analyze opioid use in postoperative pain management. Data was converted to oral morphine equivalents (OMEQs) to assess outcomes. Findings indicated varying readmission & mortality risks associated with different opioids: tramadol/tapentadol linked to higher readmission, lower mortality; oxycodone showed comparable readmission, reduced mortality. This analysis establishes a foundation for further clinical trials evaluating opioid impact. The data source is retrospective EHR data from Danish surgical episodes. No direct client/partner or monetization details are provided in this excerpt.
+Aiomic,https://www.aiomic.com/,,aiomic.com,36856,6049,"This research utilized Danish electronic health records (2017-2021) to analyze opioid use in postoperative pain management. Data was converted to oral morphine equivalents (OMEQs) to assess outcomes. Findings indicated varying readmission & mortality risks associated with different opioids: tramadol/tapentadol linked to higher readmission, lower mortality; oxycodone showed comparable readmission, reduced mortality. This analysis establishes a foundation for further clinical trials evaluating opioid impact. The data source is retrospective EHR data from Danish surgical episodes. No direct client/partner or monetization details are provided in this excerpt.
 
 This company develops and applies machine learning (ML) and natural language processing (NLP) models to improve healthcare outcomes & resource allocation. They utilize diverse data sources including EHRs, prehospital data, & surgical databases (NSQIP, TQIP, Danish Trauma Database, UK Biobank) to predict risks & optimize care. 
 
@@ -1345,7 +1345,7 @@ Aiomic utilizes AI & NLP to analyze EHR data (specifically chart notes) to ident
 **Monetization:** Platform offered to healthcare systems & payers.
 
 **Key Clients:** Not specified in this segment.",semantic,ollama,gemma3:27b,openai
-ALAXIONE,https://www.alaxione.fr/,alaxione.fr,23067,3109,"Alaxione provides a suite of tools for healthcare professionals including appointment scheduling, patient communication, and reputation management. They handle patient data via electronic health records, appointment history, and patient feedback (surveys & reviews). 
+ALAXIONE,https://www.alaxione.fr/,,alaxione.fr,23067,3109,"Alaxione provides a suite of tools for healthcare professionals including appointment scheduling, patient communication, and reputation management. They handle patient data via electronic health records, appointment history, and patient feedback (surveys & reviews). 
 
 Key features include a patient portal, telehealth capabilities, automated communication (SMS/email), and AI-powered tools for managing online reviews & call routing. Data analytics are offered to understand patient feedback. 
 
@@ -1374,7 +1374,7 @@ Alaxione offers solutions for healthcare professionals including patient satisfa
 
 
 (398 characters)",semantic,ollama,gemma3:27b,openai
-AllesHealth,https://www.alleshealth.com/,alleshealth.com,26451,4187,"## AllesHealth Summary
+AllesHealth,https://www.alleshealth.com/,,alleshealth.com,26451,4187,"## AllesHealth Summary
 
 AllesHealth provides a next-gen, AI-powered EHR platform (AllesHealth Connect - AHC) with an integrated patient app, focused on improving clinical workflows and patient outcomes. They offer solutions for clinics, hospitals, and participate in initiatives like Program SUNITA (cervical cancer prevention in India) aiming to detect, protect, and connect millions of patients. 
 
@@ -1445,7 +1445,7 @@ Contact: info@alleshealth.com.
 
 
 (288 characters)",semantic,ollama,gemma3:27b,openai
-AlpyX,https://www.alpyx.fr/,alpyx.fr,4264,1273,"AlpyX designs & produces X-Ray crystal optics for analysis systems (spectrometry - WDXRF/EDXRF, diffractometry). These optics shape & monochromatize X-Ray beams to optimize detector information. Key parameters include 2D spacing, reflectivity, & wavelength resolution. AlpyX offers Johann & Johansson optics for beam focusing.
+AlpyX,https://www.alpyx.fr/,,alpyx.fr,4264,1273,"AlpyX designs & produces X-Ray crystal optics for analysis systems (spectrometry - WDXRF/EDXRF, diffractometry). These optics shape & monochromatize X-Ray beams to optimize detector information. Key parameters include 2D spacing, reflectivity, & wavelength resolution. AlpyX offers Johann & Johansson optics for beam focusing.
 
 **Contact:** contact@alpyx.fr, 354 voie Magellan, 73800 Sainte-Hélène-du-Lac, France. 
 
@@ -1460,7 +1460,7 @@ AlpyX SAS designs & manufactures high-precision X-Ray optics (channel cut, flat 
 **Contact:** contact@alpyx.fr, +33 4 79 26 67 41, [https://www.alpyx.fr/products-1](https://www.alpyx.fr/products-1)
 
 **Address:** Bâtiment Cleanspace, 354 voie Magellan, 73800 Sainte-Hélène-du-Lac, FRANCE. SIRET: 811 719 681 00017.",semantic,ollama,gemma3:27b,openai
-Alto Health,https://www.altohealth.io/,altohealth.io,28674,5014,"## Alto Health Summary
+Alto Health,https://www.altohealth.io/,,altohealth.io,28674,5014,"## Alto Health Summary
 
 Alto Health offers an AI-powered automation platform for specialist medical practices, streamlining referral processing & patient preparation. It aims to reduce administrative workload (by 75%) & accelerate referral-to-treatment times (by 85%). 
 
@@ -1533,7 +1533,7 @@ Alto Health provides personalized exercise and nutrition plans focused on holist
 
 
 (178 characters)",semantic,ollama,gemma3:27b,openai
-amaise,https://www.amaise.com/,amaise.com,96154,10816,"## amaise Summary:
+amaise,https://www.amaise.com/,,amaise.com,96154,10816,"## amaise Summary:
 
 amaise is an AI-powered claims intelligence platform for insurers, focused on accelerating & improving injury claim resolution. It analyzes *full* case files (beyond medical records) to enhance accuracy & reduce costs. 
 
@@ -1676,7 +1676,7 @@ Amaise offers tailored solutions for:
 *   **Seamless Integration:** Designed to integrate with existing systems with minimal disruption.
 *   **Out-of-the-Box Solutions:**  Offers pre-built solutions for quick deployment.
 *   **Scalable:**  Adapts to changing business ...",semantic,ollama,gemma3:27b,openai
-Amnexis,https://amnexis.com/,amnexis.com,16035,2780,"## Amnexis Holding Ltd. - Summary
+Amnexis,https://amnexis.com/,,amnexis.com,16035,2780,"## Amnexis Holding Ltd. - Summary
 
 **Services & Data:** Amnexis provides IT & system administration, hosting, research & development, marketing, and customer support services. They collect & process personal data including identity, contact, technical, profile, usage, marketing, & location data to improve services, marketing, & business operations.
 
@@ -1717,7 +1717,7 @@ Amnexis offers services accessible via their website, requiring user registratio
 **Transparency/Access:** Terms of Use, Privacy Policy, Data Processing Agreement, and Sub-processor list are publicly available on the website. A user manual (v1.0) is also provided.
 
 **Contact:** info@amnexis.com or Amnexis Holding Limited, Guinness Enterprise Centre, Dublin 8, Ireland.",semantic,ollama,gemma3:27b,openai
-Anael Logiciel de sante,https://www.anael.fr/,anael.fr,92682,15481,"## ANAEL 6 Summary:
+Anael Logiciel de sante,https://www.anael.fr/,,anael.fr,92682,15481,"## ANAEL 6 Summary:
 
 ANAEL 6 is a multi-disciplinary telehealth software with 29+ years of experience, certified SESAM-Vitale 1.40 & SCOR compliant. It’s a customizable solution, adapting to user needs. Details regarding data handled, monetization, clients, partners & access methods are not provided in this segment. 
 
@@ -1953,7 +1953,7 @@ They prioritize data security with technical measures.
 
 
 (Character count: 987)",semantic,ollama,gemma3:27b,openai
-"Anam&apos,Note",https://anamnote.com/,anamnote.com,25036,5428,"Anam Note is a French health IT company based in Nancy, specializing in digital solutions for hospitals. They offer a next-generation Electronic Health Record (EHR) focused on data structuring, integrated research assistance, semi-automatic procedure coding, and optimized collaborative workflows. Key features include enhanced security and customization. The company aims to improve transparency & secure collaboration among healthcare professionals. No monetization details or client list provided in this segment.
+"Anam&apos,Note",https://anamnote.com/,,anamnote.com,25036,5428,"Anam Note is a French health IT company based in Nancy, specializing in digital solutions for hospitals. They offer a next-generation Electronic Health Record (EHR) focused on data structuring, integrated research assistance, semi-automatic procedure coding, and optimized collaborative workflows. Key features include enhanced security and customization. The company aims to improve transparency & secure collaboration among healthcare professionals. No monetization details or client list provided in this segment.
 
 ## Summary:
 
@@ -2008,7 +2008,7 @@ Okay, this is a *very* comprehensive document detailing the challenges and ineff
 *   **Integration of Systems:**  Improving integration between different IT systems to ensure seamless data sharing.
 *   **GHT (Groupement Hospitalier de Territoire - Hospital Grouping) Opportunities:** Leveraging the organizational structure of GHTs to share resources, standardize processes, and improve efficiency.
 *   **Focus on Time Recovery:**  The primary goal s...",semantic,ollama,gemma3:27b,openai
-Anamnese,https://www.anamnese.care/,anamnese.care,77954,13525,"## Anamnèse Summary
+Anamnese,https://www.anamnese.care/,,anamnese.care,77954,13525,"## Anamnèse Summary
 
 Anamnèse offers a modular e-health platform & software suite (Citana, Médana, Prévana) to digitize & coordinate patient pathways, focusing on prevention, care coordination, & telehealth. 
 
@@ -2182,7 +2182,7 @@ Given the extensive product offerings and target customers, here's a breakdown o
 *   **Product Managers:**  Defining and launching new features and products.
 *   **UX/UI Designers:**  Creating user-friendly interfaces for healthcare professionals and patients.
 *   **Sales & Marketing Professionals:**  Targeting h...",semantic,ollama,gemma3:27b,openai
-Andaman7,https://www.andaman7.com/,andaman7.com,45104,7783,"## Andaman7 Summary
+Andaman7,https://www.andaman7.com/,,andaman7.com,45104,7783,"## Andaman7 Summary
 
 Andaman7 is a patient-centric health platform enabling individuals to collect, manage, and control their personal health data from 7000+ US healthcare facilities (80% coverage). It offers a mobile app & HIP (Health Intermediation Platform) for secure data exchange. 
 
@@ -2299,7 +2299,7 @@ Available on iOS & Android. The company is seeking strategic investment to expan
 
 
 (398 characters)",semantic,ollama,gemma3:27b,openai
-Anita Systems,https://www.anitasystems.com/,anitasystems.com,21544,4149,"## Anita Systems - Summary
+Anita Systems,https://www.anitasystems.com/,,anitasystems.com,21544,4149,"## Anita Systems - Summary
 
 Anita Systems offers a cloud-based practice management system (PMS) – Anita Dental – for dental clinics, focusing on efficiency & patient experience. Key features include automated recalls, digital treatment plans, online booking, patient portal (MyAnita) with digital health forms, and direct integration with HELFO & NAV – eliminating the need for NHN for some functions. 
 
@@ -2352,7 +2352,7 @@ Algenius AI leverages data science to deliver predictive analytics & insights. S
 **Clients/Partners:** HELFO mentioned as a recent topic (likely a client/partner or area of focus).
 
 **Contact:** Not provided in this segment.",semantic,ollama,gemma3:27b,openai
-Antwork (Medical Records Systems),https://cabgroup.se/se/halso---och-sjukvard/sgx-journalsystem.html,cabgroup.se,8203,2224,"SGX is a comprehensive EMR system for private healthcare providers in Sweden, serving those connected to regional healthcare, corporate clients, insurers, & private patients. It supports various professions including physiotherapists, chiropractors, doctors, nurses & psychologists. 
+Antwork (Medical Records Systems),https://cabgroup.se/se/halso---och-sjukvard/sgx-journalsystem.html,,cabgroup.se,8203,2224,"SGX is a comprehensive EMR system for private healthcare providers in Sweden, serving those connected to regional healthcare, corporate clients, insurers, & private patients. It supports various professions including physiotherapists, chiropractors, doctors, nurses & psychologists. 
 
 Key features include customizable templates, anatomical imaging for pain/treatment documentation, and aims to reduce administrative burden. SGX is transitioning to a fully web-based system, offering access across devices. It has been developed with continuous customer feedback since the late 90s. 
 
@@ -2381,7 +2381,7 @@ SGX is a journal system primarily for physiotherapists, now used by multiple pro
 
 
 (497 characters)",semantic,ollama,gemma3:27b,openai
-Aparito,https://www.aparito.com/,aparito.com,54912,9036,"## Aparito Summary
+Aparito,https://www.aparito.com/,,aparito.com,54912,9036,"## Aparito Summary
 
 Aparito (a subsidiary of Eli Lilly) digitizes clinical trials via the Atom5 eCOA platform, capturing data from video assessments, wearables, ePROs, and telemedicine. It offers remote patient onboarding & eConsent, multilingual questionnaires, and symptom/event diaries. 
 
@@ -2491,7 +2491,7 @@ Aparito (a subsidiary of Eli Lilly) develops the Atom5 platform for remote patie
 
 
 (Character count: 1386)",semantic,ollama,gemma3:27b,openai
-Apenio,https://www.apenio.de/,apenio.de,77499,11750,"## apenio Summary (under 2000 characters)
+Apenio,https://www.apenio.de/,,apenio.de,77499,11750,"## apenio Summary (under 2000 characters)
 
 apenio offers a digital patient documentation system for hospitals, streamlining workflows & enhancing care. It supports diverse user groups (nursing, physicians, therapists) with customizable modules & integrates with existing KIS via SSO. 
 
@@ -2609,7 +2609,7 @@ apenio offers cloud-based software & a standardized nursing data classification 
 **Monetization:** Free access for educational institutions. Revenue generated through training/lectures (travel costs + reduced rates) & potentially data access for research (not explicitly stated).
 
 **Contact:** Felix Dorn, Director Sales & Business Development, +49 (0) 421 365 122 92, felix.dorn@apenio.de.",semantic,ollama,gemma3:27b,openai
-Apotti,https://www.apotti.fi/,apotti.fi,83585,13581,"## Yhteenveto Oy Apotti Ab:n tiedoista
+Apotti,https://www.apotti.fi/,,apotti.fi,83585,13581,"## Yhteenveto Oy Apotti Ab:n tiedoista
 
 Tässä on yhteenveto Oy Apotti Ab:n tarjoamista tiedoista, jaoteltuna eri osa-alueisiin:
 
@@ -2820,7 +2820,7 @@ Oy Apotti Ab is a joint venture (Helsinki, HUS, Vantaa/Kerava, Länsi-Uusimaa) p
 
 
 (Character count: 1589)",semantic,ollama,gemma3:27b,openai
-Aria Health,https://www.myaria.health/,myaria.health,103582,19532,"## Summary of Aria Marketplace Terms of Use
+Aria Health,https://www.myaria.health/,,myaria.health,103582,19532,"## Summary of Aria Marketplace Terms of Use
 
 This is a comprehensive summary of the Aria Marketplace Terms of Use, covering key aspects for users.  It's lengthy due to the detail in the original document, but aims to be clear and organized.
 
@@ -3121,7 +3121,7 @@ Aria is a blockchain-based platform connecting citizens & life science organizat
 
 
 (Character count: 998)",semantic,ollama,gemma3:27b,openai
-Arkhn,https://www.arkhn.com/,arkhn.com,46432,5684,"Arkhn offers an AI-powered assistant for rapidly generating patient reports from medical documents (Word, PDF, scans). It analyzes documents & drafts reports in ~1 minute, with a follow-up chat function for detailed queries. 
+Arkhn,https://www.arkhn.com/,,arkhn.com,46432,5684,"Arkhn offers an AI-powered assistant for rapidly generating patient reports from medical documents (Word, PDF, scans). It analyzes documents & drafts reports in ~1 minute, with a follow-up chat function for detailed queries. 
 
 **Data:** Handles diverse patient medical records. 10M+ records already integrated. Supports FHIR data format via the OSIRIS project (oncology data standardization).
 
@@ -3202,7 +3202,7 @@ Arkhn offers a suite of data solutions for healthcare, focusing on data centrali
 
 
 (Character count: 998)",semantic,ollama,gemma3:27b,openai
-Artificy,https://praxislena.de/,praxislena.de,17284,3361,"## Lena - Summary
+Artificy,https://praxislena.de/,,praxislena.de,17284,3361,"## Lena - Summary
 
 **Services:** Lena is an AI-powered transcription & documentation tool for physician practices, automatically converting patient-doctor conversations into structured notes. It functions as a “digital medical assistant.”
 
@@ -3259,7 +3259,7 @@ Lena, developed by Artificy GmbH, is a digital solution automating documentation
 
 
 (Character count: 998)",semantic,ollama,gemma3:27b,openai
-Bray Leino Software,https://www.brayleino.co.uk/,brayleino.co.uk,14766,2068,"Brayleino offers marketing data & automation services, utilizing their GDPR-compliant TARGETR tool. This tool leverages mobile data to identify & locate audiences for multi-media campaigns, providing real-time & location-based targeting. 
+Bray Leino Software,https://www.brayleino.co.uk/,,brayleino.co.uk,14766,2068,"Brayleino offers marketing data & automation services, utilizing their GDPR-compliant TARGETR tool. This tool leverages mobile data to identify & locate audiences for multi-media campaigns, providing real-time & location-based targeting. 
 
 Services include predictive modeling, advanced analytics to quantify sales drivers & optimize marketing spend, and strategic alignment. They emphasize data-driven decisions & maximizing ROI. 
 
@@ -3288,7 +3288,7 @@ Individuals have rights regarding their data (access, correction, erasure, etc.)
 
 
 (399 characters)",semantic,ollama,gemma3:27b,openai
-Bridge It Solutions,https://www.evelon.no/,evelon.no,60656,9477,"２０２４年５月２０日現在、このテキストから抽出できる情報を以下にまとめます。
+Bridge It Solutions,https://www.evelon.no/,,evelon.no,60656,9477,"２０２４年５月２０日現在、このテキストから抽出できる情報を以下にまとめます。
 
 **Evelonの提供サービスと製品:**
 
@@ -3442,7 +3442,7 @@ Evelon provides data analysis services utilizing Python & visualization, functio
 **Link:** [https://www.evelon.no/tjenester/kom-i-gang-med-microsoft-365-copilot](https://www.evelon.no/tjenester/kom-i-gang-med-microsoft-365-copilot)
 
 Evelon provides sales contact information via their website: [https://www.evelon.no/kontakt-oss-salg](https://www.evelon.no/kontakt-oss-salg). The text segment focuses *solely* on contact details and doesn’t describe services, data handling, monetization, or clients. It is an invitation for potential customers to initiate contact.",semantic,ollama,gemma3:27b,openai
-BridgeHead (Medical Records Systems),https://www.bridgeheadsoftware.com/,bridgeheadsoftware.com,22057,3756,"BridgeHead Software provides data management solutions for healthcare organizations, focusing on consolidation, storage, protection & sharing of patient data. 
+BridgeHead (Medical Records Systems),https://www.bridgeheadsoftware.com/,,bridgeheadsoftware.com,22057,3756,"BridgeHead Software provides data management solutions for healthcare organizations, focusing on consolidation, storage, protection & sharing of patient data. 
 
 **Key offerings:** HealthStore (clinical data repository), RAPid (data protection/backup & archiving), & solutions for legacy application retirement & enterprise imaging (VNA). They also offer specialized data protection for MEDITECH EHR systems.
 
@@ -3485,7 +3485,7 @@ BridgeHead Software offers data management solutions for healthcare, including i
 (Character count: 1188)
 
 Bridgehead Software offers data integration & health data warehousing solutions. They specialize in connecting disparate clinical data sources for improved analytics & reporting. Contact information is available via their website: [https://www.bridgeheadsoftware.com/contact-us-2/](https://www.bridgeheadsoftware.com/contact-us-2/). No details on data types, monetization, clients or access methods are present in this segment.",semantic,ollama,gemma3:27b,openai
-BT Clinical Computing,https://www.btclinicalcomputing.com/,btclinicalcomputing.com,18480,2912,"## BT Clinical Computing - Summary
+BT Clinical Computing,https://www.btclinicalcomputing.com/,,btclinicalcomputing.com,18480,2912,"## BT Clinical Computing - Summary
 
 BT Clinical Computing specializes in structuring medical data using **SNOMED CT**, transforming unstructured text into intelligent, coded data. They offer solutions for **data warehousing, parsing, and terminology management**, enabling **secondary coding (ICD-10), patient summaries, clinical research, and decision support**. 
 
@@ -3524,7 +3524,7 @@ BT Clinical Computing specializes in structuring medical data using SNOMED CT, o
 **Social Media:** LinkedIn (https://be.linkedin.com/in/bt-clinical-computing-a35464121), Twitter (https://twitter.com/btclincomputing). 
 
 Their glossary includes 170K+ terms (French/Dutch) + NRC extension, continuously improved by users & internal teams.",semantic,ollama,gemma3:27b,openai
-Cambio Healthcare Systems,https://www.cambiogroup.com/,cambiogroup.com,27297,4543,"Cambio Group offers comprehensive healthcare information systems including COSMIC (EHR, Nordic leader), CIS (patient-centric data), & CDS (clinical decision support). They also provide Cambio Device Connectivity for real-time data integration & FRISQ Care—a solution improving care team collaboration & patient engagement, integrated with EHR systems. 
+Cambio Healthcare Systems,https://www.cambiogroup.com/,,cambiogroup.com,27297,4543,"Cambio Group offers comprehensive healthcare information systems including COSMIC (EHR, Nordic leader), CIS (patient-centric data), & CDS (clinical decision support). They also provide Cambio Device Connectivity for real-time data integration & FRISQ Care—a solution improving care team collaboration & patient engagement, integrated with EHR systems. 
 
 The company utilizes patient data (clinical, device) to enhance decision-making & care coordination. 
 
@@ -3583,7 +3583,7 @@ Cambio Healthcare Systems is a leading Scandinavian e-health provider with a gro
 
 
 (398 characters)",semantic,ollama,gemma3:27b,openai
-Carasent (STO: CARA),https://carasent.com/,carasent.com,21697,2268,"## Carasent Group Summary
+Carasent (STO: CARA),https://carasent.com/,,carasent.com,21697,2268,"## Carasent Group Summary
 
 Carasent Group develops & delivers mission-critical software solutions for healthcare, rehabilitation & occupational health. Core offerings include EHR/EMR systems (WEBDOC, METODIKA, AD CURIS, AD OPUS, DATA-AL, DATA-CUR, WEBCUR), ecosystem services, BI tools (MEDRAVE), & partner integrations. 
 
@@ -3616,7 +3616,7 @@ Contact information is provided for investor relations (Svein-Martin Bjørnstad,
 
 
 **Character Count:** 978",semantic,ollama,gemma3:27b,openai
-Cascador Health,https://cascador.health/,cascador.health,38056,5914,"Cascador Health unlocks the value of Real-World Data (RWD) from European healthcare providers, transforming it into Real-World Evidence for life sciences & healthcare improvement. They offer solutions for Market Access, Clinical Evidence & Therapy Adoption (via “Cascador Specialties”). 
+Cascador Health,https://cascador.health/,,cascador.health,38056,5914,"Cascador Health unlocks the value of Real-World Data (RWD) from European healthcare providers, transforming it into Real-World Evidence for life sciences & healthcare improvement. They offer solutions for Market Access, Clinical Evidence & Therapy Adoption (via “Cascador Specialties”). 
 
 Data types include health records, claims data & patient-reported outcomes, integrated via their “Cascador Edge/Merge” platform. They focus on data creation, building compliant registries for multi-use research. 
 
@@ -3704,7 +3704,7 @@ Cascador Health BV is a Belgium-based health data company (VAT BE0761 744 166). 
 **Transparency:** Offers privacy & cookie policies accessible on their website, with consent management options. 
 
 **Data Practices:** Details regarding specific data types, monetization, clients & partners are not present in this segment.",semantic,ollama,gemma3:27b,openai
-Castor,https://www.castoredc.com/,castoredc.com,98575,13677,"## Castor EDC Summary
+Castor,https://www.castoredc.com/,,castoredc.com,98575,13677,"## Castor EDC Summary
 
 Castor is a cloud-based platform offering electronic data capture (EDC), eConsent, and ePRO solutions for clinical trials, medical device studies, and academic research. It supports decentralized, hybrid, and traditional trial designs. 
 
@@ -3902,7 +3902,7 @@ Castor is a cloud-based clinical trial technology platform. It's designed to str
 *   **Customer Support:** Responsive support with quick response times.
 *   **Cost-Effectiveness:**  Offers a competitive pricing model, especially for smaller companies.
 *   **Innovation:** Continuously developin...",semantic,ollama,gemma3:27b,openai
-CCube Solutions,https://novevasoftwaregroup.com/,novevasoftwaregroup.com,46224,6897,"## Noveva Software Group Summary:
+CCube Solutions,https://novevasoftwaregroup.com/,,novevasoftwaregroup.com,46224,6897,"## Noveva Software Group Summary:
 
 Noveva Software Group provides cost-effective software solutions to the UK public sector, particularly the NHS, focusing on operational efficiency & cost savings. They’ve served this sector for over 20 years, prioritizing compliance, security, & reliability. Details on specific data handled, access methods, monetization, clients & contact info are not present in this segment.
 
@@ -4003,7 +4003,7 @@ Mind Of My Own offers digital participation tools enabling children to self-repo
 **Clients:** Early help teams, social care, family support, youth justice.
 
 **Contact:** info@novevasoftwaregroup.com, https://novevasoftwaregroup.com/contact-us/ , https://novevasoftwaregroup.com/book-a-demo/",semantic,ollama,gemma3:27b,openai
-Celerato,https://www.celerato.ch/en,celerato.ch,9696,2304,"## Celerato Summary
+Celerato,https://www.celerato.ch/en,,celerato.ch,9696,2304,"## Celerato Summary
 
 Celerato is a Swiss software company offering **SynReport**, a Level 6 structured reporting tool for pathology (cancer & non-cancer, cytopathology). It provides software (cloud/on-premise) & intelligent, multilingual digital forms aligned with **ICCR, WHO, & TNM standards**. 
 
@@ -4050,7 +4050,7 @@ This segment focuses on access requests & contact methods, lacking details on sp
 
 
 (Character count: 448)",semantic,ollama,gemma3:27b,openai
-Cerebro ,https://www.cerebro-health.com/,cerebro-health.com,1425,834,"## Cerebro Summary:
+Cerebro ,https://www.cerebro-health.com/,,cerebro-health.com,1425,834,"## Cerebro Summary:
 
 Cerebro is a platform designed to reduce workload for general practitioners by suggesting efficient task delegation to nurses (in-office or at nearby posts) based on Electronic Health Record (EHR) data. The platform supports, but does not override, physician decision-making; doctors retain final responsibility. 
 
@@ -4066,7 +4066,7 @@ The company combines medical expertise with software development & data analysis
 (Character count: 814)
 
 Please provide the text you would like me to summarize. I need the content following ""E-mail Verzenden"" to fulfill your request. I am ready when you are!",semantic,ollama,gemma3:27b,openai
-Cisiv,https://cisiv.com/,cisiv.com,21768,2494,"Cisiv provides a technology platform, Baseline Plus, for collecting & curating real-world data (RWD) crucial for clinical & post-market research of drugs & devices. They focus on late-phase studies, offering tools for data capture, eConsent, surveys, & expanded access programs. 
+Cisiv,https://cisiv.com/,,cisiv.com,21768,2494,"Cisiv provides a technology platform, Baseline Plus, for collecting & curating real-world data (RWD) crucial for clinical & post-market research of drugs & devices. They focus on late-phase studies, offering tools for data capture, eConsent, surveys, & expanded access programs. 
 
 **Data handled:** Patient & physician data (effectiveness, safety, experience), prevalence/incidence data.
 
@@ -4107,7 +4107,7 @@ Cisiv offers data collection & analysis services for post-market research, inclu
 **Access/Transparency:** Data collection via surveys, registries, & chart reviews. Contact via website for details & expert consultation. 
 
 **Monetization:** Services provided to clients (pharma, biotech, medtech) likely on a fee-for-service basis.",semantic,ollama,gemma3:27b,openai
-Clanwilliam Group,https://www.clanwilliam.com/,clanwilliam.com,100762,11935,"ීම්, shredding, secure deletion, etc.)_. We have a dedicated retention schedule that details the type of personal data, the retention period, the legal basis for retention, and the disposal method. This schedule is reviewed and updated regularly to ensure compliance with the latest regulations and best practices. 
+Clanwilliam Group,https://www.clanwilliam.com/,,clanwilliam.com,100762,11935,"ීම්, shredding, secure deletion, etc.)_. We have a dedicated retention schedule that details the type of personal data, the retention period, the legal basis for retention, and the disposal method. This schedule is reviewed and updated regularly to ensure compliance with the latest regulations and best practices. 
 
 **Key Takeaways & Summary of Data Protection Practices:**
 
@@ -4234,7 +4234,7 @@ HealthLink offers a “Professional” service, initially free until early 2026.
 
 
 (Character count: 249)",semantic,ollama,gemma3:27b,openai
-Clevermed,https://www.systemc.com/healthcare/,systemc.com,81042,10112,"System C provides a suite of healthcare software solutions including EPR systems (CareFlow EPR, BadgerNet Maternity & Neonatal), medicines management (CareFlow Medicines Management), oncology solutions (Chemocare), and child health records (CarePlus). They also offer bespoke software development, including AI applications. 
+Clevermed,https://www.systemc.com/healthcare/,,systemc.com,81042,10112,"System C provides a suite of healthcare software solutions including EPR systems (CareFlow EPR, BadgerNet Maternity & Neonatal), medicines management (CareFlow Medicines Management), oncology solutions (Chemocare), and child health records (CarePlus). They also offer bespoke software development, including AI applications. 
 
 Data handled includes patient medical history, prescriptions, immunizations, developmental checks, and clinical workflows. Solutions aim to integrate hospital & community care, improve patient safety, and streamline documentation. 
 
@@ -4371,7 +4371,7 @@ System C offers CareFlow, a suite of integrated digital solutions for medicines 
 **Benefits:** improved patient safety, reduced transcription errors, streamlined workflows, potential cost savings (benefits calculator available), & enhanced family engagement (Baby Diary). System C provides training & specialist clinical support. Data flows between Maternity & Neonatal modules. 
 
 **Resources:** Brochure, factsheet, benefits calculator, & contact options available on the System C website.",semantic,ollama,gemma3:27b,openai
-Climedo,https://climedo.de/,climedo.de,16757,2391,"Climedo is an eClinical platform supporting pharmaceutical & biotech studies (Phases I-IV, interventional/NIS) & Real-World Data (RWD) collection. It offers EDC, eCRF, ePRO & eSurveys for streamlined, high-quality clinical data capture. 
+Climedo,https://climedo.de/,,climedo.de,16757,2391,"Climedo is an eClinical platform supporting pharmaceutical & biotech studies (Phases I-IV, interventional/NIS) & Real-World Data (RWD) collection. It offers EDC, eCRF, ePRO & eSurveys for streamlined, high-quality clinical data capture. 
 
 **Data:** Collects clinical & patient-reported outcomes from >1.2M patients, generating 36M+ data points. Focus on improving data quality via direct feedback & paperless capture.
 
@@ -4396,7 +4396,7 @@ Climedo is an eClinical platform supporting pharmaceutical & biotech studies (Ph
 Key features include real-time data visualization & a focus on patient compliance (90% reported). The platform is validated & compliant with 21 CFR Part 11. Pricing details are available with FAQs addressing costs related to setup, projects, licenses & support. 
 
 Clients include Pharma (Stratifyer, PDT, Acandis etc.) & medical device companies (Getinge, BEGO Implant Systems). Climedo recently secured €5M in seed funding & offers support for EU MDR compliance. Detailed knowledge base & onboarding support are available.",semantic,ollama,gemma3:27b,openai
-Clinical Computing,https://constellationkidney.com/,constellationkidney.com,44757,5809,"CKG Intelligence provides a unified data platform & RCM services for dialysis providers, integrating clinical, billing & operational data via HL7, FHIR & HIE. Key offerings include: data dashboards covering revenue, clinical outcomes & operational efficiency (powered by Renal AI); and a fully managed RCM service utilizing CKG Focus (dialysis-specific billing software) for claim management & denial resolution. 
+Clinical Computing,https://constellationkidney.com/,,constellationkidney.com,44757,5809,"CKG Intelligence provides a unified data platform & RCM services for dialysis providers, integrating clinical, billing & operational data via HL7, FHIR & HIE. Key offerings include: data dashboards covering revenue, clinical outcomes & operational efficiency (powered by Renal AI); and a fully managed RCM service utilizing CKG Focus (dialysis-specific billing software) for claim management & denial resolution. 
 
 Benefits include improved revenue, reduced administrative burden, & optimized clinical decision-making via AI-driven insights. Data access is role-based. 
 
@@ -4483,7 +4483,7 @@ This company collects & processes personal data from B2B representatives & websi
 
 
 **Character Count:** 1494",semantic,ollama,gemma3:27b,openai
-Clinigrid,https://www.clinityx.com/,clinityx.com,10512,1933,"Clinityx specializes in health data warehousing, Real-World Data (RWD) analysis, and linking to the French national health database (SNDS). They offer end-to-end services including study design, data collection (EMRED, SEDCe, CECe, PRO, EDC), secure data hosting (“Bulle sécurisée”), and advanced analytics using Machine Learning. 
+Clinigrid,https://www.clinityx.com/,,clinityx.com,10512,1933,"Clinityx specializes in health data warehousing, Real-World Data (RWD) analysis, and linking to the French national health database (SNDS). They offer end-to-end services including study design, data collection (EMRED, SEDCe, CECe, PRO, EDC), secure data hosting (“Bulle sécurisée”), and advanced analytics using Machine Learning. 
 
 **Data handled:** Clinical, biological, genomic, radiological, and medico-administrative data from warehouses, registries, cohorts, and the SNDS (PMSI, SNIIRAM).
 
@@ -4508,7 +4508,7 @@ Cegedim.cloud (via Clinityx) offers Magellan, a data warehouse solution providin
 **Compliance:** ISO 27001, 20000, HDS, 27017, 27018 certified. 
 
 **Contact:** Clinityx, 137 rue d'Aguesseau, 92100 Boulogne-Billancourt, France. [clinityx.com](http://clinityx.com)",semantic,ollama,gemma3:27b,openai
-Clynxx,https://www.clynxx.com/,clynxx.com,28663,4414,"## Clynxx Summary (Character Count: 1798)
+Clynxx,https://www.clynxx.com/,,clynxx.com,28663,4414,"## Clynxx Summary (Character Count: 1798)
 
 Clynxx is a UK-based provider of electronic prescription and diagnostic services, operating under CLYNXX Limited (Co. No. 10333306). Their core offering, FreeRx, is an advanced electronic private prescription system compliant with UK regulations, dispatching prescriptions via SMS/email to any UK/EU pharmacy. 
 
@@ -4564,7 +4564,7 @@ Clynxx provides prescription services, facilitating electronic prescription toke
 
 
 (Character count: 389)",semantic,ollama,gemma3:27b,openai
-Codoc,https://www.codoc.co/fr,codoc.co,53689,7327,"## codoc - Comprehensive Overview & Key Features
+Codoc,https://www.codoc.co/fr,,codoc.co,53689,7327,"## codoc - Comprehensive Overview & Key Features
 
 Here's a comprehensive overview of codoc, extracted from the provided text, categorized for clarity. This includes their solutions, target audience, key features, and value proposition.
 
@@ -4689,7 +4689,7 @@ Key features include a platform informing 1M+ patients (transparency) & accelera
 
 
 (Character count: 977)",semantic,ollama,gemma3:27b,openai
-Comunicare,https://www.comunicare.be/,comunicare.be,262653,25518,"felizmente, não tenho acesso a informações sobre a Comunicare Solutions SA ou sua aplicação. A informação que você forneceu é a única que tenho.
+Comunicare,https://www.comunicare.be/,,comunicare.be,262653,25518,"felizmente, não tenho acesso a informações sobre a Comunicare Solutions SA ou sua aplicação. A informação que você forneceu é a única que tenho.
 
 ## Comunicare Solutions Summary:
 
@@ -5042,7 +5042,7 @@ This segment focuses *solely* on contact details; no information regarding data 
 
 
 (Character count: 349)",semantic,ollama,gemma3:27b,openai
-Copra (Medical Record System),https://copra-system.de/,copra-system.de,24281,4021,"COPRA is a PDMS (Patient Data Management System) offering complete documentation of treatment & care for hospitals. It focuses on streamlined data access for physicians, nursing, & controlling departments—providing overviews of patient history, orders, treatment steps, & automated data transfer. 
+Copra (Medical Record System),https://copra-system.de/,,copra-system.de,24281,4021,"COPRA is a PDMS (Patient Data Management System) offering complete documentation of treatment & care for hospitals. It focuses on streamlined data access for physicians, nursing, & controlling departments—providing overviews of patient history, orders, treatment steps, & automated data transfer. 
 
 Key features include scalability, virtualization, high availability (using SQL Server & .NET), & customizable adjustments. COPRA emphasizes close collaboration with clients for continuous product development, positioning itself as a partner to healthcare professionals. 
 
@@ -5111,7 +5111,7 @@ COPRA is a patient data management system (PDMS) for hospitals, offering a compr
 
 
 **Character Count:** 1519",semantic,ollama,gemma3:27b,openai
-CrownID,https://www.crownid.com/,crownid.com,39213,6520,"CrownID, by DDML, Corp, is a solution focused on improving dental lab productivity & customer retention. It aims to reduce errors (reportedly by 30% for one client) by streamlining record access. 
+CrownID,https://www.crownid.com/,,crownid.com,39213,6520,"CrownID, by DDML, Corp, is a solution focused on improving dental lab productivity & customer retention. It aims to reduce errors (reportedly by 30% for one client) by streamlining record access. 
 
 **Services:** Offers tiered monthly subscriptions (“Cool Starter”, “Advanced Bundle”, “Elite Edition”) ranging from $579-$2635/month, based on the number of Dentists Served (DDS) – up to 50 DDS. Includes unlimited cases, labs, & users. Offers “Premium Onboarding” for process optimization.
 
@@ -5200,7 +5200,7 @@ CrownID is a platform connecting dentists, labs, and Dental Service Organization
 **Key Features:** Enables multi-office dentist linking (via DSO or CrownID support). User deletion requests handled by CrownID/DSO support.
 
 **Contact:** contact@crownid.com (general inquiries), support@crownid.com (support/user deletion).",semantic,ollama,gemma3:27b,openai
-Curastream Al,https://curastream.ai/,curastream.ai,13978,2278,"## CuraStream Summary
+Curastream Al,https://curastream.ai/,,curastream.ai,13978,2278,"## CuraStream Summary
 
 CuraStream is a Swedish healthtech company offering AI-powered documentation solutions for private & public healthcare providers. Their platform converts patient conversations into clinical notes, referrals & reports, streamlining workflows. 
 
@@ -5241,7 +5241,7 @@ CuraStream AI AB provides healthcare solutions with a focus on data security & i
 CuraStream AI AB is a Swedish company offering AI-based solutions for healthcare administration, specializing in tools to streamline medical record-keeping and improve workflows. Built by clinicians, their solutions are tailored through close collaboration with private & public healthcare providers. 
 
 They leverage expertise in clinical care, medical research & IT. Contact: info@curastreamai.com or via https://curastream.ai/contact. They handle medical records & healthcare administrative data.",semantic,ollama,gemma3:27b,openai
-Curecall,https://www.curecall.fr/,curecall.fr,93042,16616,"Curecall offers a patient-centric software solution streamlining therapeutic follow-up & improving patient-physician communication. It provides validated lifestyle/behavior recommendations (sleep, activity, stress, diet) tailored to patient conditions & automates secure SMS-based medical monitoring. 
+Curecall,https://www.curecall.fr/,,curecall.fr,93042,16616,"Curecall offers a patient-centric software solution streamlining therapeutic follow-up & improving patient-physician communication. It provides validated lifestyle/behavior recommendations (sleep, activity, stress, diet) tailored to patient conditions & automates secure SMS-based medical monitoring. 
 
 **Data:** Real-world patient data related to health & lifestyle is collected for improved tracking & adherence. 
 
@@ -5458,7 +5458,7 @@ Curecall automates pre & post-operative patient follow-up via SMS for ambulatory
 (Character count: 434)
 
 Curecall offers a user-based access control system for project data, differentiating between administrator, doctor, and paramedical roles. Administrators manage user access (including removal) & profile data; multiple admins are possible. Doctors have access to sensitive patient data, while access is limited for other roles. The platform features an interface for visualizing user roles & permissions within a project. Data handled includes user profiles & billing information.",semantic,ollama,gemma3:27b,openai
-D&S Datensysteme,https://ds-datensysteme.de/,ds-datensysteme.de,32397,4756,"## D S Datensysteme - Software Overview
+D&S Datensysteme,https://ds-datensysteme.de/,,ds-datensysteme.de,32397,4756,"## D S Datensysteme - Software Overview
 
 D S Datensysteme offers comprehensive software solutions for care providers, including client management, scheduling, billing, and payroll integration. 
 
@@ -5533,7 +5533,7 @@ See Google's privacy policies for details: [https://www.google.com/policies/priv
 
 
 (388 characters)",semantic,ollama,gemma3:27b,openai
-Dalza,https://www.dalza.com/,dalza.com,135979,18871,"## Dalza Summary:
+Dalza,https://www.dalza.com/,,dalza.com,135979,18871,"## Dalza Summary:
 
 Dalza is a platform focused on improving support for neurodivergent children, fostering collaboration between parents, educators, clinicians & therapists. It streamlines care, enables informed decisions & ensures continuity. 
 
@@ -5786,7 +5786,7 @@ Dalza is a platform designed to support neurodivergent children by connecting pa
 **Cost:** Offers a 30-day free trial.
 
 **Contact:** pioneers@dalza.com.",semantic,ollama,gemma3:27b,openai
-Data Lake,https://data-lake.co/,data-lake.co,99926,15858,"**Summary:**
+Data Lake,https://data-lake.co/,,data-lake.co,99926,15858,"**Summary:**
 
 This company develops registries – periodically updated databases – to advance research within specific therapeutic areas. They also offer patient support programs focused on improving access to optimal treatment. 
 
@@ -6027,7 +6027,7 @@ Data Lake is a Decentralized Science (DeSci) company focused on ethical, blockch
 
 
 (Character count: 998)",semantic,ollama,gemma3:27b,openai
-Data MATRIX,https://dm-matrix.com/,dm-matrix.com,1492,1265,"This platform offers a mobile application & website for live lottery (togel) access on all devices. It provides real-time lottery data, updated results, and easy login access with username/password. The service partners with established lottery agents, prioritizing player security. It functions as both a data provider *and* a lottery operator (""bandar angka""), offering daily, accurate updates and live results viewing on its homepage. It positions itself as a trusted, comprehensive source for lottery information and participation. No specific clients/partners beyond ""agen togel terkenal"" are mentioned, nor is a monetization model detailed. Contact information is not present in this segment.
+Data MATRIX,https://dm-matrix.com/,,dm-matrix.com,1492,1265,"This platform offers a mobile application & website for live lottery (togel) access on all devices. It provides real-time lottery data, updated results, and easy login access with username/password. The service partners with established lottery agents, prioritizing player security. It functions as both a data provider *and* a lottery operator (""bandar angka""), offering daily, accurate updates and live results viewing on its homepage. It positions itself as a trusted, comprehensive source for lottery information and participation. No specific clients/partners beyond ""agen togel terkenal"" are mentioned, nor is a monetization model detailed. Contact information is not present in this segment.
 
 
 
@@ -6038,7 +6038,7 @@ This text segment describes Ole777, an online lottery (togel) platform claiming 
 
 
 (Character count: 354)",semantic,ollama,gemma3:27b,openai
-Data-Al,https://data-al.de/,data-al.de,84144,11179,"## Zusammenfassung des Textes: Data-AL Praxissoftware
+Data-Al,https://data-al.de/,,data-al.de,84144,11179,"## Zusammenfassung des Textes: Data-AL Praxissoftware
 
 Dieser Text ist eine umfassende Marketing- und Informationsbroschüre für die Praxissoftware Data-AL. Hier eine Zusammenfassung der wichtigsten Punkte:
 
@@ -6204,7 +6204,7 @@ Data-Cur offers prescription management solutions, optimizing the process of iss
 **Monetization:** Not explicitly stated, likely software licensing/subscription.
 
 **Contact:** 0731 70 47 90-0, contact form (https://data-al.de/de/63/Kontaktformular.html), website for downloads/testing (https://data-al-app.de/, https://cdn.data-al.de/kunden/webedition/Setup.exe).",semantic,ollama,gemma3:27b,openai
-Deeplink Medical,https://www.imadis-groupe.fr/,imadis-groupe.fr,100760,16876,"## IMADIS Groupe: Comprehensive Overview - Key Takeaways
+Deeplink Medical,https://www.imadis-groupe.fr/,,imadis-groupe.fr,100760,16876,"## IMADIS Groupe: Comprehensive Overview - Key Takeaways
 
 Here's a breakdown of IMADIS Groupe, summarizing their services, technology, and core values, based on the provided text.  This is organized for clarity and impact.
 
@@ -6467,7 +6467,7 @@ IMADIS Groupe offers solutions for medical imaging data exchange & access, notab
 **Certifications:** ISO 27001, HDS, CE-marked medical device (ITIS). 
 
 **Contact:** [https://www.imadis-groupe.fr/contact/](https://www.imadis-groupe.fr/contact/) or commercial@imadis-groupe.fr for demos/info.",semantic,ollama,gemma3:27b,openai
-Definition Health,https://www.definitionhealth.co.uk/,definitionhealth.co.uk,69074,7815,"Dateien, die mit Definition Health in Verbindung stehen, sind:
+Definition Health,https://www.definitionhealth.co.uk/,,definitionhealth.co.uk,69074,7815,"Dateien, die mit Definition Health in Verbindung stehen, sind:
 
 * **LifeBox:** A digital pre-assessment tool for patients.
 * **Recovery:** A virtual ward solution for post-operative care and monitoring.
@@ -6579,7 +6579,7 @@ Key benefits include reduced face-to-face appointments (82% reduction in pilot),
 Partners include GamMed, Health Innovation Kent Surrey Sussex (Health Innovation KSS), Unity Insights & NHS England (via SBRI Healthcare funding). 
 
 They offer a contact form for healthcare professionals interested in their platform. Website: [https://www.abhi.org.uk/international/abhi-us-accelerator/](https://www.abhi.org.uk/international/abhi-us-accelerator/)",semantic,ollama,gemma3:27b,openai
-DeHealth,https://www.dehealth.app/,dehealth.app,85862,13467,"## DeHealth Summary
+DeHealth,https://www.dehealth.app/,,dehealth.app,85862,13467,"## DeHealth Summary
 
 DeHealth is a Web3 platform aiming to revolutionize healthcare through secure, decentralized data management. It offers a “Data-as-a-Service” (DPaaS) model, providing access to a vast medical data network (17M+ records) for research, healthcare improvement, and personalized wellness. 
 
@@ -6788,7 +6788,7 @@ DeHealth is a platform enabling healthcare institutions to securely share & mone
 **Access/Transparency:** Data remains anonymous; platform facilitates secure data sharing.
 **Key Features:** Supplier Cabinet dApp for reward management, API integration, real-time data verification.
 **Technology:** Utilizes blockchain (DHLT network) & MetaMask wallet for transactions.",semantic,ollama,gemma3:27b,openai
-Delphi (Enterprise Systems),https://delphiapp.ro/,delphiapp.ro,14098,3008,"## Delphi - Summary
+Delphi (Enterprise Systems),https://delphiapp.ro/,,delphiapp.ro,14098,3008,"## Delphi - Summary
 
 Delphi (by MEDEXA HEALTH SOLUTIONS SRL - contact@delphiapp.ro) offers practice management software for clinics, focusing on appointment scheduling, document management, and financial tracking. 
 
@@ -6833,7 +6833,7 @@ The app features billing history, team member management, notifications, & permi
 Data processing adheres to GDPR & national data protection laws; detailed information is available in the Privacy Policy (https://delphiapp.ro/politica-de-confidentialitate/) & Cookie Policy (https://delphiapp.ro/politica-de-cookies/). 
 
 Contact for data protection inquiries: contact@delphiapp.ro.",semantic,ollama,gemma3:27b,openai
-Delphyr,https://www.delphyr.ai/,delphyr.ai,42533,5468,"## Delphyr Summary:
+Delphyr,https://www.delphyr.ai/,,delphyr.ai,42533,5468,"## Delphyr Summary:
 
 Delphyr is a European healthcare AI provider offering a purpose-built platform for natural language generation & medical reference. It reduces physician admin time (up to 90%) via automated clinical note generation, patient summaries & overviews. 
 
@@ -6908,7 +6908,7 @@ The company is GDPR compliant, processing personal data according to EU regulati
 **Character Count:** 1578
 
 <unused3282>",semantic,ollama,gemma3:27b,openai
-DeltaVisio Software,https://www.deltavisio.de/,deltavisio.de,6985,1858,"deltaVisio Software GmbH provides laboratory software solutions including FluxLAB (LIS - order management, reporting, quality control), MegaOrder (order capture/automation), MegaReport (report generation - multiple output formats), & LdtBridge (analyzer connectivity via LDT, HL7, FHIR). 
+DeltaVisio Software,https://www.deltavisio.de/,,deltavisio.de,6985,1858,"deltaVisio Software GmbH provides laboratory software solutions including FluxLAB (LIS - order management, reporting, quality control), MegaOrder (order capture/automation), MegaReport (report generation - multiple output formats), & LdtBridge (analyzer connectivity via LDT, HL7, FHIR). 
 
 Data handled includes order details, reports, & potentially patient/sample data processed within the LIS. Website collects browser type, OS, referrer URL, hostname, request time & IP address via server logs – data *not* merged with other sources. 
 
@@ -6935,7 +6935,7 @@ deltaVisio Software GmbH (founded 2009) develops, maintains & distributes softwa
 
 
 (398 characters)",semantic,ollama,gemma3:27b,openai
-Dentist Plus,https://dentist-plus.com/,dentist-plus.com,92777,15732,"## Dentist Plus Summary
+Dentist Plus,https://dentist-plus.com/,,dentist-plus.com,92777,15732,"## Dentist Plus Summary
 
 Dentist Plus is a comprehensive online platform for dental clinic management, offering features like appointment scheduling, patient database management, financial & inventory accounting, and automated notifications. 
 
@@ -7198,7 +7198,7 @@ The system calculates totals & provides breakdowns within each category. Data is
 (Character count: 519)
 
 This segment details financial aspects & contact info. It states income is calculated from revenue + expenses + advance payments + balance top-ups. Contact is available via WhatsApp at +77010063600. No details on services, data, transparency, monetization, or clients are present in this excerpt.",semantic,ollama,gemma3:27b,openai
-DentLab Manager,https://www.dentlabmanager.com/,dentlabmanager.com,3782,1183,"DentLab Manager is a digital record system for dental technicians, established in 2010 and used by ~100 labs (primarily in Norway, also UK & Sweden). It streamlines workflow, documentation, traceability & billing (print, PDF, email, EHF), ensuring compliance with patient data regulations. 
+DentLab Manager,https://www.dentlabmanager.com/,,dentlabmanager.com,3782,1183,"DentLab Manager is a digital record system for dental technicians, established in 2010 and used by ~100 labs (primarily in Norway, also UK & Sweden). It streamlines workflow, documentation, traceability & billing (print, PDF, email, EHF), ensuring compliance with patient data regulations. 
 
 **Key features:** work-flow tracking with delay alerts, quality assurance/traceability (material & process data logging via barcode scanning), import handling (order documentation, English order info), & detailed earnings/customer statistics. The system is modular, scalable for labs of all sizes, and developed with input from users & the Norwegian Association of Dental Technicians.
 
@@ -7207,7 +7207,7 @@ DentLab Manager offers dental practice management software in three tiers: Stand
 The software tracks active orders & revenue. Integrates with accounting systems like Visma, Mamut & Tripletex. 
 
 **Contact:** sales@dentlabmanager.no, +47 993 86 541, Rauerskauveien 518, 1482 NITTEDAL, Norway.",semantic,ollama,gemma3:27b,openai
-DERMATOO,https://www.dermatoo.com/,dermatoo.com,23642,3940,"## Dermatoo Summary:
+DERMATOO,https://www.dermatoo.com/,,dermatoo.com,23642,3940,"## Dermatoo Summary:
 
 Dermatoo offers a wound management platform facilitating patient follow-up & data-driven treatment decisions across the entire patient journey (hospital, clinics, home care). Key features include automated wound documentation (image storage/sorting), patient history access via an intuitive triage system, & multi-site collaboration tools. 
 
@@ -7264,7 +7264,7 @@ Dermatoo is a Belgian company focused on digitalizing wound care, spun out of Io
 Dermatoo develops solutions for remote patient monitoring & data analysis, aiming to improve therapeutic strategies & home care. They’ve partnered with VistaCare to develop a mobile device for complex wound healing. 
 
 **Contact:** info@dermatoo.com, +32 499 61 14 47. Address: Avenue du Centenaire, 61, 4053 Embourg, Belgium. Data requests: data@dermatoo.com.",semantic,ollama,gemma3:27b,openai
-DesAcc,https://www.desacc.com/,desacc.com,28651,4466,"## DesAcc Summary
+DesAcc,https://www.desacc.com/,,desacc.com,28651,4466,"## DesAcc Summary
 
 DesAcc is a health data migration & management company (est. 1993) specializing in unlocking & transforming data from diverse sources (PACS, VNA, RIS, APLIS, CVIS, LIS, etc.) at scale – exceeding 500,000 studies/day. They offer data discovery, migration, & unlocking services, ensuring data continuity & accessibility for research & improved healthcare.
 
@@ -7333,7 +7333,7 @@ DeSacc specializes in data migration for healthcare systems, primarily radiology
 
 
 (Character count: 989)",semantic,ollama,gemma3:27b,openai
-DGTL Health,https://www.dgtlhealth.nl/,dgtlhealth.nl,16450,2807,"## DGTL Health Summary (under 2000 characters)
+DGTL Health,https://www.dgtlhealth.nl/,,dgtlhealth.nl,16450,2807,"## DGTL Health Summary (under 2000 characters)
 
 DGTL Health, founded in 2021, provides remote Holter analysis & assessment services, combining cardiology expertise with technology. They process ~50,000 studies/3yrs for hospitals & GPs in 6 countries. 
 
@@ -7372,7 +7372,7 @@ DGTL Health offers Holter analysis with a focus on rapid pre-classification of p
 **Certifications:** ISO27001:2017 & NEN7510-1:2017 A1:2020 certified, demonstrating commitment to data security & privacy.
 
 **Monetization:** Not explicitly stated in this segment.",semantic,ollama,gemma3:27b,openai
-Diabetes Solutions,https://www.mybody.health/,mybody.health,259925,37161,"Mybody.health offers personalized weight management diets for both women and men. The platform features diets validated by sources like Forbes Health, The Guardian, and the Validation Institute. Core offering centers around customized dietary plans, indicated by imagery of food bowls. Monetization appears to be direct-to-consumer via diet subscriptions/plans. No specific data types, access methods, key clients, partners, or contact information are detailed in this segment.
+Diabetes Solutions,https://www.mybody.health/,,mybody.health,259925,37161,"Mybody.health offers personalized weight management diets for both women and men. The platform features diets validated by sources like Forbes Health, The Guardian, and the Validation Institute. Core offering centers around customized dietary plans, indicated by imagery of food bowls. Monetization appears to be direct-to-consumer via diet subscriptions/plans. No specific data types, access methods, key clients, partners, or contact information are detailed in this segment.
 
 This company collects personal data to offer personalized plans, provide services, and manage subscriptions/communications. Data includes quiz responses (health, age, weight), contact/banking details, purchase history, & email addresses. 
 
@@ -7811,7 +7811,7 @@ This document outlines the company’s payment, refund, intellectual property, a
 Mybody.health primarily communicates with clients via email; a valid email address is required. Important agreement/service info is also published on their website/mobile app. Clients are responsible for retaining all communications. 
 
 Requests for copies of agreements/documents are directed to hello@mybody.health. Complaints regarding subscriptions, refunds, or services should also be emailed to this address. Disputes are governed by Texas law; informal resolution is required before claims. Clients can opt-out of arbitration within 30 days by emailing hello@mybody.health with specific information.",semantic,ollama,gemma3:27b,openai
-Dianovi,https://www.dianovi.com/,dianovi.com,8298,2302,"dianovi GmbH offers a platform (dianoviQM, dianoviCDS, & “Agents”) for healthcare quality assurance & revenue optimization. Services include intelligent review of medical documents, guideline-based recommendations, automated coding, KPI analysis, & treatment support. 
+Dianovi,https://www.dianovi.com/,,dianovi.com,8298,2302,"dianovi GmbH offers a platform (dianoviQM, dianoviCDS, & “Agents”) for healthcare quality assurance & revenue optimization. Services include intelligent review of medical documents, guideline-based recommendations, automated coding, KPI analysis, & treatment support. 
 
 Data handled: Patient treatment data, diagnoses, billing information. 
 
@@ -7850,7 +7850,7 @@ This company processes data under GDPR Art. 6, based on contractual necessity, l
 
 
 (Character count: 1499)",semantic,ollama,gemma3:27b,openai
-Docman (UK),https://www.oneadvanced.com/acquisitions/docman/,oneadvanced.com,5741,1526,"Docman, part of OneAdvanced Healthcare, provides document management & workflow solutions for ~37M patients in the UK (specifically England & Scotland). Key products include Docman 10X (GP document workflow), Docman Connect (clinical document transfer), & Docman AI (AI-powered workflow assistant). 
+Docman (UK),https://www.oneadvanced.com/acquisitions/docman/,,oneadvanced.com,5741,1526,"Docman, part of OneAdvanced Healthcare, provides document management & workflow solutions for ~37M patients in the UK (specifically England & Scotland). Key products include Docman 10X (GP document workflow), Docman Connect (clinical document transfer), & Docman AI (AI-powered workflow assistant). 
 
 These solutions streamline clinical correspondence, reducing admin burden & improving patient outcomes via secure, cloud-based systems. Docman handles various clinical document types, with a reported 73% reduction in GPs needing to review routine letters. 
 
@@ -7863,3 +7863,368 @@ This segment focuses on post-acquisition support & product details. Current & ne
 Customers can contact sales/expert consultants at 0330 343 4000 or request a callback. Information on Docman10X, Docman Connect & Docman AI is available via contacting the sales team. The acquisition does *not* appear to affect pricing. 
 
 Further details on OneAdvanced Healthcare solutions are available through their sales & support teams.",semantic,ollama,gemma3:27b,openai
+Vitagroup,https://www.vitagroup.ag/,Germany,vitagroup.ag,83598,15048,"vitagroup HIP revolutionizes healthcare through enhanced patient engagement, regional Electronic Health Records (EHRs) for population groups, real-time data-driven healthcare delivery, and secure EHR migration. Their open health data platform empowers healthcare systems to regain control of their data, fostering safer, smarter, and interconnected care. vitagroup HIP also supports research, analytics, and AI applications. With over 300 specialists nationwide, they develop advanced technological solutions for sustainable healthcare improvements. Their digital products and telemedicine offerings enable future-oriented care today. Recently, the vitagroup Health Dialog segment was sold to Legian Investment Partner AG, aiming to secure long-term development and explore new growth opportunities while maintaining continuity with the existing management team and key locations in Mannheim and Chemnitz. This partnership emphasizes financial stability and deep industry understanding in healthcare. vitagroup offers attractive benefits including interdisciplinary tasks, agile structures, extensive experience, mentoring, employee discounts, fitness programs, JobRad (bike leasing), and flexible hours. They collaborate with notable clients and partners for future-oriented projects, enhancing healthcare provision. For more information, contact vitagroup via email or their dedicated health intelligence platform.
+
+Since 2019, the company has collaborated with various healthcare entities to enhance patient care and data management. With AOK Bayern, they developed a digital case file for post-bariatric surgery patients, while AOK Niedersachsen saw the creation of digital tools for doctors and patients to improve regional healthcare. Partnerships with vitagroup (HIP) and Averbis (Health Discovery) enable comprehensive data utilization for healthcare providers. The Barmer project focuses on a health platform for primary prevention needs assessment. Collaborations with mkk, BMG, Charité, Deutsche Stiftung für chronisch Kranke, Digital Avantgarde, and Digital FortschrittsHubs Gesundheit aim to improve care through data integration and digital transformation. eHealthTec offers support for e-prescription processes. EHRbase, based on openEHR standards, serves as a foundation for healthcare data management. The EMPAIA consortium, including Charité, focuses on a KI-solution access platform for medical imaging diagnosis. With Evangelisches Krankenhaus Oldenburg, they're developing a shared GDM system. EY partners to promote openEHR as an international health data standard. Gedikom supports telemedicine for physician availability, and Generalitat de Catalunya collaborates on a unified electronic health record platform for Catalonia. Helmholtz collaboration involves SORMAS development for COVID-19 contact tracing.
+
+The health data company, vitagroup, operates in Germany, France, and Switzerland, partnering with the Herz-Hirn-Allianz since 2022 to reduce heart-circulatory diseases. They offer digital solutions like HIP for improving healthcare services. As an industrial partner, vitagroup collaborates with HiGHmed to develop technologies and infrastructures for research projects.
+
+In a partnership with IBM, they construct a pioneering clinical data platform in Catalonia, targeting unification and standardization of electronic health records for over 7.5 million residents. Vitagroup supports various entities including iKK Südwest, KBV, KVBW, KVB, KV Nordrhein, KVWL, Kreiskliniken Dillingen-Wertingen, and Marienhaus in healthcare services using their HIP platform.
+
+They work with Kyndryl, Medblocks, and Red Hat to develop comprehensive end-to-end clinical data platforms for Catalonia, emphasizing unification and homogenization of electronic health records. Vitagroup participates in the MII initiative, funded by the German Ministry for Education and Research, focusing on providing reliable and rapid access to medical data for research purposes, with HiGHmed as one of its key consortia.
+
+Their HIP platform adheres to the openEHR standard, ensuring structured storage of health data with flexibility, transparency, and future-proofing. Vitagroup also supports digital health data management systems like those being built by Pius Hospital and Evangelische Krankenhaus Oldenburg under the Krankenhauszukunftsgesetz.
+
+The company's economic responsibility involves addressing challenges in healthcare through technological innovation, aiming to simplify complexities arising from demographic changes and digital transformation. Vitagroup emphasizes ecological, social, and environmental criteria in its operations, including resource-efficient hardware provision, minimizing office space, utilizing modern energy-saving buildings, employing external certified data centers, promoting home office work, and supporting sustainable commuting options.
+
+Internally, vitagroup prioritizes employee health through preventive measures, safety protocols, fitness initiatives, and providing healthy food options. The company also engages in significant social activities via its foundations, reflecting a long-standing commitment to corporate social responsibility in Germany....
+
+The vitagroup, with subsidiaries like vitagroup health intelligence GmbH and vitasystems GmbH, focuses on transforming healthcare through improved patient engagement, regional EHRs for population groups, real-time data-driven healthcare delivery, secure data storage, research, analytics, and AI. They offer an open health data platform enabling healthcare systems to regain control over their data for safer, smarter, and interconnected care. The company emphasizes flexibility in work-life balance, with options like part-time employment, trust-based working hours, and home office. 
+
+Vitagroup supports various sectors including kindergartens, kinder academies, sports clubs, schools, universities, and medical research in areas such as cancer, AIDS, and nutrition. They've donated tablets to schools and collaborate with organizations like Lebenshilfe Chemnitz for device maintenance and logistics, contributing to inclusive education. In 2023, they supported Clowns in der Medizin und Pflege Deutschland e.V., linking medical facilities with clown visitation services nationwide.
+
+The company values teamwork, likening it to the collaborative nature of ice hockey, and emphasizes technological innovation as central to their operations. They are currently undergoing a transformation similar to that of the healthcare sector, focusing on digitalization, innovation, and societal changes.
+
+Vitagroup offers job opportunities in areas like technical consulting (Data Engineering) and corporate services. Their recruitment process involves application review, initial interviews, further competency-based discussions, informal coffee meetings, and final decision-making. They maintain transparency regarding framework conditions during interviews.
+
+For more information, interested parties can visit their careers page (https://www.vitagroup.ag/category/jobs/), review their privacy policy (https://www.vitagroup.ag/datenschutz/), or contact them via email (mailto:jobs@vitagroup.ag). The company's headquarters are in Mannheim, with additional locations in Braunschweig and München....
+
+This health data company collaborates with partners and clients to build knowledge, connect experts, and create better conditions for digital healthcare. Their magazine features articles and news on healthcare digitization and future care management. They actively participated in the DMEA Connecting Health event from April 9-11, 2024, highlighting their engagement in industry conferences. Notably, they hosted the first vitagroup HIP Summit on February 18, 2025, in Munich's SAP Garden, gathering global digital health leaders. Simultaneously, the Health Dialog Round Table focused on hybrid regional care models. The company's monetization model and key clients are not explicitly mentioned in this segment. For further details, contact information is unavailable in this text.
+
+The company participated in DMEA Connecting Digital Health 2023 from April 25-27, engaging in insightful conversations with visitors. They celebrate International Students Day and featured interviews with three young talents: Svenja, Phillip, and David, who share their roles and passions within the company's three sectors. The text does not explicitly detail specific services, data types, monetization models, key clients, or contact information. It primarily focuses on internal events and employee engagement.
+
+The company participated in the Berlin Capital Congress from June 24, engaging with a stand, a dedicated satellite symposium, and panel participation by its Director, Dr. Nils Hellrung. Notable highlights are mentioned but specific details about services, data types, transparency, monetization, key clients, or contact information are absent in this segment.
+
+On April 28, representatives from industry and politics gathered at DMEA 2022, where the vitagroup also presented its presence with a dedicated stand. The event served as a platform for discussions and networking, highlighting the company's active participation in healthcare technology conferences. However, specific details about the company's services, data types, transparency methods, monetization model, key clients, partners, or contact information are not provided in this segment.
+
+The vitagroup AG, with Dr. Nils Hellrung as the Vorstand Strategie & Operations, focuses on innovative healthcare solutions and data management. They presented at the BMC Kongress in Berlin, highlighting their products like the HIP Smart Integrator for automated clinical data analysis. The company collaborates with partners such as SHG-Kliniken Völklingen, Knappschaftskliniken Püttlingen, healthbrain, IBM, and Yugabyte to develop regional healthcare infrastructure, including a digital service for inter-hospital collaboration and a patient portal for 12 saarländische Kliniken.
+
+Their Health Intelligence Platform (HIP) is central to their operations, processing 13 million electronic patient records and billions of data points. HIP supports open standards like HL7 and openEHR, enabling interoperability and facilitating research. Vitagroup has been chosen by Katalonien to extend their regional health data infrastructure, and they're working with IBM and other partners to create a unified electronic health record for over 7.5 million residents.
+
+The company emphasizes herstellerunabhängigkeit (manufacturer independence) through open-source projects like SORMAS, an epidemic management system used in Germany and Nigeria. Vitagroup also supports the development of AI in healthcare with their HIP CDR platform, hosting Best-of-Breed health applications like healthbrain and openOutcomes for patient-reported outcome measures (PROMs).
+
+Additional services include vitagroup Health Dialog, a platform for healthcare stakeholders' communication, and participation in the Hybrid Care Processes and Market Order Zukunftsstudie. Vitagroup actively engages in industry events like DMEA 2025 and organizes HIP Summit and Health Dialog Round Table discussions to drive advancements in healthcare technology and data management.
+
+The health data company, with over 20 years of experience in digitalization, offers advanced solutions for future healthcare. Their Health Intelligence Platform forms the technical foundation for innovative data structures in healthcare. They aim to revolutionize healthcare by making it smarter and more efficient using modern technologies and data-driven solutions. The company values an open and collaborative culture, respect, and innovation, fostering flexibility and work-life balance through adaptive models and remote work options. Benefits include flexible hours, a remote-first approach with European work possibilities, and comprehensive healthcare coverage. They are committed to shaping the future of healthcare, believing that data intelligence can significantly enhance medical services for an aging population.
+
+The company, led by CEO Dr. Nils Hellrung, is dedicated to enhancing human health through continuous learning and innovation. The team, including Michael Takla and Stefan Szczesny, is passionate about shaping the future of digital healthcare. They address long-standing data management issues in eHealth with smart solutions, aiming to create tangible benefits for healthcare from digital data. The company is based in Mannheim, Braunschweig, and München. No specific details about their services, products, data types, monetization model, clients, or direct contact information are provided in this segment.
+
+Vita Group, represented by Yasmin Metz and Sabrina Mahr, specializes in corporate human resources with a focus on healthcare. They are reachable via phone at 49 621 121849-40 or email at jobs@vitagroup.ag, with a request to review their Datenschutzerklärung (Data Privacy Statement) before contacting them. Vita Group leverages innovative technology to elevate healthcare provision, though specific services and monetization models remain undisclosed. Key clients and partners are not mentioned in this segment.
+
+Vitagroup HIP is a German health data company leveraging digital transformation for enhanced patient care. They develop open platforms, products, and services using AI, data analytics, and digital applications to streamline healthcare processes, improve diagnoses, and optimize therapies. Their key initiative includes the Patientenportal in Saarland, enabling 12 regional hospitals to exchange patient data virtually by the end of 2025. Vitagroup HIP focuses on providing real-time, data-driven healthcare solutions and EHR migration with a secure data haven for research and analytics. The company aims to create smarter, connected care systems, supporting people's capabilities exponentially through smart technologies. With over 300 specialists across Germany, Vitagroup HIP is dedicated to advancing healthcare through continuous innovation. Contact information: Yasmin Metz (Sabrina Mahr Specialists Corporate Human Resources), Phone: +49 621 121849-40, Email: jobs@vitagroup.ag. Their headquarters are located at Gottlieb-Daimler-Straße 8, 68165 Mannheim, with additional offices in Braunschweig and Munich.
+
+Vitagroup Health Dialog, a company with over two decades of experience, has recently partnered with Legian Investment Partner AG to drive its next growth phase. This strategic move is part of a succession plan for the former main shareholder, Dr. Hans-Werner Hector. Vitagroup emphasizes data confidentiality, ensuring applicant data is handled discreetly and deleted post-application process, as outlined in their Bewerbungs-Datenschutzerklärung. The company currently seeks a Technical Consultant – Data Engineering (m/f/d) at its subsidiary, vitagroup corporate service GmbH, reflecting its commitment to data engineering services. Contact for career opportunities is available via jobs@vitagroup.ag.",semantic,ollama,granite3.3:8b,openai
+Decentriq,https://www.decentriq.com/,Switzerland,decentriq.com,216910,30731,"Decentriq offers a Data Collaboration Platform, specifically Data Clean Rooms, enabling secure collaboration on sensitive data without exposing raw information. Their flagship product, the Collaborative Audience Platform, builds upon this foundation with capabilities for audience segmentation, identity resolution, activation, and reusable audience products. This platform is designed to operationalize data collaborations at scale, catering to advertisers, publishers, retailers, and agencies.
+
+Decentriq's solutions empower users to analyze data from multiple sources, enhancing targeting and campaign performance while adhering to data privacy regulations like GDPR. Their technology uses confidential computing and Homomorphic encryption to ensure data remains encrypted during processing, ensuring compliance and secure collaboration across industries.
+
+Decentriq distinguishes itself through its pioneering heritage in the data collaboration solutions market since 2019, neutrality as an independent technology provider, and European roots that align with stringent privacy requirements. The platform offers a comprehensive data-to-monetization spectrum, from secure data clean rooms to audience management tools.
+
+Decentriq's user-friendly interface accommodates both business users and data scientists, allowing for insights extraction without coding or advanced analytics using familiar tools like Python and R. Key clients include IKEA, Samsung, and the New York Times, who have reported significant improvements in ROAS, engagement rates, conversion rates, and ad spend ROI through Decentriq's services.
+
+For more information, visit https://www.decentriq.com/.
+
+Mediarithmics, originating as a customer data platform (CDP), excels in handling real-time behavioral data and is optimized for single companies working with their own data. It integrates naturally with publisher ad operations and marketing workflows, offering flexible internal governance and access controls. This platform suits companies focused on personalization, internal activation, and optimizing first-party audiences.
+
+Decentriq, built as a clean room from the start, is designed for multiple companies to collaborate while maintaining strict privacy boundaries. It enforces permissions and controls through its system, ensuring no one needs to trust a partner's infrastructure. Decentriq's architecture allows for efficient, standardized onboarding of partners, making it ideal for retailers, publishers, brands, and data partners needing to join data, build lookalikes, or measure conversions across boundaries that would otherwise create risk or friction.
+
+In terms of governance, Mediarithmics relies on access controls, logging, internal policies, and contractual agreements, which can be less efficient when multiple companies are involved. Decentriq, however, enforces governance through its architecture, ensuring raw data is never exposed, and only approved or aggregated results can be returned. This design significantly reduces friction for sensitive data, strict markets, or organizations with strong privacy or regulatory constraints.
+
+Key clients and partners are present in Decentriq's ecosystem, reducing barriers to launching new collaborations. For organizations operating in a network of partners, running recurring joint campaigns, needing secure multi-party attribution or enrichment, or wanting to reduce the marginal cost of each new partner activation, Decentriq is a strong choice.
+
+Contact Decentriq for more information:
+- Email: [Not provided in the text]
+- Website: <https://www.decentriq.com/>
+- Case study: <https://www.decentriq.com/case-study/new-york-times-advertising>
+- Subscribe for updates: [Subscription link not provided]...
+
+Decentriq offers a secure data collaboration platform utilizing confidential computing, enabling users to train AI models and query large language models on sensitive or proprietary data without external sharing. Their solution ensures raw data confidentiality throughout analysis, allowing controlled access for collaborators who can only view results via approved Python, R, and SQL code submissions. Key partners include AdAlliance, Publicis Media, Sportradar, US government entities, Goldbach, PostFinance, and Willhaben. Decentriq's services cater to complex, sensitive, or highly regulated data use cases across industries like banking and financial services, pharmaceuticals, and supply chain management. Their platform supports targeted campaigns, data privacy, and performance optimization without compromising sensitive information or trade secrets.
+
+Decentriq offers secure data collaboration solutions, primarily targeting sectors dealing with sensitive information such as healthcare, defense, government, and shipping/logistics. Their platform facilitates secure collaboration between departments or third parties for AI training, reporting, or risk analysis without exposing raw data. Unlike traditional secure environments designed for internal access, Decentriq's clean rooms use confidential computing and privacy-enhancing technologies, ensuring even the platform provider cannot access the data. Clients maintain full control over who can collaborate, what analyses are run, and who sees results, enabling flexible cross-team, organizational, or international collaboration with enhanced control and transparency. Interested parties, regardless of having a clear use case, are encouraged to reach out for assistance in shaping solutions. Decentriq's blog posts delve into conversion lift measurement, clean rooms as privacy-safe media measurement infrastructure, and the impact of GDPR on European data collaboration.
+
+Decentriq is a Switzerland-based enterprise SaaS company specializing in secure data collaboration and privacy-focused solutions for various industries, including healthcare, retail, and media. Their platform enables organizations to collaborate on valuable audience insights without exposing raw user data, using confidential computing and other privacy-enhancing technologies (PETs). Decentriq supports diverse use cases such as audience segmentation, orchestration, enrichment, and insights generation while ensuring compliance with data regulations.
+
+The company's services revolve around their Collaborative Audience Platform and Data Clean Room solutions tailored for publishers, brands, retailers, and researchers. Key features include easy and secure data onboarding from sources like Amazon S3 or Snowflake, audience segmentation, and integration with platforms such as Meta Ads Manager. Decentriq's platform addresses the challenges faced by publishers in a privacy-first world, allowing them to monetize their first-party data effectively while maintaining user trust.
+
+Decentriq has partnered with numerous prominent organizations like Ad Alliance, Publicis Media, Goldbach, PostFinance, Sportradar, willhaben, and Converto AG, facilitating successful data collaborations in various sectors such as finance, healthcare, sports, and retail. They have also worked with global leaders like The New York Times and a major international bank to achieve high-precision digital campaigns without relying on third-party cookies.
+
+The company has received recognition for its innovative approach, winning awards such as the ZKB Pionierpreis Technopark 2024, Startup of the Year Award 2021 by Microsoft Switzerland, and Cyber Startup Challenge 2021. Decentriq's commitment to secure data collaboration has also led to strategic partnerships with technology giants like Intel (SGX), Microsoft Azure, and Google Cloud.
+
+For more information on Decentriq's services, case studies, whitepapers, and resources, visit their website: https://www.decentriq.com/....
+
+Decentriq offers secure data collaboration solutions, specifically clean room infrastructure for privacy-safe media measurement in healthcare advertising. Their services ensure campaign effectiveness through conversion lift measurement, as detailed in their article on the topic. They also address GDPR's impact on European data clean room partnerships and propose solutions in another article. Contact information and further details are available on their website (www.decentriq.com). Key visuals include an aerial cityscape, a Swiss mountain landscape, and a purple arrow icon symbolizing secure data collaboration.
+
+Decentriq is a health data company specializing in secure data collaboration through clean room solutions and advertiser data services, primarily targeting the pharmaceutical and retail sectors. Their offerings include data clean rooms for closed-loop ROI measurement in pharma marketing, federated learning vs. confidential computing for Real World Evidence (RWE) in 2026, and solutions for retail media networks to win brand partnerships and prove ROI using data clean rooms.
+
+Decentriq's services enable privacy-safe targeting, audience enrichment, and scalable audience management across various partners and technologies without exposing sensitive information. They provide a one-stop shop for external use of first-party data, allowing activation on both walled gardens and the premium web, including connected TV (CTV), through a single platform.
+
+Key features include:
+- Collaborative Audience Platform for creating reusable, privacy-safe audiences
+- Access to a network of premium partners for data activation, enrichment, and scaling first-party data in a privacy-safe environment
+- Various clean room use cases such as audience insights, remarketing, exclusion targeting, AI lookalike audiences, and conversion lift measurement
+
+Notable clients include IKEA, Samsung, AdAlliance, Publicis Media, Goldbach, Postfinance, and Sportradar. Decentriq emphasizes transparency, data control for advertisers, and compliance with privacy regulations like GDPR. They offer a demo request option on their website (www.decentriq.com) for interested parties to learn more about their services.
+
+Decentriq offers privacy-enhancing technologies (PETs) for secure data collaboration, focusing on clean rooms and adhering to privacy regulations. Their services include:
+
+1. Data Clean Rooms: Infrastructure enabling privacy-safe media measurement, allowing brands to collaborate with publishers or choose from a network of partners without compromising data privacy.
+2. Synthetic Data Generation: Creating artificial datasets that mimic real-world data while preserving privacy, useful for AI/ML model training and software testing.
+3. Differential Privacy: A mathematical method introducing randomness to query responses, ensuring individual data points remain undiscoverable during analysis.
+4. Confidential Computing: Secure data processing within enclaves, preventing unauthorized access during computation, applicable in cloud computing, healthcare, and finance.
+5. Homomorphic Encryption: Perform computations on encrypted data without decryption, ensuring privacy during secure data analytics and financial calculations.
+6. Secure Multiparty Computation (SMC): Cryptographic protocols enabling multiple parties to jointly compute functions over private inputs while preserving confidentiality.
+7. Federated Learning: A decentralized machine learning approach training models across devices or servers without sharing raw data, useful for mobile AI and healthcare AI.
+8. Trusted Execution Environments (TEEs): Secure hardware or software environments within a computer system for executing sensitive code or operations, applicable in cloud data processing and secure financial transactions.
+
+Decentriq's solutions cater to both individual privacy enhancement and organizational compliance with regulations like GDPR, HIPAA, and CCPA. Their services have been utilized in various sectors, including healthcare (iCARE4CVD consortium), finance (Swiss federal pilot project for financial sector cybersecurity), and digital advertising. Decentriq's commitment to privacy-preserving technologies ensures secure data collaboration, minimizes data exposure, and maintains trust in digital platforms....
+
+Decentriq offers a confidential data collaboration platform utilizing Privacy-Enhancing Technologies (PETs) to enable organizations to protect sensitive data while leveraging its value. Their data clean rooms employ advanced encryption methods, including confidential computing, ensuring data remains encrypted throughout its lifecycle without exposing raw data. Decentriq caters to various industries such as media, healthcare, banking, and the public sector. Key capabilities include data clean rooms for secure analysis and activation of datasets, confidential computing for data protection during processing, and secure data collaboration without compromising confidentiality. They handle diverse data types, including first-party data, healthcare data (cardiovascular disease patients), retail media data, audience data, CRM data, and more. Decentriq's clients and partners include Ad Alliance, OBI, Converto, Topcc, IKEA, Willhaben, Laboratoires Pierre Fabre, Samsung, Publicis Media, Sph Media, Swisscom, Koe-Koe Tech, LynxCare, Im Associates, Swiss Re, Arima, Datonics, Userwerk, NielsenIQ, and Transact Media Group. Their monetization model is platform-based access to data clean room capabilities and related services. Decentriq ensures transparency and control over data usage, adhering to regulations like GDPR and CCPA. They provide technical support through Data Lab v2, API Access, integration with Azure Confidential Computing, support for R scripts and synthetic data, rule-based audiences, lookalike audiences, and sales lift measurement. For inquiries, contact Decentriq via their website or request a demo. In healthcare, Decentriq empowers research consortiums to leverage diverse data formats and systems for new research while maintaining patient privacy, enabling confidential biomarker analysis, insurance claims fraud detection, and rapid deployment of AI models for disease prediction and patient diagnosis.
+
+Prof. Dr., a health data company, specializes in providing anonymized and aggregated healthcare data for research and analysis purposes. Their services encompass diverse data categories including patient demographics, diagnoses, treatments, and outcomes. Transparency is maintained through rigorous data anonymization processes to protect individual privacy. Access to their data is facilitated via a secure online portal, ensuring controlled and compliant usage.
+
+The company operates on a subscription-based monetization model, catering primarily to pharmaceutical firms, medical device manufacturers, and healthcare research institutions. Notable clients include several leading global pharmaceutical companies and prominent academic research centers.
+
+For inquiries or partnership discussions, interested parties can reach Prof. Dr.'s team via their dedicated contact email at [info@profdr.health](mailto:info@profdr.health). Additional information about services, data handling practices, and case studies is available on their website, emphasizing their commitment to ethical data utilization in healthcare advancements.
+
+Decentriq offers a unique, user-friendly interface for secure health data collaboration, utilizing confidential computing technology. This approach simplifies partnerships with healthcare providers, enhancing trust and understanding. Their services are praised by Roche and IQVIA for improving benchmarking studies and meeting pharma customers' privacy needs. Datavant sees potential in Decentriq's solution for transforming European real-world data research collaborations, advancing patient health outcomes, and increasing healthcare system efficiency. Hospitals and external organizations, particularly in multiple sclerosis research, benefit from secure data clean rooms that facilitate collaboration without compromising data control. Decentriq ensures data protection through a zero-trust model, employing advanced privacy-enhancing technologies like confidential computing and encryption-in-use. Their platform is compliant with healthcare security standards, requiring no in-house cryptography or secure computing expertise from users. Interested parties can contact Decentriq for a demo to learn more.
+
+Decentriq offers secure data collaboration services for life sciences, healthcare, and research sectors, focusing on Real-World Evidence (RWE), clinical trials, and genomic data analysis. Their platform enables users to combine internal and external datasets without compromising patient privacy or data security. Decentriq supports diverse data types such as Electronic Health Records, Claims Data, Patient-Reported Outcomes, Genomic Data, Imaging Data, and Social Determinants of Health.
+
+Key services include Bring Your Own Data (BYOD), seamless data partner onboarding, and data harmonization/standardization for consistent analysis. Decentriq provides flexible pricing models with subscription-based access and pay-per-use options. They collaborate with leading life sciences companies, healthcare providers, research institutions, pharmaceutical firms, biotechnology companies, and academic institutions.
+
+Data security is ensured through end-to-end encryption, multi-layered security measures, and compliance with privacy regulations. Interested parties can request a demo or contact Decentriq via their website for further information.
+
+Decentriq offers secure data processing services for healthcare and life sciences, employing Secure Enclave Computing to safeguard sensitive data from unauthorized access. Their platform utilizes Federated Learning for algorithm training on decentralized datasets without data transfer, and Differential Privacy to protect individual privacy in query results. Granular Access Controls ensure authorized user access to specific datasets and analyses. Decentriq maintains transparency through compliance with GDPR, HIPAA, and CCPA, and provides a secure, scalable infrastructure. They collaborate with leading healthcare providers, pharmaceutical companies, and research institutions. For inquiries, visit their website for a demo request or contact page.
+
+Decentriq, as inferred from the provided text segment, is a health data company utilizing cookies to enhance user experience, deliver personalized content, and analyze website traffic. Their cookie categories include Necessary, Functional, Analytics, Advertisement, Performance, and Uncategorized. 
+
+Necessary cookies, essential for site functionality like secure log-in and adjusting consent preferences, are set by HubSpot's CDN provider (Cloudflare) for bot protection and rate limiting. These do not store personal data. The 'cookieyes-consent' cookie is set by CookieYes to remember user consent preferences without collecting personal information.
+
+Functional cookies facilitate features like social media sharing and feedback collection, while Analytics cookies, primarily from Google Analytics, gather data on visitor interactions for site improvement. 
+
+Advertisement cookies offer customized ads based on previous page visits, with YouTube-specific cookies tracking embedded video views and measuring bandwidth. Performance cookies analyze website key performance indicators to enhance user experience.
+
+The company links to their Privacy Policy and Google's Privacy Policy for detailed cookie operation information. They also reference a comprehensive list of cookies under consent categories, though not explicitly displayed in this segment. No specific health data services, clients, or monetization models are detailed here. Contact information or key partners aren't mentioned either.
+
+The health data company offers services primarily focused on anonymized patient data analysis for research and drug development. Their products include data sets categorized by disease, demographics, and treatment outcomes. Transparency is maintained through clear documentation of data sources and methodologies. Access to their data is provided via secure APIs, ensuring HIPAA compliance. The company employs a subscription-based monetization model, with pricing details available upon request. Notable clients include pharmaceutical firms and academic institutions. For inquiries, contact can be initiated through their website's support form.
+
+Decentriq, a New York Times and global wealth leader partner, offers secure data collaboration and enterprise SaaS solutions, particularly for privacy-focused industries like healthcare. Their data clean rooms facilitate use cases across advertising and other sectors. They emphasize secure data practices, often referred to as ""The Switzerland of Data"". For more insights, explore their demo videos and resources on their website. Contact information and key clients are not explicitly mentioned in this segment.
+
+Decentriq offers a platform for secure data collaboration and audience insights in healthcare, utilizing data clean room solutions. Their services include demo videos for audience creation, sales lift, collaborative audience platform, network discovery, and audience insights. Key partners include the New York Times, NielsenIQ, Arima, Datonics, Transact Media Group, PurpleLab, and several others. Notable recognitions include G2's 'Easiest To Do Business With' and 'High Performer' in Spring 2026 Data Clean Room Reports. Decentriq has also collaborated with Publicis Groupe and pilot for Germany's open-web initiative. Contact their communications team at Press@decentriq.com for further information or interviews.
+
+Decentriq offers a secure data clean room platform for collaborative data analysis without exposing sensitive information. Their platform uses advanced encryption and privacy-enhancing technologies like confidential computing to ensure raw data remains private. Decentriq caters to various user types, including business users, data scientists, advertisers, publishers, data partners, retailers, agencies, and healthcare providers. Key features include easy-to-use workflows, seamless interfaces, robust privacy technologies, and integration with Single Sign-On (SSO) for secure user authentication.
+
+Notable clients using Decentriq's services include Samsung, IKEA, Publicis Media, Goldbach, PostFinance, Sportradar, AdAlliance, and willhaben. The platform has enabled Samsung to reach 1 million potential customers and 3 million existing ones, increased IKEA's ROAS by 10%, reduced cost per visit by up to 30%, and achieved a 20% uplift in quality visit rate for a New York Times campaign with a global wealth manager.
+
+Decentriq ensures enterprise-grade security and scalability, supporting complex, large-scale collaborations while maintaining privacy, compliance, and performance. Access to their technical whitepaper requires signing an NDA due to its sensitive nature. Interested parties can request a demo or get in touch for more information. The company's website uses various cookies, primarily for bot protection, rate limiting, tracking user preferences, analytics, and video embedding, as detailed in the provided cookie policy.
+
+Decentriq is a health data company specializing in data clean rooms for secure, privacy-enhancing data collaboration. Their solutions facilitate closed-loop ROI measurement for pharma marketing, utilizing technologies like confidential computing to ensure GDPR compliance. Decentriq's offerings include synthetic data considerations and advanced analytics tools. They've received recognition such as 'Easiest To Do Business With' and 'High Performer' in G2's Spring 2026 Data Clean Room Reports, along with awards like Startup of the Year by Microsoft Switzerland (2022) and Best Startup at eco// Awards 2020. Key clients include New York Times, Decentriq case studies are available online. The company emphasizes secure data sharing methods beyond standard encryption and offers regular product updates on their platform, including interactive data clean rooms and synthetic data capabilities. They've raised significant funding rounds, most recently $15M Series A to bolster secure data collaboration solutions. Decentriq's services aim to reduce wasted ad spend by leveraging first-party data responsibly, with a commitment to transparency and access through their detailed articles and resources on their website.
+
+Decentriq, founded in Switzerland in 2019 by Maximilian Groth and Stefan Deml, specializes in simplifying data collaboration for privacy-conscious industries such as banking and healthcare. Their platform ensures secure, compliant data sharing, adhering to strict standards while maintaining neutrality. With a diverse team of 14 nationalities from 12 countries, Decentriq's leadership includes Erin Lutenski (Head of Marketing), Pierre Cholet (Chief Customer Officer), Marion Varkonyi (Head of Product Design), Juan Baron (Head of International and Global Accounts), Enrico Ghirardi (Software Engineer), and David Sturzenegger (Head of Product). Key advisor Gerry D Angelo brings extensive media industry experience. Contact information for team members is provided via LinkedIn profiles. Decentriq's mission is to make data collaboration both secure and user-friendly, addressing real-world use cases with advanced privacy and encryption technologies.
+
+Igor Perisic, with 25 years of experience in privacy, regulations, distributed systems, and AI, joins Decentriq as an executive advisor. Previously, he held leadership roles at Google, LinkedIn, P&G, Mondelēz International, Samsung, and Starcom. Arima also joins Decentriq's network, enhancing its omnichannel capabilities via Datonics. Decentriq recently received recognition as the 'Easiest To Do Business With' and 'High Performer' in G2's Spring 2026 Data Clean Room Reports. The company handles data cookies, such as _cf_bm, set by HubSpot's CDN provider for bot protection purposes.
+
+The health data company utilizes various cookies for session management and analytics, including _cfruid, _cfuvid from Cloudflare for rate limiting, cookieyes-consent by CookieYes for consent preference storage, _ga, _ga by Google Analytics for page view tracking and visitor data calculation, vuid by Vimeo for video embedding tracking, and multiple cookies by HubSpot (_hstc, hubspotutk, _hssc, _hssrc) for visitor identification and session management. The company's monetization model is not explicitly stated but appears to revolve around advertising, as evidenced by numerous case studies featuring clients like New York Times, GARDENA, SPH Media, Samsung, Converto, Laboratoires Pierre Fabre, IKEA, a luxury car brand, and a major Swiss bank. These collaborations focus on responsible data usage for precision targeting and performance-driven audience activation in an increasingly privacy-conscious environment. Decentriq, the company's partner in these projects, specializes in data clean rooms and privacy-safe solutions for diverse industries including healthcare, advertising, banking, and insurance. Contact information or specific health data services are not detailed in this segment.
+
+Decentriq AG processes personal data responsibly, adhering to legal provisions and their Privacy Policy. They offer the Decentriq Collaborative Audience Platform to digital advertising industry partners, complying with the IAB Europe Transparency Consent Framework (TCF) under vendor ID 1449. Personal data is collected via website visits, user registrations, service usage, orders, job applications, and third-party sources. This includes general personal data, financial details for paid services, and information from meetings or public registers. Decentriq is the primary data processor, with joint responsibility for certain processing with Collaborative Audience Platform Users. Data subjects can contact Decentriq at privacy@decentriq.com or via mail at Josefstrasse 219, 8005 Zurich, Switzerland for inquiries or rights exercise under data protection law.
+
+Decentriq operates a website and online platform (platform.decentriq.com) where users can access services without identifying themselves initially. The site logs technical data such as IP addresses, device operating systems, dates, times, and browser types upon connection. User registration on the Online Platform involves collecting personal data including name, contact details, and user-generated content. Web analytics services like Google Analytics, Fathom Analytics, Semrush, HubSpot, and Eventbrite are employed to analyze website usage via cookies, with IP addresses being shortened before transmission outside Switzerland/EU/EEA.
+
+Decentriq's Collaborative Audience Platform allows users to integrate a Decentriq tag on their online services, collecting personal data as a processor on behalf of the respective user. Social plugins enable content sharing on social networks, sending user data to these providers upon interaction. External resources like videos are integrated, revealing IP addresses and marginal data to external server operators.
+
+Cookies, tags, and similar technologies enhance user experience and improve website functionality. Users can manage cookie preferences via a Cookie Preferences Tool. Personal data is primarily used for service provision, communication, registration processing, website optimization, product development, legal compliance, and fulfilling contractual obligations. Data may be shared with external service providers, customers, suppliers, business partners, or authorities when necessary.
+
+Data storage occurs mainly in Switzerland and the EU, with potential transfers to countries without adequate data protection based on standard clauses or legal exceptions. Users have rights regarding personal data access, transmission, rectification, erasure, and objection, as well as the ability to complain to data protection authorities.
+
+Decentriq collaborates with clients like New York Times, Global wealth leader, IKEA, willhaben, Roche, and Microsoft, offering webinars, podcasts, and resources focused on data collaboration while preserving privacy. Users can subscribe for industry news and product updates....
+
+This health data company offers a suite of services including clinical trial matching, patient recruitment, and real-world evidence generation. Their platform facilitates access to diverse patient populations for research purposes. Data types handled encompass electronic health records, claims data, and patient-reported outcomes. Transparency is maintained through secure, HIPAA-compliant data sharing methods. Monetization is achieved via subscription models for researchers and pharmaceutical companies. Notable clients include major biotech firms and contract research organizations. For inquiries, contact can be initiated via email at the provided address.",semantic,ollama,granite3.3:8b,openai
+Aridhia,https://www.aridhia.com/,Scotland,aridhia.com,165182,32281,"Aridhia offers the Digital Research Environment (DRE), a fully certified, cloud-based Trusted Research Environment used globally by research hospitals, global consortia, and life sciences organizations. The DRE facilitates secure data sharing, safe AI deployment, and collaborative research. It supports FAIR data discovery, governed access workflows, secure AI, and federated analytics. Users maintain control over data access and usage through defined governance rules and conditions. The platform allows working with preferred tools like Python, R, and statistical packages within a secure, airlocked workspace. Collaboration is enabled across teams and institutions with shared code and project oversight. Outputs undergo structured disclosure review before leaving the environment for compliance.
+
+The Aridhia DRE supports large language models in air-gapped environments, ensuring sensitive data isn't exposed to external services or the internet. It provides secure infrastructure for training, testing, and running AI/ML models with full auditability. Federated learning and secure multi-party computation allow cross-institutional AI development without moving sensitive data. The DRE adheres to ISO 27001, ISO 27701, and SATRE specifications, ensuring compliance with GDPR and other regulations.
+
+Aridhia DRE is available as a Software-as-a-Service (SaaS) for individual research teams or as an Enterprise solution for larger organizations, hosted in various regions. The platform has been instrumental in significant health data research projects, including FDA-qualified kidney safety biomarker research and the Global Neurodegeneration Proteomics Consortium's study.
+
+The European Health Data Space (EHDS) regulation, adopted in 2024, governs cross-border health data access for research, policy, and innovation. EHDS introduces new obligations for data holders, mechanisms for researcher access, and technical requirements for secure environments handling secondary use of health data. Key EHDS provisions apply from March 2029 for most data categories. Secure Processing Environments (SPEs) are mandatory for secondary use under EHDS, with stringent security specifications outlined in Article 73. Trusted Health Data Holders can manage their data access applications and provision SPEs, while Health Data Access Bodies coordinate cross-border requests through the HealthData@EU infrastructure....
+
+This health data company utilizes cookies for various purposes. Necessary cookies are mandatory for website functionality, enabling features like login and privacy preference setting. Analytics cookies track popular pages and visitor movement, aiding in site improvement and personalized content delivery. User experience enhancement and traffic analysis are also facilitated by these cookies. Users can manage their cookie preferences across the site. The company does not provide specifics on its services, data categories, monetization model, key clients, or contact information in this segment.
+
+Aridhia offers Cloud services enabling clinical and life sciences users to collaborate, investigate, and develop innovative therapies, diagnostics, and care pathways securely. Their Platform as a Service provides self-service access to secure workspaces for data management, de-identification, statistics, machine learning, cloud computing, and interactive visualization. This supports research hospitals, universities, and pharmaceutical companies in maintaining confidentiality, compliance, and ethical use of patient data. Aridhia follows an agile working method with daily stand-ups, progress boards, and sprints to keep teams informed and involved.
+
+Their Trusted Research Environments (TREs) facilitate secure access to sensitive health data for collaborative research while ensuring privacy and trust. TREs balance strict access controls with the need to unlock valuable research resources. Aridhia's Data Research Environment (DRE), developed over a decade, impacts health research projects significantly. Key features include:
+
+1. FAIR Data Services: An enterprise-scale metadata catalogue for findable, accessible, interoperable, and reusable data.
+2. Automated Data Access Requests: A consistent request system with programmatic forms, automated approval processes, and end-to-end governance.
+3. Secure Data Access: Support for complex multi-modal data access methods like transfer, secure repositories, or read-only database access in a single secure compute environment.
+4. Federated Data Platform: Facilitates controlled federated access to data for owners and easy access for researchers.
+5. Inbound and outbound data control via a data airlock system with role-based access controls, secure file uploads, and virus scanning.
+6. Out-of-the-box tooling: Data table analytics, R Development Environment, Jupyter Notebook, real-time collaborative Office tools, all supported by Git for version management.
+
+Aridhia uses terms like Trusted Research Environment (TRE), Secure Data Environment (SDE), Secure Processing Environment (SPE), and Data Safe Haven interchangeably based on context. The Aridhia DRE is SATRE compliant, adhering to the SATRE specification for TREs. They also follow the Five Safes Framework for security in TREs: Safe People, Safe Projects, Safe Settings, and Safe Outputs.
+
+Aridhia partners with key clients like NHS England, Great Ormond Street Hospital, National Cancer Registry Ireland, and supports EHDS compliance preparation. For more information, visit their website at <https://aridhia.com/>....
+
+Aridhia offers a Trusted Research Environment (DRE), an Azure-hosted platform designed for enterprise-scale collaborative research in sectors like research hospitals, global networks, and pharmaceuticals. The DRE ensures secure data access through de-identification (pseudonymisation) and provides a metadata catalogue, audit trails, governance tools, and integration with Azure services such as Data Factory, PostgreSQL, SQL Server, Synapse, AzureML, OpenAI, AKS, and Blob Storage. Aridhia's DRE supports various data modalities (genomic, imaging, clinical, administrative) and facilitates secure collaboration within workspaces. The platform also includes the AIRA framework for governing AI use inside TREs, ensuring no data egress by default. Aridhia has been operational since 2011, supporting over 80 countries in health research projects ranging from pediatrics to neurodegenerative conditions. Their services emphasize secure data access and ethical standards, with certifications including ISO/IEC 42001, ISO/IEC 27001:2022, ISO/IEC 27701:2019, HITRUST CSF, NHS Data Security and Protection Toolkit, Cyber Essentials, ICO Registration Certificate, and GDPR compliance. Key contacts include David Sibbald, Robert Bryce, David Allan, Alicia Gibson, Scott Russell, Kara Lasater, and Kim Carter. More information can be found on their website (https://aridhia.com).
+
+The health data company prioritizes user privacy, allowing users to opt-out of certain cookies. Necessary cookies, essential for website functionality, include those for login and privacy preference settings, ensuring the site operates smoothly while respecting user choices regarding data handling. No specific services, products, clients, partners, or monetization models are detailed in this segment. Contact information is also absent.
+
+OffOn Analytics employs cookies to enhance site functionality by monitoring popular pages and visitor navigation patterns. The company specializes in enabling secure, compliant, and auditable use of Large Language Models (LLMs) within Trusted Research Environments (TREs). TREs ensure sensitive data remains within secure boundaries, adhering to specifications like SATRE and ISO 27001. However, when LLMs like OpenAI's are accessed, prompts and context leave the TRE, potentially exposing data to external servers for processing and logging, with limited visibility into their handling.
+
+Real-world incidents highlight risks: Samsung engineers inadvertently leaked confidential data via ChatGPT, leading to a company-wide ban. Cyberhaven research indicates widespread employee misuse of generative AI tools like ChatGPT at various companies. GitHub Copilot has reproduced real API keys from training data, and Microsoft Copilot exposed sensitive information from private repositories. CamoLeak allowed exfiltration of AWS keys and zero-day vulnerabilities from private repositories through GitHub Copilot Chat. OpenAI's ChatGPT suffered a data leak exposing user payment details, and Mixpanel Analytics breached, leaking OpenAI API users' names, emails, and locations.
+
+These incidents underscore the risks of irresponsible AI use, including credential theft at scale, fabricated court filings generated by AI, and potential reproduction of training data within LLMs. Professor Christina Pagel advocates for secure, ring-fenced models trained on local datasets under strict governance in healthcare settings like the NHS. While SATRE focuses on traditional data access, it doesn't directly address generative AI risks; Pillar 2 offers some relevant guidance. Only a quarter of organizations have comprehensive AI security governance, and key LLM application risks include prompt injection, data disclosure, and system prompt leakage.
+
+To ensure responsible GenAI use in TREs, organizations must address: inference location (inside or outside the TRE), data leaving the environment, model control and access, external logging practices, and AI provider data retention policies. OffOn Analytics offers a case study on securely using offline LLMs within secure data environments for breast cancer research....
+
+Aridhia's AI Research Assistant (AIRA) framework prioritizes data control and security. It ensures responsible AI use within a secure environment, where data owners and administrators manage AI interactions with complete visibility and audit trails. AIRA operates offline, executing inference jobs on dedicated, secure cloud infrastructure without any data or telemetry leaving the environment. It logs every job in the Data Residency Enforcement (DRE) system for comprehensive auditing.
+
+AIRA also supports governed API passthrough for external AI services, like code completion in integrated development environments, with strict controls. Administrators decide API access permissions, log all calls, and configure access granularly to maintain research data analysis on offline models. This approach addresses compliance concerns related to GDPR, HIPAA, and NHS DSPT by guaranteeing data residency and demonstrable control to auditors.
+
+Aridhia's framework tackles the issue of information sovereignty by enabling explanation and reproduction of AI-generated answers. Unlike external black-box AI services, AIRA maintains system prompts and configurations, ensuring consistent results and addressing regulatory methodology defense needs for research.
+
+This health data company offers a comprehensive suite of services, including data analytics, research support, and real-world evidence solutions. Their product range encompasses diverse data types such as electronic health records, claims data, patient-reported outcomes, and genomic data. Transparency is a cornerstone, with clients having access to their data via secure online portals. The company employs a subscription-based monetization model, catering to pharmaceutical firms, biotech companies, and academic institutions. Notable partners include major healthcare providers and research organizations. For inquiries, contact can be initiated via their website's dedicated form or by email at [info@healthdatacompany.com](mailto:info@healthdatacompany.com).
+
+Aridhia offers a Trusted Research Environment (TRE) and Digital Research Environment (DRE), both designed for secure, collaborative health data research. The TRE is a multi-tenant SaaS service suitable for individual teams, while the DRE is an enterprise-level, single-tenanted instance. Both environments provide scalable compute and storage, a repository of data analysis tools, and robust security models to ensure safe data sharing.
+
+Aridhia's unique AI Research Assistant Framework (AIRA) runs offline, addressing concerns about data exfiltration through external API calls. AIRA allows organizations to choose the right approach for each situation: sensitive research can use offline models, while developer productivity tools can utilize external APIs with full audit trails.
+
+The platforms support various data types, including clinical data, medical imaging, EHR, genomic data, and biosamples, using common data models like OMOP and SDTM. Data owners can create secure access to their datasets through an ISO 27001/ISO 27701 and HITRUST certified platform.
+
+Aridhia's FAIR Data Services enable easy data discovery by adhering to the FAIR principles, ensuring data is findable, accessible, interoperable, and reusable. The service supports customizable catalog models, metadata dictionaries, and attached files for dataset description. Cohort Builder allows visualizing and subsetting data before requests, with fine-grained control over user access maintained by data owners.
+
+Workspaces offer flexible, secure analytical environments for collaborative analysis, supporting RStudio, Jupyter, and custom tooling. Dedicated compute with virtual machines is available, including GPU-backed machines for AI and MLOps.
+
+Aridhia provides comprehensive audit, activity, and governance features, ensuring security and transparency. The platforms are compliant with ISO 27001, ISO 27701, HITRUST, GDPR, Cyber Essentials, and HIPAA. Aridhia is the first commercial TRE provider to publicly evaluate against the UK's Standard Architecture for Trusted Research Environments (SATRE) specification.
+
+Aridhia offers flexible plans for various research scales, with pricing based on workspace usage or unlimited users for DRE. Additional services like data enablement, training courses, and a knowledge base are available at an extra cost. Aridhia acts as the data processor, ensuring clients remain data controllers and can remove their data upon project completion....
+
+Aridhia, founded in 2008, offers a Digital Research Environment (DRE) designed for clinical and life sciences researchers in hospitals, universities, pharmaceutical companies, and global medical networks. The DRE facilitates secure data storage, collaboration, and machine learning application, supporting multi-modal data types including images, sound, and genomic data. Workspaces within the DRE are flexible, isolated, and can be allocated storage and compute on demand. Data access requests (DAR) are traceable, with a configurable, audited process allowing data owners to track progress and view history. Data delivery options include federated node implementations for secure query access without transferring structured data. The DRE integrates tools like XNAT, OpenSpecimen, and R Shiny apps, and supports various databases (PostgreSQL, MSSQL) and cloud services (Azure, AWS). Aridhia's customers have combined sample metadata with clinical data for multimodal analysis, enabling research in areas such as drug discovery, population health, and neurodegenerative proteomics. The company emphasizes secure data sharing and collaboration, supporting life-changing discoveries across various sectors.
+
+The Aridhia Digital Research Environment (DRE) is a cloud-based platform designed for pharmaceutical sponsors and research institutions to manage complex drug discovery data workflows. It offers a secure, sponsor-controlled environment for handling diverse data types including in vitro screening results, chemical libraries, clinical pathology images, genomic datasets, and real-world patient data. Unlike outsourced AI platforms, the DRE ensures sponsors maintain control over their data, code, and intellectual property, enabling integration of proprietary and open-source databases without IP compromise. The platform fully integrates AI and machine learning solutions, allowing research teams to deploy and run models within a secure environment. Federated analysis capabilities support cross-institution collaboration without data movement, maintaining compliance for consortium-scale research. By combining collaborative data analysis with robust AI controls, the DRE facilitates dynamic environments for early-stage drug discovery innovation, favoring sponsor control over the platform, data, and predictive algorithms.
+
+Aridhia offers a Direct Regulatory Engagement (DRE) platform for drug discovery teams, facilitating secure multi-source data integration of proprietary, open-source, and real-world datasets without IP risk. The platform includes an integrated AI/ML workspace for running various models within a secure environment, enabling multi-site collaboration via federated collection and analysis without moving sensitive data across borders. Aridhia's FAIR metadata catalogue allows dataset discovery through a governed self-service portal with semantic search, ensuring full audit trails for regulatory compliance.
+
+The platform is built on certified infrastructure adhering to ISO 27001/27701, HITRUST (HIPAA, NIST), and SATRE specifications, providing enterprise-grade security. Aridhia's General Counsel acts as Data Protection Officer and Compliance Officer, ensuring alignment with internal and external policies, laws, and regulations. The company follows OWASP Top 10 guidelines for secure software development and conducts regular vulnerability scans, penetration tests, and privacy impact assessments.
+
+Aridhia's services are hosted on the Microsoft Azure cloud platform in the customer's chosen region, maintaining relevant security certifications such as ISO 27001, ISO 27701, CSA STAR, and HITRUST CSF. As data processors, Aridhia ensures customers remain data controllers, adapting information governance frameworks to suit their needs. The company has achieved multiple certifications, including ISO 27001:2022, ISO IEC 27701:2019, HITRUST CSF, ICO Registration Certificate, NHS Data Security and Protection Toolkit, Cyber Essentials, and Cyber Essentials Plus.
+
+Aridhia's DRE platform prioritizes security with HTTPS access via DigCert SHA2 Secure Server CA, utilizing TLS 1.2 protocols or above for secure data handling in research environments.
+
+Aridhia ensures robust security measures for its health data services. Internal network traffic is encrypted using HTTPS or TLS 1.2 or above protocols, while data at rest is protected by Microsoft Azure's FIPS 140-2 compliant 256 AES encryption. Access to DRE services requires two-factor authentication, and a secure workspace boundary is maintained via virtual network configuration and permissions model. Intrusion Detection and Protection Systems are in place, with security alerts automatically sent to the Service Desk Team. Data upload and extraction follow an approval process, involving malware scanning. Full audit reporting of events is available. Operational processes include scheduled and emergency OS patching, nightly backups, and separate privileged admin accounts for support teams, all requiring 2FA and logged actions. Regular audits of privileged accounts, mandatory security training for employees, change control for platform updates, incident management, and ISO27001 control monthly audits are also part of their practices. Key ISO27001 controls are audited monthly, and Business Continuity/Disaster Recovery exercises are conducted quarterly. For security or privacy inquiries, customers can contact Charles Campbell (IT Manager) or Robert Bryce (Deputy CEO & COO) via servicedesk@aridhia.com or respective phone numbers. Aridhia offers secure Workspaces for project collaboration, data sharing, and analysis with scalable compute.
+
+The health data company, Aridhia, offers a Trusted Research Environment (DRE) with data federation support, enabling secure sharing of sensitive health data for medical research. Their platform includes services for uploading and curating data via an ISO 27001/ISO 27701 certified airlock, organizing files into folders, and utilizing built-in tools like Jupyter Notebook and SQL editor. Data analysis is facilitated through a suite of statistical models, with graphical outputs saved for reuse.
+
+Aridhia's DRE supports federated data analysis, allowing researchers to analyze sensitive data without direct access, complying with GDPR and other data protection laws. The Federated Node, an open-source tool developed by Aridhia, runs federated tasks and is built on Common API, Keycloak, and nginx. Deployments are lightweight, using Kubernetes clusters and PostgreSQL databases for user credential storage.
+
+Aridhia's DRE caters to various clients, from individual research teams to large enterprises, offering SaaS and enterprise options hosted in multiple regions worldwide. They have successfully implemented their platform in projects like the PHEMS consortium and the C-Path Predictive Safety Testing Consortium (PSTC) Biomarker Data Repository (BmDR), which qualified a six-biomarker kidney safety panel for FDA, EMA, and PMDA recognition.
+
+The Aridhia DRE is designed to handle diverse biomarker program types, including organ safety biomarker qualification, companion diagnostic development, disease progression biomarkers, pharmacodynamic biomarker programs, and multi-organ safety expansion. The platform's benefits include earlier safety detection, better-informed go/no-go decisions, reduced animal testing, regulatory confidence, cross-study pattern recognition, and platform reuse for various research areas.
+
+Aridhia's expertise lies in supporting demanding data collaboration programs in life sciences and healthcare, with a proven track record at scale and readiness for regulatory submissions, ensuring secure and compliant data sharing for medical research....
+
+Aridhia Informatics Ltd, a private limited company based in Glasgow, collects personal information such as name, address, phone number, email, IP address, browser type, and website activity for service requests, contract obligations, market research, and service notifications. They do not sell or share data for marketing purposes but may pass it to third-party service providers under contractual security agreements. Aridhia also collaborates with third parties for co-branded offerings, where user information may be shared. Users can opt-out of marketing communications and request personal data access. The company's platform played a crucial role in the Global Neurodegeneration Proteomics Consortium, enabling secure, federated data collaboration across 23 international cohorts for a large-scale neurodegenerative study, adhering to GDPR, HIPAA, and institutional policies. Aridhia's Data Research Environment (DRE) facilitated data harmonization, governance, and access workflows, supporting multi-jurisdictional compliance and real-time collaboration among over 100 researchers.
+
+Aridhia's Digital Research Environment (DRE) is a secure, cloud-based platform designed for large-scale collaborative biomedical research, adhering to stringent data privacy regulations like GDPR and HIPAA. The DRE offers HITRUST-certified workspaces ensuring compliance with multiple jurisdictions' data governance requirements. It provides private, airlocked cloud environments with ISO 27001/27701 certified infrastructure, automated security scanning, and full audit trails for regulatory compliance.
+
+Embedded analytics tools within secure workspaces include R Development Environment, Python, Jupyter Notebooks, SQL, pre-configured statistical modeling packages, and machine learning libraries like scikit-learn and caret. Version control with Git integration enables reproducible research by tracing data sources. The global federation cloud infrastructure, with Western European data residency, facilitates cross-border collaboration without moving sensitive data outside approved jurisdictions.
+
+The DRE supports scalable compute with GPU-backed virtual machines for machine learning workflows on massive datasets. Controlled data access is managed through configurable request workflows and role-based access controls, ensuring data usage aligns with consortium policies. The platform has been instrumental in the Global Neurodegeneration Proteomics Consortium (GNPC), enabling researchers to collaborate on a harmonized dataset of over 250 million measurements, leading to novel discoveries in neurodegenerative diseases and aging.
+
+Aridhia emphasizes responsible AI implementation in healthcare, addressing challenges like data protection, patient privacy, algorithmic bias, and ethical considerations. Their offline AI capabilities within the Trusted Research Environment securely integrate AI/ML solutions into workspaces, supporting advanced use cases such as clinical note summarization, biomarker discovery, and precision medicine analytics while ensuring regulatory compliance and data security....
+
+Aridhia offers a secure, scalable Trusted Research Environment (DRE) used globally by healthcare research leaders like Charité, Critical Path Institute, ADDI, BioGrid, PHEMS, Liver Cancer Collaborative, Royal Marsden Cancer Charity, Owkin, Orrum, NIHR BioResource, NCRI, AMYPAD, ICODA, ISARIC, SteatoSite, Royal Melbourne Hospital, The Sydney Children's Hospitals Network, and Critical Care Research Group. The DRE facilitates collaboration in research projects aimed at improving patient outcomes.
+
+Aridhia is integral to the Alzheimer's Disease Data Initiative (ADDI), providing the foundation for the AD Workbench, a global platform enabling secure data sharing and analysis for Alzheimer's research. Similarly, Aridhia supports ICODA, offering the ICODA Workbench for COVID-19 research by consolidating datasets from various sources while adhering to strict data governance processes based on the 5 Safes framework.
+
+Aridhia also collaborates with ISARIC, providing a platform for global, patient-oriented clinical studies and enabling secure international collaboration in their COVID-19 response. Furthermore, Aridhia supports the Rare Disease Cures Accelerator-Data and Analytics Platform (RDCA-DAP), an FDA-funded initiative with C-Path and NORD, which standardizes and integrates patient-level data from multiple sources to accelerate therapy development for rare diseases.
+
+Aridhia's DRE is employed across diverse sectors, including research hospitals and pharmaceutical companies, ensuring secure and collaborative environments for groundbreaking health research projects. Contact information for Aridhia can be found on their website (https://aridhia.com/).
+
+Aridhia supports AMYPAD, a collaborative research initiative with two clinical studies focused on enhancing Alzheimer's disease understanding, diagnosis, and management via ß-amyloid PET imaging. Aridhia contributes by streamlining electronic data capture from various trial cohorts, offering data science expertise, and providing analysis workspaces for harmonized data. The Prognostic Study in AMYPAD aims to assess amyloid PET imaging's role in Alzheimer's prevention across multiple cohort studies, creating a large-scale, heterogeneous dataset for analysis. Aridhia's services address data integration and harmonization challenges, enabling scientists to jointly analyze data from multiple sources.
+
+Aridhia, a health data company, specializes in facilitating research through its Data Research Environment (DRE). The Liver Cancer Collaborative (LCC) utilizes Aridhia's platform for a comprehensive liver cancer biorepository, integrating genomic, clinical, and imaging data. Great Ormond Street Hospital NHS Foundation Trust employs Aridhia's research platform to enhance data availability for research and patient care, with the DRE also supporting the DRIVE Unit for developing health solutions across the NHS.
+
+Aridhia's AIRAlock offers egress review with ACRO and SACRO output checking, combining rule engines and AI advisory for consistent, auditable disclosure. The company supports AI agents on sensitive research data, such as Biomni and ClawBio for biomarker analysis, within the DRE. Aridhia's CEO emphasizes that adoption barriers lie in data infrastructure and governance rather than model capability.
+
+Their AI Research Assistant Framework ensures secure offline AI use in the DRE without exposing sensitive data. Aridhia integrates Azure MLOps into the DRE for streamlined AI workflows and model deployment. They've conducted experiments using offline LLMs within a secure data environment, demonstrating safe, privacy-focused AI research.
+
+Aridhia's DRE also supports medical imaging research through DICOM interoperability, AI for image analysis, and FAIR data management for global collaboration. The company respects user privacy and offers cookie preferences to maintain data control. Key clients include the Liver Cancer Collaborative and Great Ormond Street Hospital NHS Foundation Trust. For further information, contact Aridhia directly.
+
+The health data company utilizes necessary cookies for website functionality, including user login and privacy preference settings. Additional analytics cookies track site usage patterns to improve navigation and content delivery. Personalization is achieved through cookie-based customization. User data is analyzed for traffic insights. The company maintains transparency by informing users about cookie usage across their platform. No specific monetization model, key clients, or partners are mentioned in this segment. Contact information isn't provided here either.
+
+Aridhia's AIRA AI framework operates within a Data Research Environment (DRE), executing AI inference locally and securely, using an OpenAI-compatible API. This ensures prompts, outputs, and data derivatives remain on the platform, with administrators controlling model access and every job logged for auditing. The tools, like Biomni and ClawBio, connect to AIRA's local inference endpoint, avoiding external AI services.
+
+Biomni, a biomedical AI agent from Stanford, is designed for multi-modal reasoning across diverse data types, exemplified in Alzheimer's, rare disease, and cancer research. It formulates plans, selects analyses, interprets results, and iterates as findings emerge, suitable for open-ended exploratory questions. ClawBio, an open-source bioinformatics agent skill library, executes predefined workflows with specific tools, parameters, and interpretation logic for bioinformatics tasks, ensuring reproducibility and clinical significance.
+
+Both Biomni and ClawBio run models and core computations within the DRE, with Biomni also utilizing local biomedical reference data for many tasks. Some workflows involve read-only lookups to public biomedical endpoints for variant annotation, clinical classification, literature search, and other resources, mirroring manual researcher queries. Aridhia's monetization model isn't explicitly stated, but their focus on secure, local AI inference suggests potential services for healthcare and research institutions. Key clients and partners aren't specified in this segment. For further details, refer to their Privacy Policy at <https://www.aridhia.com/privacy-policy>.
+
+Aridhia offers secure data environments (DRE, TRE) for health research, ensuring data never leaves the environment. Their services include Biomni, a reasoning agent for identifying validated plasma biomarkers for Alzheimer's disease by integrating proteomic profiles, clinical data, and genetic risk information. ClawBio's ACMG skill classifies clinical variants against ACMG/AMP criteria within the TRE, providing reproducible, auditable reports. ClawBio's PRS skill calculates polygenic risk scores using the PGS Catalog, stratifying patient cohorts by genetic risk without data egress. Aridhia also supports K-Dense AI and GPTomics skill libraries, expanding analytical capabilities to areas like molecular docking, metabolomics, and immunoinformatics. They partner with National Cancer Registry Ireland and adhere to EHDS standards, offering FAIR data services and OMOP support in secure research environments. Aridhia welcomes collaborations for biomedical AI tool deployment and researcher inquiries about their capabilities.",semantic,ollama,granite3.3:8b,openai
+PrediSurge,https://www.predisurge.com/,France,predisurge.com,91386,18754,"The health data company offers a range of services including data analytics, clinical trial support, and real-world evidence generation. Their products encompass software solutions for managing and analyzing health data, such as electronic health records (EHR) integration tools and data visualization platforms. The company handles diverse data types, including patient demographics, medical histories, lab results, and treatment outcomes.
+
+Transparency is a cornerstone of their operations, providing clients with secure, web-based access to their data through a user-friendly dashboard. They emphasize robust data security measures, adhering to industry standards like HIPAA and GDPR.
+
+The monetization model revolves around subscription-based access to their software suite, tailored to various client needs, from small healthcare providers to large pharmaceutical companies. Notable clients include several major hospitals and pharmaceutical firms, though specific names are not disclosed.
+
+For inquiries, the company provides a dedicated contact form on their website, along with a general email address for sales and partnerships. They also offer a comprehensive FAQ section addressing common questions about data handling, privacy, and service features.
+
+PrediSurge, based in Saint-Etienne, France, and with a subsidiary in Quebec, Canada, is led by Chairman Jean-Noel Albertinini and CEO Bruno Virieu. The company's primary focus is on privacy, as outlined in their Privacy Policy applicable to online activities on their website, www.predisurge.com. PrediSurge gathers personal information such as names, email addresses, and phone numbers when users register for an account or directly contact them. They also use log files and cookies to analyze user behavior, improve site functionality, and customize content.
+
+PrediSurge complies with data protection regulations like the CCPA and GDPR, granting users rights such as access, rectification, erasure, restriction, objection, and data portability. The company asserts it does not knowingly collect personal information from children under 13.
+
+PrediSurge offers AI-driven digital twin solutions for vascular care, including PlanOp for automated sizing in intervention planning, PlanOp iView for assessing post-EVAR endoleak risk, and PlanOp FEVAR for enhancing complex EVAR precision. These tools aim to streamline workflows, improve accuracy, and aid clinical research. The company partners with medical institutions like Terumo, Stryker, Medtronic, Inselspital, Assistance Publique - Hôpitaux de Paris, and GE Healthcare. PrediSurge encourages potential clients to request demos via their contact form for personalized solutions tailored to individual practices.
+
+PrediSurge offers AI-driven solutions for vascular intervention planning, specifically focusing on Endovascular Aortic Repair (EVAR) procedures. Their key product, iSizing, automates EVAR sizing planning using precise aortic segmentation, including lumen, thrombus, and calcification. This tool is validated for clinical use and aims to optimize digital twin generation. PrediSurge's Endoleak Risk Index (ERI) is an AI-powered tool that assesses Type IA endoleak risk in EVAR procedures using patient-specific aortic digital twins and 16,000 data points. The company collaborates with Medtronic and has been featured in various events, including SNITEM's Innovative Startup Day and Charing Cross Symposium. PrediSurge's solutions streamline EVAR planning, reduce operator variability, and support confident decision-making by providing accurate measurements and one-click report generation. Their services have received positive endorsements from renowned cardiology professors and hospitals worldwide. Contact information and specific monetization details are not provided in this segment.
+
+PrediSurge, based in Saint-Etienne, France, and with a presence in Quebec, Canada, is led by Chairman Jean-Noel Albertinini and CEO Bruno Virieu. The company's website, www.predisurge.com, prioritizes user privacy, as outlined in their Privacy Policy. PrediSurge collects personal information via direct contact or account registration, using it for website operation, improvement, communication, fraud prevention, and marketing. Log files and cookies are employed for analytics and user experience optimization. The policy extends CCPA and GDPR rights to users, ensuring data access, rectification, erasure, restriction, objection, and portability. PrediSurge affirms no collection of data from children under 13 and offers flexible pricing plans for their AI-powered EVAR sizing and planning tool, catering to individual surgeons and large hospital networks. The technology aims to enhance accuracy and efficiency in endovascular intervention planning, with potential to become a standard in cardiac centers.
+
+iSizing, an AI-powered platform by Predisurge, automates endovascular planning, specifically aortic segmentation and Endovascular Aortic Repair (EVAR) sizing. It uses deep learning algorithms to fully automate the segmentation of lumen, thrombus, and calcification from CT-scan DICOM files, providing accurate measurements for device selection. The platform is CE-marked for infra-renal EVAR planning, with manufacturer-independent sizing measurements developed in collaboration with vascular surgeons. Currently, the device selection panel includes Medtronic and Gore devices, with plans to expand. iSizing offers an interactive interface on the PlanOp AI platform for reviewing measurements and a 3D model of the aorta, or downloadable structured reports. While manual editing of measurements isn't currently available, additional angle and distance measurements can be performed manually. The platform is accessible via any web-browser from various devices, ensuring cross-device accessibility and secure case sharing among medical professionals. Key users, such as Prof. Lucas Bertoglio and Prof. Michele Piazza, highlight the tool's potential to enhance accuracy, reduce planning time, and improve patient care.
+
+The health data company specializes in AI-driven sizing technology, offering personalized care solutions. Their flagship product, PrediSurge, is poised to revolutionize endovascular intervention planning and visualization, as endorsed by Dr. Fernando Gallardo from Hospital Quirónsalud Marbella in Spain and Pr. S. Haulon from Lannelongue Hospital in Paris, France. PrediSurge is expected to become standard practice for mitral valve interventions in most cardiac centers worldwide prior to any procedure. The text does not explicitly detail monetization models, key clients, or contact information, focusing primarily on the technology's impact and endorsements from medical professionals in Germany, Spain, and France.
+
+PrediSurge offers AI-powered digital twin solutions for vascular care, focusing on endovascular aortic repair (EVAR) planning. Their platform, PlanOp, includes iSizing, an AI-driven software for automated aortic segmentation and EVAR sizing, which streamlines the planning workflow and reduces manual errors. iSizing provides precise measurements, one-click report generation, and is CE-marked for infra-renal EVAR planning. It supports various device brands, currently offering Medtronic and Gore devices with more to be added.
+
+The Endoleak Risk Index (ERI), another AI tool, predicts Type IA endoleaks in EVAR procedures using patient-specific digital twins, outperforming conventional sizing methods. PrediSurge's solutions enable clinicians to visualize and interact with 3D models of patients' aortas for better planning and device selection.
+
+The company has collaborated closely with vascular surgeons to develop tools that fit real-world clinical workflows, simulating complex EVAR interventions and assessing complication risks. PrediSurge's solutions have been validated through 1700 patient simulations across 250 clinical centers and supported by 30 scientific publications and 14 patents.
+
+Founded in 2017, PrediSurge has a multidisciplinary team of scientists, clinicians, and innovators dedicated to making surgery safer through data-driven processes. The company's history includes significant milestones such as the first patient-specific simulation publication in 2016, winning the Concours i-Lab 2018 award, and receiving the Deeptech label from BPI France in 2020. In 2025, PrediSurge launched iSizing, a fully automated, CE-marked sizing software for vascular surgeons. The company's leadership includes Jean-Noel Albertini (Co-founder, CMO), David Perrin (Co-Founder, CTO), Bruno Virieux (CEO), and Agnes Bornet (Chief Commercial Officer).
+
+PrediSurge is a digital health company specializing in AI-powered solutions for Endovascular Aortic Repair (EVAR) planning. The team comprises experts with extensive experience in quality assurance, regulatory affairs, product management, research and development, and production. Key personnel include Camille Douine as QA/RA Manager, Raphael Doustaly as Product Manager, Florian Cotte as R&D engineer focusing on image processing and AI, and Joris Vermunt as Head of Production managing application teams and simulations.
+
+PrediSurge's flagship product is an AI-powered digital twin technology that creates patient-specific 3D models from pre-operative CT scans. This model accurately simulates the interaction between the EVAR endograft and the patient's aorta, enabling clinicians to assess type 1A Endoleak risk, compare strategies, and evaluate apposition gaps. The Endoleak Risk Index (ERI), generated using 16,000 data points, estimates endoleak risk, guiding surgeons toward optimal device selection to minimize complications.
+
+The company collaborates with Medtronic, integrating their Endurant stent graft into PrediSurge's AI-powered digital twin technology. Secure access to 3D simulation results is available from any device with a single click, streamlining the pre-operative process and enhancing intervention planning. PrediSurge's solutions aim to improve safety and innovation in EVAR procedures by providing comprehensive tools for risk assessment and precise planning.
+
+HealthDataCo offers AI-driven PrediSurge technology, revolutionizing endovascular intervention and mitral valve intervention planning. This technology, developed through collaboration with experts like Prof. Michele Piazza (Università degli Studi di Padova Italy), Dr. Paula Keschenau (Universitätsklinikum Gießen und Marburg GmbH Germany), and Pr. S. Haulon (Lannelongue Hospital Paris, France), promises personalized care and significant breakthroughs in visualization and planning. PrediSurge is anticipated to become routine at most cardiac centers for mitral interventions. The company's monetization model and key clients are not specified in this segment. For further details, contact Lucas Bertoglio (Università degli Studi di Brescia Italy) or HealthDataCo directly.
+
+The health data company's technology, iSizing, has been utilized and endorsed by esteemed medical professionals such as Prof. D. Messika-Zeitoun of the University of Ottawa Heart Institute, Pr. A. Millon of Lyon University Hospitals in France, and Pr. A. Assadian of Klinik Ottakring in Vienna, Austria. These experts have reported exceptional precision in fenestration positioning and superior intra and postoperative results with this technology. They anticipate iSizing to become the gold standard for aortic stent-graft planning and other endovascular procedures due to its significant patient benefits. A case study illustrates its application in diagnosing an abdominal aortic aneurysm that grew from 4.0 cm to 4.7 cm in three months, demonstrating the technology's effectiveness in monitoring such conditions. However, specific details regarding the company's data types, monetization model, key clients, partners, or contact information are not provided in this segment.
+
+EndoVx, based in Spain, offers an integrated solution for faster and personalized treatment of aortic aneurysms using AI, 3D printing, digital simulation, and physical models. Their key product is the aortic digital twin, created from pre-operative CT scans to replicate the patient's aorta shape and biomechanical behavior for precise simulation.
+
+A significant feature is the Endoleak Risk Index (ERI), an AI-powered tool that predicts Type IA endoleaks in EVAR procedures using patient-specific digital twins. ERI outperforms conventional sizing methods with 80% sensitivity and 83% specificity. It analyzes up to 16,000 detailed measurements of the proximal aortic neck, considering thrombus burden in risk assessment.
+
+EndoVx's EVAR simulation is validated through retrospective studies using pre-operative CT scans and virtual simulations with actual intervention data. The clinical validation of ERI was conducted via the multi-centric EnduSim study across European centers, comparing patients who underwent EVAR with Medtronic Endurant II devices.
+
+The company's AI tools assist operators in planning, reducing bias and time spent on CT analysis. Key clients and partners are not explicitly mentioned in this segment, but it includes collaborations with Prof. Michele Piazza, Prof. Rafaelle Spear, Prof. Lucas Bertoglio, and Dr. Paula Keschenau. Contact information for booking a free call is provided.
+
+PrediSurge, developed by an unnamed health data company, is a cutting-edge technology poised to revolutionize endovascular intervention planning and visualization. Endorsed by Professor D. Messika-Zeitoun from the University of Ottawa Heart Institute, PrediSurge is anticipated to transform mitral valve intervention planning. This technology is expected to become standard practice in most cardiac centers prior to any mitral intervention. The specific monetization model and key clients are not mentioned. Contact information for further details isn't provided in this segment.
+
+iSizing, a health technology solution, has demonstrated exceptional precision in fenestration positioning for endovascular procedures, as validated by Millon Lyon University Hospitals in Lyon, France. Pr. Assadian from Klinik Ottakring in Vienna, Austria, anticipates this technique becoming the gold standard due to its significant patient benefits. The technology was successfully applied in a case of an abdominal aortic aneurysm that grew from 4.0 cm to 4.7 cm in three months, as per CT findings presented by Dr. ERI. While specific monetization details and client information are not provided, the company's services revolve around advanced imaging solutions for better planning and execution of endovascular procedures, enhancing patient outcomes. For further inquiries, contact information is unavailable in this segment.
+
+This health data company specializes in AI-powered digital twin technology for aortic anatomy, enhancing clinical decision-making and patient outcomes. Their key product, ERI (Endoleak Risk Index), is an AI-driven index assessing Type IA endoleak risk during Endovascular Aortic Repair (EVAR). ERI is calculated using a patient's pre-operative CT scan to create a digital twin of the aorta, analyzing 16,000 detailed measurements. The simulation models only the aortic lumen initially but includes thrombus burden in risk assessment.
+
+The company validates EVAR simulations through retrospective studies on patients who underwent EVAR with Medtronic Endurant II devices. These studies compare patients with Type Ia Endoleak (EL1A) to control patients, demonstrating the accuracy of their AI-assisted approach.
+
+Additional services include iSizing for automated sizing measurements in EVAR planning, reducing planning time and enabling interactive, personalized care. PrediSurge also offers AI-assisted planning for Fenestrated PMEG, helping to reduce planning bias, save hours of CT analysis, and support device selection.
+
+The company provides flexible pricing plans tailored to individual surgeons or large hospital networks, with options ranging from basic to advanced and custom solutions. Testimonials highlight professionals' trust in PrediSurge for improved outcomes, enhanced safety, and accelerated innovation in operating rooms and R&D labs.
+
+The text segment presents a list of esteemed medical professionals associated with a health data company, though it does not explicitly detail the company's services or data practices. The individuals hail from various prestigious institutions across Italy, Germany, Spain, France, and Canada, including Università degli Studi di Brescia (Italy), Università degli Studi di Padova (Italy), Universitätsklinikum Gießen und Marburg GmbH (Germany), Hospital Quirónsalud Marbella (Spain), Lannelongue Hospital (Paris, France), University of Ottawa Heart Institute, and Lyon University Hospitals.
+
+The text does not provide information on the company's monetization model, key clients, or direct contact details. It primarily serves to establish credibility by showcasing collaborations with renowned medical experts in cardiology and related fields. The data types handled could likely encompass diverse medical records, research findings, and clinical trial data, given the professionals' specializations. However, specifics on transparency and access methods remain undisclosed in this segment.
+
+PrediSurge, in collaboration with Medtronic, offers AI-driven solutions for endovascular aortic repair (EVAR) planning. Their flagship product, iSizing, is an AI-powered platform that automates vessel measurements and device sizing, saving time and reducing manual errors. It segments the aortic lumen, thrombus, and calcifications from CT scans, computing all necessary measurements for EVAR planning automatically. Results are available on the PlanOp platform or as downloadable reports. iSizing is CE-marked for infra-renal EVAR planning, with device selection currently limited to Medtronic and Gore devices but expanding in the future.
+
+The Endoleak Risk Index (ERI) is another AI tool developed by PrediSurge, which predicts Type IA endoleaks in EVAR procedures using patient-specific digital twins. With 80% sensitivity and 83% specificity, ERI outperforms conventional sizing methods. It analyzes the proximal neck using 16,000 data points to estimate endoleak risk, guiding surgeons toward optimal device selection.
+
+PrediSurge's technology also includes MPR View and Share for secure DICOM file exchange, enabling collaborative decision-making in vascular care. The company aims to revolutionize planning and visualization for endovascular interventions, with their solutions expected to become the gold standard for aortic stent-graft planning and other endovascular procedures soon. PrediSurge is hosting exclusive hands-on workshops at Charing Cross 2025 in collaboration with Medtronic.",semantic,ollama,granite3.3:8b,openai
