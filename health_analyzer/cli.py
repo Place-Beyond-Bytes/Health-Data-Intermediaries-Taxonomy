@@ -8,15 +8,15 @@ from typing import Optional
 from .config import config
 from .utils import setup_logging
 from .crawler import HealthDataCrawler, run_crawling_pipeline
-from .slimmer import TextSlimmer, run_text_slimming_pipeline
-from .analyzer import TableAnalyzer, run_table_analysis_pipeline
+from .slimmer import run_text_slimming_pipeline
+from .summarizer import run_text_summarization_pipeline
 
 
 @click.group()
 @click.option('--verbose', '-v', is_flag=True, help='Enable verbose logging')
 @click.option('--log-file', type=str, help='Log file path')
 def cli(verbose: bool, log_file: Optional[str]):
-    """Health Data Companies Analyzer - A 3-step LLM pipeline for analyzing European health data companies."""
+    """Health Data Intermediary Analyzer - crawl, slim, summarize and classify companies on the Value Creation / Delivery / Capture taxonomy."""
     log_level = "DEBUG" if verbose else "INFO"
     setup_logging(log_level, log_file)
 
@@ -54,7 +54,7 @@ def crawl(companies_file: str, output: Optional[str], max_pages: Optional[int]):
 @click.option('--output', '-o', type=str, help='Output CSV file path')
 def slim(raw_csv_file: str, output: Optional[str]):
     """
-    Step 2: Slim down text using Ollama (Gemma model).
+    Step 2: Slim down raw website text by removing irrelevant passages (OpenAI-compatible LLM).
     
     RAW_CSV_FILE should be the output from the crawl step.
     """
@@ -74,40 +74,47 @@ def slim(raw_csv_file: str, output: Optional[str]):
 @cli.command()
 @click.argument('slimmed_csv_file', type=click.Path(exists=True))
 @click.option('--output', '-o', type=str, help='Output CSV file path')
-def analyze(slimmed_csv_file: str, output: Optional[str]):
+@click.option('--ollama', 'use_ollama', is_flag=True, help='Summarize with a local Ollama model instead of OpenAI')
+@click.option('--ollama-embeddings', is_flag=True, help='Use Ollama (instead of OpenAI) embeddings for semantic chunking')
+def summarize(slimmed_csv_file: str, output: Optional[str], use_ollama: bool, ollama_embeddings: bool):
     """
-    Step 3: Generate structured table using GPT-4.
-    
+    Step 3: Semantically chunk and summarize the slimmed text.
+
     SLIMMED_CSV_FILE should be the output from the slim step.
     """
     logger = logging.getLogger(__name__)
-    logger.info("Starting table analysis step")
-    
+    logger.info("Starting text summarization step")
+
     try:
-        # Run analysis pipeline
-        output_file = run_table_analysis_pipeline(slimmed_csv_file, output)
-        click.echo(f"Table analysis completed! Final table saved to: {output_file}")
-        
+        output_file = run_text_summarization_pipeline(
+            slimmed_csv_file,
+            output,
+            api_key=config.openai_api_key or None,
+            use_ollama=use_ollama,
+            use_openai_embeddings=not ollama_embeddings,
+        )
+        click.echo(f"Text summarization completed! Summarized data saved to: {output_file}")
+
     except Exception as e:
-        logger.error(f"Table analysis failed: {e}")
+        logger.error(f"Text summarization failed: {e}")
         click.echo(f"Error: {e}", err=True)
 
 
 @cli.command('analyze-value')
-@click.argument('slimmed_csv_file', type=click.Path(exists=True))
+@click.argument('summarized_csv_file', type=click.Path(exists=True))
 @click.option('--output-dir', '-d', type=str, help='Directory for the four output files')
 @click.option('--prefix', '-p', type=str, help='File name prefix (default: name of the input file)')
 @click.option('--combined-output', '-o', type=str, help='Path of the combined CSV')
-def analyze_value(slimmed_csv_file: str, output_dir: Optional[str], prefix: Optional[str], combined_output: Optional[str]):
+def analyze_value(summarized_csv_file: str, output_dir: Optional[str], prefix: Optional[str], combined_output: Optional[str]):
     """
-    Run Value Creation, Value Delivery and Value Capture on one slimmed CSV.
+    Step 4: Run Value Creation, Value Delivery and Value Capture on one summarized CSV.
 
-    Writes the three individual tables plus one combined table (joined on Company Name).
+    SUMMARIZED_CSV_FILE should be the output from the summarize step. Writes the three individual tables plus one combined table (joined on Company Name).
     """
     from .taxonomy_combiner import run_combined_analysis_pipeline
 
     try:
-        paths = run_combined_analysis_pipeline(slimmed_csv_file, output_dir, prefix, combined_output)
+        paths = run_combined_analysis_pipeline(summarized_csv_file, output_dir, prefix, combined_output)
         for name, path in paths.items():
             click.echo(f"{name}: {path}")
     except Exception as e:
@@ -139,40 +146,43 @@ def combine_value(result_csv_files, output: str):
 @click.option('--max-pages', type=int, help='Maximum pages to crawl per company')
 def run_all(companies_file: str, output_dir: Optional[str], max_pages: Optional[int]):
     """
-    Run the complete 3-step pipeline: crawl -> slim -> analyze.
-    
-    COMPANIES_FILE should be a CSV with 'name' and 'url' columns.
+    Run the complete pipeline: crawl -> slim -> summarize -> taxonomy analysis.
+
+    COMPANIES_FILE should be a CSV with 'name', 'url' and 'country' columns.
     """
+    from .taxonomy_combiner import run_combined_analysis_pipeline
+
     logger = logging.getLogger(__name__)
     logger.info("Starting complete pipeline")
-    
+
     try:
-        # Set output directory
         if output_dir:
             config.output_dir = output_dir
-        
-        # Override max pages if specified
         if max_pages:
             config.max_pages_per_company = max_pages
-        
-        # Step 1: Crawl
-        click.echo("Step 1/3: Crawling websites...")
+
+        click.echo("Step 1/4: Crawling websites...")
         raw_csv_file = run_crawling_pipeline(companies_file)
         click.echo(f"✓ Step 1 completed: {raw_csv_file}")
-        
-        # Step 2: Slim
-        click.echo("Step 2/3: Slimming text with Ollama...")
+
+        click.echo("Step 2/4: Slimming text...")
         slimmed_csv_file = run_text_slimming_pipeline(raw_csv_file)
         click.echo(f"✓ Step 2 completed: {slimmed_csv_file}")
-        
-        # Step 3: Analyze
-        click.echo("Step 3/3: Analyzing with GPT-4...")
-        final_csv_file = run_table_analysis_pipeline(slimmed_csv_file)
-        click.echo(f"✓ Step 3 completed: {final_csv_file}")
-        
+
+        click.echo("Step 3/4: Summarizing text...")
+        summarized_csv_file = run_text_summarization_pipeline(
+            slimmed_csv_file, None, api_key=config.openai_api_key or None, use_ollama=config.use_ollama
+        )
+        click.echo(f"✓ Step 3 completed: {summarized_csv_file}")
+
+        click.echo("Step 4/4: Classifying on the taxonomy...")
+        paths = run_combined_analysis_pipeline(summarized_csv_file)
+        click.echo(f"✓ Step 4 completed: {paths['combined']}")
+
         click.echo("\n🎉 Complete pipeline finished successfully!")
-        click.echo(f"Final results: {final_csv_file}")
-        
+        for name, path in paths.items():
+            click.echo(f"  {name}: {path}")
+
     except Exception as e:
         logger.error(f"Pipeline failed: {e}")
         click.echo(f"Error: {e}", err=True)
@@ -180,36 +190,29 @@ def run_all(companies_file: str, output_dir: Optional[str], max_pages: Optional[
 
 @cli.command()
 def status():
-    """Check the status of required services (Ollama, API keys)."""
+    """Check the status of required services (API keys, Ollama)."""
     click.echo("Checking system status...\n")
-    
-    # Check API keys
+
     click.echo("API Keys:")
+    for label, value in (
+        ("Firecrawl (crawl)", config.firecrawl_api_key),
+        ("OpenAI (slim / summarize / embeddings)", config.openai_api_key),
+        ("Academic Cloud (taxonomy analysis)", config.academic_cloud_api_key),
+    ):
+        click.echo(f"  {'✓' if value else '✗'} {label}: {'set' if value else 'missing'}")
+
+    click.echo("\nOllama Service (optional, only for local summarization):")
     try:
-        firecrawl_key = config.firecrawl_api_key
-        click.echo(f"  ✓ Firecrawl API key: {'*' * min(len(firecrawl_key), 8)}...")
-    except:
-        click.echo("  ✗ Firecrawl API key: Missing")
-    
-    try:
-        openai_key = config.openai_api_key
-        click.echo(f"  ✓ OpenAI API key: {'*' * min(len(openai_key), 8)}...")
-    except:
-        click.echo("  ✗ OpenAI API key: Missing")
-    
-    # Check Ollama
-    click.echo("\nOllama Service:")
-    try:
-        slimmer = TextSlimmer()
-        if slimmer._test_connection():
+        import requests
+
+        response = requests.get(f"{config.ollama_base_url}/api/tags", timeout=5)
+        if response.status_code == 200:
             click.echo(f"  ✓ Ollama connected at {config.ollama_base_url}")
-            click.echo(f"  ✓ Model {config.ollama_model} available")
         else:
-            click.echo(f"  ✗ Ollama connection failed")
+            click.echo(f"  ✗ Ollama returned status {response.status_code}")
     except Exception as e:
-        click.echo(f"  ✗ Ollama error: {e}")
-    
-    # Check output directory
+        click.echo(f"  ✗ Ollama not reachable: {e}")
+
     click.echo("\nOutput Configuration:")
     click.echo(f"  Output directory: {config.output_dir}")
     if os.path.exists(config.output_dir):
@@ -229,7 +232,7 @@ def config_info():
     click.echo(f"  Ollama model: {config.ollama_model}")
     click.echo(f"  Raw CSV filename: {config.raw_csv_filename}")
     click.echo(f"  Slimmed CSV filename: {config.slimmed_csv_filename}")
-    click.echo(f"  Final CSV filename: {config.final_csv_filename}")
+    click.echo(f"  Summarized CSV filename: {config.summarized_csv_filename}")
 
 
 if __name__ == "__main__":

@@ -24,8 +24,9 @@ class Config(BaseSettings):
     # Ollama Configuration
     ollama_base_url: str = Field(default="http://localhost:11434", env="OLLAMA_BASE_URL")
     ollama_model: str = Field(default="gemma2:27b", env="OLLAMA_MODEL")
+    use_ollama: bool = Field(default=False, env="USE_OLLAMA")
     
-    # OpenAI Configuration (ADD THESE)
+    # OpenAI Configuration
     openai_base_url: str = Field(default="https://api.openai.com/v1", env="OPENAI_BASE_URL")
     openai_model: str = Field(default="gpt-3.5-turbo", env="OPENAI_MODEL")
 
@@ -41,38 +42,7 @@ class Config(BaseSettings):
     output_dir: str = Field(default="output", env="OUTPUT_DIR")
     raw_csv_filename: str = Field(default="raw_crawled_data.csv")
     slimmed_csv_filename: str = Field(default="slimmed_text_data.csv")
-    final_csv_filename: str = Field(default="final_analysis_table.csv")
-    
-    # Data Categories and Types
-    data_types_vocabulary: list = Field(default_factory=lambda: [
-        "Genetic & Genomic Data", "Molecular Data (Omics)", "Biobank Data", "Health Determinants", "Health Workforce Data", "Research Cohorts & Surveys",
-        "Patient Summaries", "E-Prescriptions", "E-Dispensations", "Medical Imaging Studies & Reports", "Test & Diagnostic Results", "Discharge Reports, Electronic Health Records (EHRs)", "Medical & Mortality Registry Data", "Clinical Research Data", "Medical Device Data",
-        "Device-Generated Health Data", "Wellness App Data", "Administrative & Claims Data","Product & Device Registry Data", "Healthcare Resource & Access Data", "Health Workforce Data",
-        "Pathogen Data", "Public Health Registry Data", "Research Cohorts & Surveys"
-    ])
-    
-    data_categories: list = Field(default_factory=lambda: [
-        "Omics(includes: Genetic & Genomic Data, Molecular Data (Omics), Biobank Data)", "Demographics(includes: Health Determinants, Health Workforce Data, Research Cohorts & Surveys)",
-        "Clinical(includes: Patient Summaries, E-Prescriptions, E-Dispensations, Medical Imaging Studies & Reports, Test & Diagnostic Results, Discharge Reports, Electronic Health Records (EHRs), Medical & Mortality Registry Data, Clinical Research Data, Medical Device Data)",
-        "Wellness(includes: Device-Generated Health Data, Wellness App Data)", "Administrative(includes: Administrative & Claims Data,Product & Device Registry Data, Healthcare Resource & Access Data, Health Workforce Data)", 
-        "Aggregate(includes: Pathogen Data, Public Health Registry Data)"
-    ])
-    
-    transparency_levels: list = Field(default_factory=lambda: [
-        "High", "Medium", "Low", "Unknown"
-    ])
-    
-    access_methods: list = Field(default_factory=lambda: [
-        "API", "Portal", "Request", "Unknown", "None"
-    ])
-    
-    ease_of_access: list = Field(default_factory=lambda: [
-        "Easy", "Moderate", "Difficult", "Unknown"
-    ])
-    
-    monetization_models: list = Field(default_factory=lambda: [
-        "Subscription", "Free", "Pay-per-use", "Enterprise", "Unclear", "None"
-    ])
+    summarized_csv_filename: str = Field(default="summarized_text_data.csv")
     
     class Config:
         env_file = ".env"

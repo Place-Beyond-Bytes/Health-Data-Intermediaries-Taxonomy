@@ -8,3 +8,7 @@ pydantic-settings>=2.4.0
 click==8.1.7
 tenacity==8.2.3
 tqdm==4.66.1
+langchain-text-splitters
+langchain-experimental
+langchain-openai
+langchain-community

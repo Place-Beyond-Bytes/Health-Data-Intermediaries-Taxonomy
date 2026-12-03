@@ -3,7 +3,7 @@
 Standalone crawler script for Health Data Companies Analyzer.
 
 Usage:
-    python run_crawler.py examples/companies.csv -o outputs/output.csv --api-key YOUR_KEY --max-pages 30
+    python run_crawler.py input/companies.csv -o outputs/output.csv --api-key YOUR_KEY --max-pages 30
 """
 
 import sys
