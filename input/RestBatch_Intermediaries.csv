@@ -1,0 +1,1422 @@
+company_name,url,country,domain,slimmed_length,summarized_length,summarized_text,chunking_method,llm_provider,llm_model,embedding_provider
+Grapevine World,https://www.grapevineworld.com/,,grapevineworld.com,26796,4370,"## Grapevine World Summary
+
+Grapevine World is an international holding company uniting organizations aiming to standardize data exchange, primarily using IHE standards. It operates two segments: a **Marketplace** for software/service licensing and a **Backbone** for integration. 
+
+**Data & Services:** Facilitates interoperable data exchange across sectors (including healthcare) through IHE-compliant solutions. Offers a platform for technology manufacturers, providers, system integrators, and investors.
+
+**Access & Transparency:**  Companies achieve certification via Connectathons & Conformity Assessments to join the Marketplace. 
+
+**Monetization:** Revenue is generated through licensing (manufacturers), hosting services (providers), and integration services (system integrators). Investors can fund projects or national entities.
+
+**Key Clients/Partners:** Includes various technology & healthcare companies (listed in source), and IHE partners.
+
+**Contact:** [https://www.grapevineworld.com/](https://www.grapevineworld.com/) (Marketplace, Backbone, Downloads)
+
+
+
+**(Character Count: 998)**
+
+## Grapevine World Summary:
+
+Grapevine World (GVW Token GmbH) facilitates standardized, global healthcare data exchange via its “Backbone” – a network of integrated software infrastructures utilizing IHE methodology. GVW also operates a “Marketplace” offering vetted software (apps, EHRs, portals) & system integrators to expand the Backbone. 
+
+**Data:** Enables access to personal health data regardless of origin, including patient-submitted vital signs.
+**Access/Transparency:** Citizens can access & control their unified health records via a portal.
+**Clients:** Open to private/public organizations using IHE; citizens can directly connect.
+**Monetization:** Via Marketplace offerings & partner agreements.
+**Availability:** Currently available in select countries (e.g., North America & Europe) with ongoing expansion.
+**Contact:** office@grapevineworld.com, +43 664 1803468. 
+**Legal:** Austria-based (FN 493394 f, Landesgericht Korneuburg).
+
+
+
+(Character count: 998)
+
+Tiani Spirit GmbH (Bisamberg, Austria) facilitates standardized health data exchange, boasting 20+ years of experience in standardization. Their “backbone” connects stakeholders (manufacturers, system integrators, providers) for improved data access & interoperability, certified by IHE & Grapevine World. 
+
+**Benefits:** Increased market reach/revenue for manufacturers, streamlined integration for system integrators, & recurring revenue/cost savings for providers via a “plug & play” roaming concept. 
+
+**Data:** Focuses on enabling exchange; specific data *types* aren’t detailed here, but the system supports standardized data formats.
+
+**Security:** Emphasizes high security & data privacy via IHE security profiles & decentralized data handling.
+
+**Monetization:** Not explicitly stated, but implied through provider revenue & increased market access for partners.
+
+Tiani is an Austrian health tech company offering a platform, Covid-stayfree, that converts official COVID-19 test results into QR codes for event access. The system handles negative test results & personal data (via QR code) – *no* health data is read. 
+
+Monetization: €0.50-€2.00 per customer paid by event organizers; user cost capped at €5.00 (including registration). 
+
+Partnerships include Covid-Fighters (PCR tests) & potential collaborations with airlines & venues like Grafenegg & Toni Mörwald restaurants. Users can register both antigen (home) & PCR tests.
+
+## Grapevine World Summary
+
+Grapevine World facilitates standardized data exchange via a marketplace connecting IT providers, suppliers, integrators & investors, built upon IHE standards. They offer a platform for product sales, license distribution (SaaS & on-premise), & market expansion. 
+
+**Data/Services:** Standardized IT solutions with guaranteed interoperability, double-checked via IHE & Grapevine Projectathon.
+
+**Access/Transparency:** Products are vetted & listed on the marketplace after review. System integrators join via partner agreement & online form.
+
+**Monetization:** 27.5% of license sales revenue.
+
+**Clients/Partners:** IT producers, system integrators, and investors. Actively invites IHE partners.
+
+**Key Benefit:** Reduced project failure risk through interoperability & standardized solutions.
+
+
+
+(Character count: 998)",semantic,ollama,gemma3:27b,openai
+HealthBlocks,https://www.healthblocks.ai/,,healthblocks.ai,56940,7726,"**Summary:**
+
+This company offers a platform connecting health apps & devices to consolidate user data into a personal “Health Profile.” It provides scores for Acute Mental Stress & Morning Readiness, alongside metrics like Heart Rate (72 BPM). A key feature is an in-app face scan for enhanced health insights, emphasizing user control (""Your activity, your data!""). Monetization & client details are not present in this segment. 
+
+(158 characters)
+
+HealthBlocks empowers users to control & monetize their health data. Users create a “Health Profile” by connecting devices, joining “Activity Pools” (challenges) with entry fees, and earning rewards upon completion. The platform focuses on personalized insights & achieving wellbeing goals through data-driven challenges. Monetization appears linked to participation fees within challenges. Core offering centers on user-owned data & incentivized health engagement.
+
+## HealthBlocks Summary
+
+HealthBlocks is a platform enabling users to manage & benefit from their health data via a mobile app. It integrates data from wearables/trackers & a face scan (analyzing biomarkers, *no recordings stored*) to provide personalized insights. 
+
+**Services/Products:** HealthBlocks app, gamified “Activity Pools” (health challenges with entry fees & rewards).
+
+**Data Types:** Wearable/tracker data, face scan biomarkers.
+
+**Transparency/Access:** Account deletion via support@healthblocks.ai. Users control their data.
+
+**Monetization:** Entry fees for Activity Pools (€5-€25, EUR/USD/GBP soon + crypto options). Sponsored Activity Pools offer bonus rewards (lottery, equal share, fixed prize).
+
+**Key Clients/Partners:** Sponsors contributing to Activity Pool prizes.
+
+**Contact:** support@healthblocks.ai 
+
+**Payout:** Via PayPal. Max €100/transaction.
+
+
+
+(Character count: 999)
+
+HealthBlocks is a platform incentivizing healthy habits through challenges (“Activity Pools”) with entry fees forming prize pools. Fees range 0-14%, ensuring winners recoup entry costs. 
+
+**Data & Integration:** Integrates with Apple Health, Google Fit, Fitbit, Garmin, Strava, Withings, Polar, & Oura. Data is stored in a decentralized, encrypted profile via Nillion Network, with plans to fully transition for enhanced privacy. Users will eventually be able to share data (insights only) with 3rd parties for rewards.
+
+**Web3 & Tokens:** HealthBlocks is a web3 project launching its own HEALTH token, accepting POL & USDC for entry. Beta users will migrate accounts to the new app.
+
+**Contact:** support@healthblocks.ai. Based in The Netherlands (Duinlustweg 16, 2051 AA Overveen).
+
+
+
+(298 characters)
+
+HealthBlocks is a web3-focused health data platform aiming to give users ownership & control of their data. It stores health data (analyzed via a “Daily Health Check” face scan assessing biomarkers – recordings *not* stored) in a decentralized data store via the Nillion Network (encrypted), with current backend storage transitioning fully to Nillion. 
+
+**Data & Services:** Offers personalized well-being insights & “Activity Pools” with potential rewards (including crypto like POL, USDC & future HEALTH tokens – beta test tokens will convert). Sponsors can add bonus rewards to Activity Pools.
+
+**Transparency & Access:** Users can delete accounts via app or support@healthblocks.ai. Beta users will be able to connect accounts to the new app. 
+
+**Monetization:** Rewards users for data participation; sponsored Activity Pools.
+
+**Key Links:** [https://www.healthblocks.ai](https://www.healthblocks.ai), [https://nillion.com/](https://nillion.com/)
+
+HealthBlocks offers a platform enabling users to benefit from their health data via the HealthBlocks app. Users connect wearables/fitness trackers & face scans to participate in “Activity Pools”— gamified challenges with entry fees (€5-€25, soon USD/GBP & crypto options) focused on achieving health goals (step counts, mindfulness). 
+
+Successful completion of challenges allows users to earn back entry fees + a share of the prize pool. Pools last 1-4 weeks. Users can participate in up to 5 pools simultaneously. Payouts are via PayPal. The platform emphasizes incentivizing healthy behaviors, *not* gambling. 
+
+Data collected includes activity levels & potentially facial scan data.
+
+HealthBlocks operates a challenge/activity platform where entry fees form a prize pool distributed to successful participants. A commission is deducted, but guaranteed refunds of entry fees occur if rewards are less than entry costs due to high completion rates. Sponsors can augment rewards via lotteries (fixed prize distribution), or bonus/equal distribution of funds amongst winners. This allows for varied incentive structures beyond standard prize pools. Details on specific challenges & sponsors are not provided in this excerpt.
+
+
+
+(Character count: 378)
+
+HealthBlocks facilitates participation in “Activity Pools” – challenges requiring synced health data from connected apps/devices. Supported apps include Apple Health, Fitbit, Google Fit (requires heart rate data for steps as of April 14th), Strava, Garmin, Withings, Polar, and Oura. 
+
+Users are responsible for ensuring data connectivity & device functionality (e.g., wearable charge). Entry fees vary (0-14) but winners are guaranteed to recoup their fee. Users can join up to 3 pools concurrently and receive refunds if unsubscribing before the start date. Support is available via support@healthblocks.ai. 
+
+[https://www.healthblocks.ai/rules](https://www.healthblocks.ai/rules)
+
+HealthBlocks is a health & data platform using gamified challenges (“Activity Pools”) to motivate users. Participation requires an entry fee & connection to health apps (Apple Health, Fitbit, Google Fit, Strava, Garmin, Withings, Polar, Oura) to track data like steps. Pools have goals (e.g., 7,500 steps/day) & allow “cheat days.” Winners share the prize pool (entry fees + potential sponsor rewards - up to 12% HealthBlocks commission). HealthBlocks *does not* provide medical advice. Backed by Polygon, imec-istart & Delaware. Minimum age 18.
+
+
+
+(398 characters)
+
+HealthBlocks offers wellbeing challenges (“Activity Pools”) with entry fees forming participant prize pools. Winners—those completing challenges—share these pools (minus HealthBlocks’ commission). 
+
+Sponsored Activity Pools offer additional prizes (cash or discounts) distributed via equal shares, lottery, or fixed-value rewards per winner. 
+
+Users can subscribe to up to 3 pools concurrently & receive refunds if leaving *before* a pool starts. HealthBlocks emphasizes its platform is a wellbeing tool, *not* medical advice, urging users to consult healthcare professionals.
+
+## HealthBlocks Summary
+
+HealthBlocks is a health data company offering an application enabling users to track health data, participate in challenges, and potentially share data for research, earning rewards. 
+
+**Services/Products:** Health tracking app, health challenges, data sharing for research.
+
+**Data Types:** Email, name, location, birthdate, health data (heartbeat, sleep, steps, activity), wearables/smartphone data, potentially more detailed health metrics.
+
+**Data Usage:** Providing app services, challenge participation, research (with explicit consent), AI model training. Data remains user-owned.
+
+**Privacy:**  Operates as data controller. Requires explicit consent for data sharing with Data Partners. Data is encrypted. Detailed Privacy Policy available at [https://www.healthblocks.ai/legal/privacy-policy-2023-4ba91](https://www.healthblocks.ai/legal/privacy-policy-2023-4ba91).
+
+**Contact:** support@healthblocks.ai, info@healthblocks.ai.
+
+**Legal Entity:** HealthBlocks B.V., Duinlustweg 16, 2051 AA Overveen, The Netherlands (NL-74929984).",semantic,ollama,gemma3:27b,openai
+Honic,https://honic.eu/en,,honic.eu,31670,4924,"Honic provides a health data ecosystem linking EHR, lab, & mortality data for research, including AI applications. They normalize data to FHIR, ensuring quality & secure access via analysis environments or statistical reports/dashboards. 
+
+**Data:** Linkable, anonymized real-world data (RWD) from various providers (labs, GPs, specialists) – near-time data.
+
+**Access:** Secure analysis environment, anonymized data packages, dashboards & statistics.
+
+**Monetization:** Enables research; data providers participate when their data is used.
+
+**Partners:** Seeking data providers to join their ecosystem. 
+
+**Transparency/Control:** Data providers retain control & transparency.
+
+**Contact:** https://honic.eu/en/contact-0
+
+Honic (Health Data Technologies GmbH) offers a GDPR-compliant data platform enabling secondary use of health data while ensuring data quality & transformation. They focus on improving detection of chronic kidney disease & offer a Post-COVID monitoring prototype. 
+
+Clients retain full data control & define usage purposes, with a commitment to serving the common good (developed with patient organizations). 
+
+**Key Contacts:** Nora Sagel (CPO, MD), Dr. Jan Müller (Data Provider Manager).
+
+**Partners:** Stackit, Bundesdruckerei, secunet, medatixx, GWQ, BIH, BMC, Flying Health.
+
+**Contact:** Via website: [https://honic.eu/en/contact-0](https://honic.eu/en/contact-0)
+
+## Honic - Company Summary
+
+**Honic (Health Data Technologies GmbH)** is a Germany-based health data company offering GDPR-compliant, near-time Real-World Data (RWD) for research purposes. Located in Neckarsulm, they provide access to data from various sources including outpatient care (2.5M patients), labs (150K results/day), hospitals (0.5M DRG cases), claims (8M patients), direct contracts (1M patients), and mortality data (95% coverage).
+
+**Data & Services:** Honic offers cleaned, standardized, and linkable data via a pseudonymized token system. Data is accessible within a secure, German-hosted platform, with no data leaving Honic's environment. They focus on medical research and maintain strict data privacy through pseudonymization, external trust centers (Bundesdruckerei), and an external compliance board.
+
+**Transparency & Access:** Data is pseudonymized before access is granted to researchers, with anonymization following the Five Saves framework.  Access is provided within Honic's secure analytics environment.
+
+**Monetization:**  The model appears to be based on providing data access to research organizations.
+
+**Key Partners:** Bundesdruckerei, secunet, medatixx, GWQ, BIH, BMC, Flying Health, STACKIT.
+
+**Contact:** info@honic.eu, +49 (0)7132 89 986-0, [https://honic.eu](https://honic.eu)
+
+## Honic - Company Summary
+
+**Honic** is a health data platform providing research data access & analytics. They receive near-time data directly from healthcare providers, maintaining data control via a compliance architecture co-developed with data privacy authorities. 
+
+**Data & Services:** Honic processes pseudonymized health data (diagnostics, lab results, demographics) for statistical analysis & scientific research. They offer access to data via a secure platform, providing anonymized datasets & analytical tools. Specific use cases include chronic kidney disease & post-COVID monitoring, offering live dashboards & cohort statistics. They transform data into FHIR Common Data Model.
+
+**Transparency & Access:** Researchers access data through a 6-step process including cohort definition, feasibility checks & compliance reviews. Data is anonymized before access.
+
+**Monetization:** Honic serves pharma research clients & federal ministries, offering data access & analytical solutions.
+
+**Contact:** info@honic.eu, datenschutz@honic.eu, https://honic.eu/en/contact-0.
+
+**Key Personnel:** Nora Sagel (CPO Managing Director), Philipp Hessenberger (VP Growth), Dr. Jan Müller (Data Provider Manager).
+
+This company provides consulting services to governmental & healthcare organizations (OECD, German government, local authorities, national institutions, foundations) focusing on health data utilization, data privacy, and digital health/tech implementation. Key personnel include Founder/CEO Dr. Henrik Matthies, Founder/CTO Ralf Schramm, and CPO/Managing Director Nora Sagel. No specific data types, monetization, clients beyond those listed, or access methods are detailed in this segment. 
+
+(178 characters)
+
+## honic.eu - Team & Contact Summary
+
+honic.eu is a health-focused company with a team spanning Data Science, Data Engineering, Development, Legal/Compliance, Finance/Operations, and Customer Success. Key personnel include founders Jörg F. Debatin, Ralf König, and Denitza Larsen. 
+
+The company offers expertise in data-driven solutions for the healthcare sector, though specific services aren’t detailed in this segment. 
+
+**Contact:** info@honic.eu or via https://honic.eu/en/contact-0.",semantic,ollama,gemma3:27b,openai
+IOMED,https://www.iomed.health/,,iomed.health,66470,11471,"IOMED is a health data platform enabling secure data sharing & secondary use, ensuring compliance. They offer Data Space enablement & mediation, leveraging AI to provide contextual depth from clinical data. 
+
+**Data:** Structured, normalized clinical data (OMOP CDM standard) from a federated hospital network. Validated by expert annotators & statistical tests.
+
+**Transparency/Access:** Data access via the IOMED network; DPO contact: dpo@iomed.health.
+
+**Monetization:** Not explicitly stated, focuses on enabling data utility.
+
+**Partners/Clients:** Hospitals within their federated network; OHDSI, CB Insights (Top 50), EHDEN.
+
+**Contact:** https://www.iomed.health/contact-us, LinkedIn/GitHub/YouTube links provided. Certified ISO 9001:2015.
+
+
+
+(Character count: 987)
+
+IOMED Medical Solutions provides a Data Space Platform transforming healthcare through real-world data (RWD) access & analysis. They offer solutions for population profiling, retrospective studies, outcome-based agreements, patient journey analysis, & disease understanding. 
+
+**Data:** IOMED leverages structured & unstructured hospital data, standardizing it to OMOP CDM using AI (NLP, automated terminology mapping) via a federated model – data remains within hospitals. 
+
+**Transparency/Access:** Data is GDPR compliant; access/rectification requests to dpo@iomed.health. 
+
+**Clients:** Healthcare organizations, CROs, & life science companies.
+
+**Contact:** https://www.iomed.health/contact-us.
+
+
+
+(388 characters)
+
+IOMED is a digital health company focused on transforming clinical research with Real-World Data (RWD) and AI. They offer solutions for health data activation & standardization (OMOP-CDM) and have impacted over 450,000 patients. 
+
+**Data Handling:** IOMED processes health data, sharing it with IT, marketing & advertising providers, including international transfers. Users can withdraw consent via newsletter unsubscribe. Data access, rectification, deletion, & portability requests can be made to dpo@iomed.health.
+
+**Partnerships:** Key collaborations include Google Cloud. They actively participate in & sponsor industry events (HIMSS, Health Revolution Congress, OHDSI Symposium) and collaborate with hospitals & research institutions.
+
+**Compliance/Transparency:** IOMED is ISO 9001:2015 certified, compliant with EHDS, and has received the EU Seal of Excellence. 
+
+**Contact:** dpo@iomed.health, [https://www.iomed.health/contact-us](https://www.iomed.health/contact-us), LinkedIn: [https://www.linkedin.com/company/iomed](https://www.linkedin.com/company/iomed) , GitHub: [https://github.com/iomedhealth](https://github.com/iomedhealth)
+
+Okay, here's a breakdown of the key information from the provided text, categorized for clarity.  I'll focus on what IOMED does, how they handle data, and key details about their services.
+
+**1. What IOMED Does: Core Business**
+
+*   **Clinical Data Mediation:** IOMED specializes in accessing, mediating, and providing access to real-world data (RWD) from a federated network of hospitals.  They aim to make this data available for research, commercialization, and policy-making.
+*   **Data Access & Platform:** They offer a subscription-based platform that provides secure and compliant access to this data, removing the need for manual data collection.
+*   **AI & NLP Focus:** They heavily utilize Artificial Intelligence (AI) and Natural Language Processing (NLP) to extract and structure data from electronic health records (EHRs) and other sources.  This includes identifying relevant information, classifying it, and mapping it to standardized data models (like OMOP CDM).
+*   **Specific Applications:**  The provided text highlights numerous projects focused on:
+    *   Rare disease diagnosis (Alport Syndrome, others)
+    *   Cancer research (Breast Cancer, Lung Cancer, Thyroid Cancer, CAR-T therapy)
+    *   Multiple Sclerosis
+    *   Chronic Kidney Disease
+    *   Improving clinical pathways and decision support.
+*   **Data Standardization:** They use and promote the OMOP Common Data Model (CDM) for data standardization, making it easier to analyze data from different sources.
+
+**2. Data Handling & Compliance**
+
+*   **Data Sources:** They access data from a network of hospitals.
+*   **Data Types:** They work with both structured data (e.g., from databases) and *unstructured* data (e.g., clinical notes, text reports).  NLP is crucial for processing the unstructured data.
+*   **Compliance & Security:**  They emphasize data security and compliance with privacy regulations.  Their platform is designed to minimize legal and financial risks associated with handling sensitive data.
+*   **Consent:** They state they will process data for newsletters based on user consent.
+*   **Data Mapping:** They perform automated mapping of data to standardized concepts (OMOP CDM).
+
+**3. Key Technologies & Approaches**
+
+*   **NLP (Natural Language Processing):**  A core technology for extracting information from unstructured text.
+*   **AI/Machine Learning:** Used for data analysis, prediction, and decision support.
+*   **OMOP CDM (Observational Medical Outcomes Partnership Common Data Model):**  A standardized data model for observational healthcare data.
+*   **NER/NEL (Named Entity Recognition/Linking):** Identifying and linking clinical concepts in text.
+*   **ContextMEL:** A specific NLP tool for classifying contextual modifiers in clinical text.
+
+**4.  Recent Projects/Publications (as of the provided text)**
+
+The text includes a long list of projects and publications, dating from 2020 to 2025. These demonstrate their ongoing work in various areas of healthcare data analysis.
+
+
+
+**In essence, IOMED is a company that leverages AI and NLP to unlock the value of clinical data, making it accessible and usable for improving healthcare outcomes.**...
+
+IOMED Medical Solutions facilitates access to a federated health data network within the European Health Data Space (EHDS), supporting clinical research, system sustainability, & innovation. They offer a Data Space Platform with features like Data Space Enablement & Mediation, targeting healthcare organizations, CROs & life science companies. 
+
+IOMED provides a transparent Data Catalog detailing activated medical concepts & hospital network visibility. Data is shared with service providers & international transfers occur. Users can access/rectify data via dpo@iomed.health or via their privacy policy: https://www.iomed.health/policies/privacy-policy. 
+
+**Contact:** https://www.iomed.health/contact-us **Social:** LinkedIn, GitHub, YouTube.
+
+交稿：
+
+## IOMED - Key Information & Summary
+
+Here's a consolidated summary of key information about IOMED, extracted from the provided text.  This is organized for clarity and easy reference.
+
+**1. Core Business & Mission:**
+
+*   **What they do:** IOMED is a global Data Space Mediation Infrastructure. They securely and compliantly activate healthcare data using Artificial Intelligence and mediate between Data Holders and Data Users.
+*   **Mission:** To lay the foundation for data-driven medicine and ensure medical practice is based on evidence and real-world data.
+*   **Focus:** Enabling the use of real-world data (from routine clinical practice) for clinical research, better care decisions, and advancing healthcare.
+
+**2. Key Statistics & Scale:**
+
+*   **Patients impacted:** 11 Million
+*   **Strategic Partners:** 50
+*   **Years of Data:** 30
+*   **Primary Care Sites:** 175
+*   **Research Projects:** 45
+*   **Active Hospitals:** 13
+
+**3. Technology & Services:**
+
+*   **Data Mediation:**  Facilitate secure and compliant data exchange between data holders (hospitals) and data users (researchers, etc.).
+*   **AI-Powered Activation:** Utilize Artificial Intelligence to unlock the potential of healthcare data.
+*   **Data Structuring & Normalization:** Prepare data for use.
+*   **Compliance:**  Ensure data handling adheres to regulations (GDPR, etc.).
+*   **Data Pseudonymization/Anonymization:** Protect patient privacy.
+*   **OMOP CDM:** Utilize the Observational Medical Outcomes Partnership Common Data Model.
+*   **NLP:** Natural Language Processing for data analysis.
+
+**4.  Benefits for Hospitals:**
+
+*   **Technical Readiness:** Prepare hospitals for secondary use of data.
+*   **Compliance:** Ensure data handling is compliant.
+*   **Research Participation:** Enable participation in multicentric research projects.
+*   **Industry Engagement:** Facilitate engagement with pharmaceutical and biotech companies.
+*   **Improved Patient Care:** Optimize care pathways and improve patient outcomes.
+*   **Operational Efficiency:** Streamline processes and reduce costs.
+*   **Alignment with EHDS:** Prepare for the European Health Data Space framework.
+
+**5.  Recognition & Certifications:**
+
+*   Top 50 CB Insights
+*   EU Seal of Excellence
+*   ISO 9001:2015
+*   EHDEN Certified SME
+*   OHDSI Partners
+
+**6.  Recent Publications (Peer-Reviewed):**
+
+*   **07/2025:** Clinical Data Mediation Federated Platform for Clinical Data Mediation: Enhancing Interoperability with OMOP and NLP
+*   **07/2025:** Accelerating Rare Disease Diagnosis: A Patient Finder Study for Alport Syndrome Using NLP and OMOP CDM
+*   **06/2025:** Leveraging AI for Early Detection of Chronic Kidney and Hereditary Kidney Diseases: A Focus on Alport Syndrome
+
+**7.  Contact Information:**
+
+*   **Website:** [https://www.iomed.health](https://www.iomed.health/)
+*   **Email:** dpo@iomed.health
+*   **LinkedIn:** [https://www.linkedin.com/company/iomed](https://www.linkedin.com/company/iomed)
+*   **GitHub:** [https://github.com/iomedhealth](https://github.com/iomedhealth)
+*   **YouTube:** [https://www.youtube.com/channel/UCF6ZPy0c8WaTYI1ZN2Jre-w/videos](https://www.youtube.com/channel/UCF6ZPy0c8WaTYI1ZN2Jre-w/videos)
+
+**8.  Data Privacy & Security:**
+
+*   **GDPR Compliance:**  IOMED adheres to GDPR regulations.
+*   **Data Security Measures:** Implements technical and organizational measures to protect data.
+*   **Data Sharing:** Shares data with financial institutions, investors, service providers, and public authorities when legally required.
+*   **Data Retention:** Retains data only as long as necessary.
+
+**9.  Core Value:**
+
+*   **Transparency:** Commitment to openness and honesty in all interactions.
+
+
+
+This summary provides a comprehensive overview of IOMED, its services, and its commitment to data-driven healthcare....
+
+IOMED Medical Solutions specializes in transforming unstructured clinical data into coded databases using AI & NLP, enabling access to real-world data (RWD) & evidence (RWE) for research. They offer a multi-dimensional validation process (conformance, completeness, plausibility) combining automated & manual review to ensure data quality & clinical meaning. 
+
+IOMED participates in EHDEN, a European federated clinical research network prioritizing data privacy through anonymization & governance. They provide technology (free of charge in some cases, like Clinica Universidad de Navarra) to facilitate data access & collaboration while maintaining patient data protection. 
+
+**Data Handling:** Unstructured EHR data, transformed into coded databases.
+**Transparency/Access:** Federated network approach, data anonymization.
+**Partners/Clients:** Clinica Universidad de Navarra, EHDEN participants.
+**Contact:** dpo@iomed.health, [https://www.iomed.health/contact-us](https://www.iomed.health/contact-us) , LinkedIn/GitHub/YouTube links available.
+
+
+
+(398 characters)",semantic,ollama,gemma3:27b,openai
+Ivido,https://ivido.nl/,,ivido.nl,50690,9623,"Ivido is a Personal Health Environment (PGO) allowing users to consolidate medical data from various healthcare providers (approx. 95% of GPs, 90% of hospitals, 85% of mental healthcare institutions, 80% of ambulance services, 95% of long-term care facilities). It provides a single overview of medical records, including self-tracked measurements (blood pressure, glucose, weight). 
+
+Data access is secured via two-factor authentication and DigiD. Users maintain control & can share data with providers. Ivido integrates with health apps for personalized care & offers partnerships with companies like Personal Battery, C4Yourself, and Oneplanet. Ivido is optional; it’s not a mandatory service. 
+
+[https://www.digitalezorggids.nl/kies-je-pgo/](https://www.digitalezorggids.nl/kies-je-pgo/) allows checking provider participation.
+
+Ivido is a Personal Health Environment (PGO) allowing users to collect & view health data from various providers (doctors, hospitals, mental health institutions, home care) via the MedMij network. It’s free due to government subsidy aiming to give citizens access to their medical data. 
+
+Users control data intake & can add self-measurements. Ivido prioritizes security with two-factor authentication & adheres to strict MedMij regulations. 
+
+**Data:** Collects personal data for account creation & service delivery (details unspecified in this excerpt).
+**Transparency/Access:** Users can delete accounts & data.
+**Monetization:** Government subsidized, free to use.
+**Contact:** www.ivido.nl, privacy@ivido.nl, Prinses Margrietplantsoen 32, 2595 BR Den Haag. Data Protection Officer: Tristan Garssen.
+
+## Ivido - Data & Service Summary
+
+Ivido is a Personal Health Environment (PHE) allowing users to collect & view health data from various providers (doctors, hospitals, etc.) in one place. Users actively import data via MedMij network or self-input measurements (blood pressure, weight, medication) & health assessments. 
+
+**Data Handled:** Medical records, personal data (name, email, contact info), self-reported measurements, medication lists, lifestyle data.
+
+**Transparency & Access:** Users control data import & can access/modify/delete data via account settings. Data sharing requires explicit consent.
+
+**Monetization:** Not explicitly stated, but some applications require payment & involve IBAN processing.
+
+**Key Partners:** MedMij (data exchange standard), Stichting Privacy by Design (YIVI app for secure access), certified hosting providers adhering to NEN 7510 & ISO 27001 standards.
+
+**Security:** Two-factor authentication, adherence to MedMij standards, NEN 7510 & ISO 27001 certification, data encryption, and regular security evaluations.
+
+**Contact:** privacy@ivido.nl, www.ivido.nl, KvK: 67925332
+
+
+
+**Character Count:** 1558
+
+Ivido offers an online skin program connecting patients with dermatologists & other healthcare professionals for personalized care of various skin conditions (Urticaria, Psoriasis, Acne, Hemangioom, Eczeem). 
+
+The program facilitates medication tracking, symptom monitoring (photos, questionnaires, itch scores), & secure communication via messaging. It’s developed in collaboration with Prof. dr. Suzanne Pasmans (Erasmus MC).
+
+Ivido also functions as a Personal Health Environment (PGO), allowing users to collect & share health data securely. 
+
+**Contact:** https://ivido.nl/contact/
+
+## Ivido Summary:
+
+Ivido is a Personal Health Environment (PHE) allowing users to collect & view health data from various sources (doctors, hospitals, GGZ institutions, home care) in one place. Access requires a DigiD account. 
+
+**Data:** Collects & stores medical records & self-tracked health data (e.g., energy levels). Users control which data is imported via the MedMij network.
+
+**Transparency/Access:** Users actively retrieve data; Ivido does not automatically collect it. Data can be shared with healthcare providers.
+
+**Monetization:** Ivido is free, funded by government subsidies to promote access to personal health data.
+
+**Security:** Uses two-factor authentication & adheres to strict data handling regulations set by MedMij.
+
+**Contact:** info@ivido.nl. 
+
+**Resources:** [https://help.ivido.nl/](https://help.ivido.nl/) & [https://medmij.nl/zorggebruikers/](https://medmij.nl/zorggebruikers/)
+
+
+
+(388 characters)
+
+This segment simply states: “We are happy to help!” It provides no information regarding services, data handling, monetization, clients, or contact details beyond a general willingness to assist. Therefore, no substantive summary can be created from this text alone. 
+
+
+
+(Character count: 142)
+
+Ivido provides ICT services, including a secure Personal Health Environment (PHE/PGO) enabling users to access & share health data with providers/networks. 
+
+**Services:** Offers MijnKind.online (maternity care program) & a Chronic Pain Program featuring self-care modules, diagnosis tools & personalized treatment plans. 
+
+**Data:** Handles pregnancy data, pain management info, medical history, medication details & general health records. Data is sourced from users & potentially shared with healthcare organizations.
+
+**Access/Transparency:** Users control data sharing & have access to their health information within the PGO.
+
+**Clients:** Serves individuals (patients/clients), healthcare organizations & potentially non-profit entities.
+
+**Contact:** [https://ivido.nl/contact/](https://ivido.nl/contact/) 
+
+**Further Info:** [https://mijnkind.online/](https://mijnkind.online/) & [https://ivido.nl/positieve-gezondheid](https://ivido.nl/positieve-gezondheid)
+
+
+
+(388 characters)
+
+Ivido offers a Personal Health Record (PGO) platform with diverse applications for health management, spanning various life stages & conditions (COPD, skin conditions, heart disease, etc.). 
+
+**Data Handling:** Ivido processes pseudonymized user data to improve service usability & shares usage data with affiliated healthcare providers for training/evaluation (with consent). Users can self-report data (weight, blood pressure) & access medical records. Data logging is performed for security/audit purposes.
+
+**Transparency/Access:** Users can control data sharing for service improvement. 
+
+**Liability:** Ivido disclaims liability for data accuracy/completeness & service availability, except for gross negligence.
+
+**Contact:** Helpdesk (https://help.ivido.nl/nl/), info@ivido.nl, Pr. Beatrixlaan 582, 2595 BM Den Haag, LinkedIn: https://www.linkedin.com/company/ivido/
+
+
+
+(298 characters)
+
+This application supports individuals with bipolar disorder by providing a mood tracker and personal note-taking functionality. It enables direct response from healthcare professionals when needed, facilitating proactive management of manic and depressive episodes. The focus is on preventative care and personalized monitoring. 
+
+
+
+(Character count: 228)
+
+## Ivido - Summary
+
+Ivido is a health data company offering **Personal Health Environments (PGOs)** & digital health applications for chronic care & wellbeing. Services include apps for expectant mothers, chronic pain management, & mental health (via INGE3 project). 
+
+**Data handled:** Medical records (sourced from EPD/XIS systems), self-reported patient data (measurements like blood pressure/weight), & data from wearables. Data is translated to interoperable formats & shared (with consent) between patients, healthcare providers & researchers. 
+
+**Transparency & Access:** Patients can access & control their data via Ivido’s PGO, sharing it with chosen networks. Data retrieval occurs post-consultation. 
+
+**Monetization:** Not explicitly stated, likely through service provision & data analysis (within FAIR principles & GDPR compliance).
+
+**Partners/Clients:** Collaborates with OnePlanet Research Center, HINQ, Orikami, JoinData, SIDN & Noldus.
+
+**Contact:** info@ivido.nl. 
+
+**Certifications:** Medical monitoring software is a Class I CE-marked medical device.
+
+
+
+(Character count: 1179)
+
+## Ivido Summary
+
+Ivido is a **Personal Health Environment (PGO)**, enabling patients to access & consolidate medical data from various sources (doctors, hospitals, pharmacies, wearables) in one place. It’s a **MedMij-certified** PGO, ensuring secure data exchange adhering to national standards.
+
+**Key Features:** Online access to medical records, data consolidation, potential for proactive health management via e-health modules. 
+
+**Partners/Clients:** Collaborates with organizations like Personal Battery, C4Yourself, and Ambulance Zorg Nederland, and participates in the VIPP program with numerous hospitals. 
+
+**Transparency/Access:** Offers iOS & Android apps for easy access. Actively seeking user feedback via a beta program (first 1000 users).
+
+**Data Handled:** Medical records, health data from wearables, and user-added information.
+
+**Contact:** [https://ivido.nl/contact/](https://ivido.nl/contact/)
+
+
+
+(Character count: 973)
+
+## VIPP Program Summary:
+
+The VIPP program (ending Dec 2019) focuses on data exchange – patient access & professional sharing – adhering to national standards (BGZ, medication protocols, Medmij PGO exchange). 
+
+**Key Goals:** Enable hospitals to offer patients (by July 2018) downloadable medical data & secure patient portals/PGO links (by Dec 2019). Facilitate digital medication overviews for clinicians & patients (by Dec 2019), including prescriptions & discharge summaries. 
+
+This is an *implementation* program, leveraging existing standards rather than creating new ones. 
+
+**Source:** NVZ-Ziekenhuizen ([https://www.nvz-ziekenhuizen.nl/onderwerpen/vipp-programma](https://www.nvz-ziekenhuizen.nl/onderwerpen/vipp-programma))",semantic,ollama,gemma3:27b,openai
+LeapStation,https://www.leapstation.eu/,,leapstation.eu,9414,2274,"This company develops digital care platforms integrating clinical, psycho-social, and social care data to improve care coordination & communication. They focus on breaking down data silos for all stakeholders (patients, caregivers, organizations, municipalities). 
+
+Key features include multi-channel patient communication, personalized content, and collaborative tools for care givers. The platforms aim to increase patient awareness & reduce uncertainty in complex care paths. 
+
+The company serves care organizations and municipalities, focusing on empowering both care providers *and* receivers through improved information access & collaboration.
+
+LeapStation offers digital solutions – primarily **FluviCare** – to connect and streamline communication within healthcare and social services. They are a **FHIR-first** company, leveraging the HL7 FHIR standard for secure data exchange and interoperability. 
+
+**Services** include a platform for multidisciplinary care coordination, omni-channel communication tools, and a “care-framing Wikipedia” for knowledge sharing. **Key components** are consent management solutions and adaptable API integrations (FHIR Xchange) for connecting diverse systems. 
+
+**Data handled** focuses on care information, patient/citizen data, and communication records. They emphasize secure data exchange and traceability. **Clients** include healthcare providers, social services, municipalities, and local governments. 
+
+**Contact:** info@leapstation.eu. LeapStation prioritizes **empowerment** and **co-creation** in their solutions, focusing on both technological innovation and user perspectives.
+
+
+
+(399 characters)
+
+## FluviCare Summary:
+
+FluviCare is a collaboration platform for healthcare & social professionals, aiming to improve care coordination for *all* patients/clients – not just vulnerable groups. It focuses on connecting existing tools to streamline workflows & enhance internal/external collaboration, rather than introducing new systems. The platform facilitates smoother organization of care & support, emphasizing a “flowing” exchange of information – reflected in the name “Fluvi” (Latin for river). No specific data types, monetization, clients or contact info are detailed in this segment.
+
+
+
+(Character count: 443)",semantic,ollama,gemma3:27b,openai
+mama health,https://www.mamahealth.com/,,mamahealth.com,48507,5099,"## mama health Summary:
+
+mama health is a platform leveraging AI to support individuals managing chronic illnesses & improve healthcare research. It focuses on capturing the full patient journey to provide personalized support, symptom tracking, & community insights. 
+
+**Data/Services:** Supports conditions like eczema, insomnia, multiple sclerosis, endometriosis, & depression. Collects patient-reported data on symptoms, experiences, & milestones. Offers personalized reports for patients & data-driven insights for life sciences, research, & patient associations. Uses GenAI for interviews & analytics.
+
+**Transparency/Access:** Patients can track progress & share data with doctors. Anonymized data contributes to community support. FAQs address data privacy & usage.
+
+**Monetization:** Partners with life sciences companies, research institutions, & patient associations. 
+
+**Contact:** support@mamahealth.com, https://www.mamahealth.com/.
+
+
+
+(Character count: 979)
+
+<unused3929>
+
+mama health provides a free AI assistant & platform for individuals managing chronic illnesses. It offers personalized support, symptom tracking, & preparation for doctor visits. 
+
+**Data:** Collects patient-reported symptoms, treatment histories, daily impact data, & real-life experiences to build continuously updated datasets for research & healthcare improvement.
+
+**Transparency:** Data contributes to research; insights derived from patient stories supplement traditional surveys.
+
+**Monetization:** Free for patients.
+
+**Partners/Clients:** Works with patient organizations, life sciences companies, & medical research institutions. Supported by funding from Berlin & the EU Commission.
+
+**Contact:** support@mamahealth.com. 
+
+**Key Personnel:** Dr. Jonas Witt (CMO), Dr. Sophie Lehnerer, Dr. Silvia Falso, Dr. Halina Tkaczenko.
+
+mama health offers an AI chatbot designed to support individuals managing chronic conditions like eczema, myasthenia gravis, multiple sclerosis, and depression (full list provided on website). The platform collects patient-reported experiences to build a dataset for improving care & research. 
+
+**Data Handling:** Collects detailed patient stories including symptoms, routines, & treatments. This data contributes to a real-time understanding of chronic conditions.
+
+**Services:** 24/7 support, symptom tracking, personalized insights, preparation for doctor visits, and a centralized health hub. 
+
+**Transparency/Access:** Users register with email to access the AI chatbot.
+
+**Monetization:** Not explicitly stated, likely through data insights or partnerships.
+
+**Partners/Clients:** Targets patient organizations, life sciences companies, and medical research institutions.
+
+**Contact:** support@mamahealth.com
+
+## Mama Health Summary:
+
+Mama Health focuses on collecting real-world patient data at scale to support life sciences, medical research, & patient associations. They offer insights into the patient journey across conditions including eczema, urticaria, multiple sclerosis, endometriosis, & more (full list available). 
+
+They build a large database of patient experiences to accelerate diagnosis, improve care, & outcomes. Data is collected via patient interviews. 
+
+**Contact:** support@mamahealth.com. Demo requests available via website.
+
+
+
+(Character count: 442)
+
+mama health is a healthcare company focused on improving chronic illness management by collecting real-world patient experiences via an AI chatbot. They serve patients with conditions like psoriasis, endometriosis, and major depressive disorder (through the OPADE project), offering personalized insights & symptom tracking. 
+
+Data is gathered through patient-reported experiences, fueling research & treatment improvements. They partner with organizations in life sciences, medical research, & patient advocacy. 
+
+Key features include symptom tracking, personalized education, & preparation for doctor visits. 10,000+ patients are currently supported. 
+
+Contact: support@mamahealth.com.
+
+
+
+(Character count: 729)
+
+Mama Health focuses on improving healthcare for individuals with chronic illnesses, offering personalized support and tracking tools. They currently serve patients with Psoriasis, Thyroid Eye Disease, Chronic Hand Eczema, Chronic Urticaria, COPD, and Endometriosis. 
+
+The company aims to empower patients and bridge gaps in traditional healthcare. They support over 10,000 patients. 
+
+Contact: support@mamahealth.com. 
+
+Mama Health receives support from various organizations including the Berlin Institute of Health, European Commission, and others (logos available on website). Monetization model not specified in this segment.
+
+
+
+(Character count: 739)
+
+Mama Health empowers individuals to manage chronic conditions & improve healthcare through patient-centered insights. They offer personalized support & tracking for conditions including Psoriasis, Thyroid Eye Disease, Eczema, Urticaria, COPD, Endometriosis, & Multiple Sclerosis. The company focuses on providing accessible answers & progress monitoring. 
+
+**Contact:** support@mamahealth.com
+
+
+
+(Character count: 317)",semantic,ollama,gemma3:27b,openai
+MedTech Solutions (Medical Records Systems),https://medtechsolutionsglobal.com/,,medtechsolutionsglobal.com,16020,2744,"Medtech Solutions Global aims to improve healthcare delivery by empowering patients to manage family health records and reducing administrative burdens for clinicians. They provide real-time, aggregated, anonymized health data from across Africa to global health organizations, supporting data-driven insights and initiatives. The company serves patients, health facilities, and global health organizations, with a focus on data delivery and revenue empowerment. Key partners include Northflank, Stanford Graduate School of Business, Beazer Homes, and Logitech. Leadership is provided by founders Isabelle Ugochukwu (CEO) and Celeste Olayinka (CPO). Contact is available via email (isabelle.ugochukwu@medtechsolutionsglobal.com) for waiting list inquiries, and through their website, LinkedIn, Facebook, and Instagram pages. They emphasize transparency and ethical behavior in all interactions.
+
+MedTech Solutions offers a suite of data-driven products – MMR, MMR Pro, and MTS Pro – designed for patients, clinicians, and health facilities respectively. These solutions aim to improve data accessibility, streamline workflows, enhance financial processes, and facilitate data analytics for informed decision-making. The company emphasizes secure data interoperability and compliance with data protection regulations. They partner with organizations like Mazars and offer services through platforms like October Health, focusing on employee wellbeing and utilizing AI for personalized coaching, stress management, and predictive analytics to reduce burnout and churn. Key personnel include Dr. Austin Umeh (CMO) and Founder/CEO, who advocate for patient-centric care in the digital health space. Contact is available via company websites, social media, and direct links to personnel on LinkedIn.
+
+MedTech Solutions is committed to building a learning health system reliant on the ethical collection and use of patient data, guided by the principles of The Belmont Report—Respect for Persons, Beneficence, and Justice. They prioritize informed consent, data security, and equitable representation in data to maximize benefits and minimize harm. The company focuses on integrating data-driven, AI-leveraged insights to empower patients, reduce administrative burdens for healthcare professionals, and advance global health. They emphasize respecting patient rights, providing optimal care, avoiding non-clinical risks, continuous improvement, addressing disparities, and valuing healthcare professionals. MedTech Solutions invites collaboration from patients, professionals, and partners, and can be contacted through their website to contribute to a more efficient, equitable, and effective healthcare future. Isabelle Ugochukwu is a key contact.",semantic,ollama,gemma3:27b,openai
+Metabio,https://www.metab.io/,,metab.io,145219,18874,"This company offers next-generation IT solutions for biobanking, focusing on biosample and data management through a federated, interoperable infrastructure. Services include the e-MetaBio platform for comprehensive biosample data tracking, DRT e-Consent for dynamic, compliant consent management, and BioStrat consulting for efficient biobank design and implementation. They also provide training programs and proprietary features like a multicriteria query tool, remote patient data collection, and AI-powered biosample quality assessment—including prediction of sample degradation. Key differentiators are integration, quality, accuracy, reproducibility, and compatibility. They offer mapping and profiling of existing infrastructures alongside their solutions.
+
+Metabio IKE delivers innovative IT solutions and consultancy services for the biobanking, life sciences, and healthcare sectors, aiming to revolutionize the biospecimen landscape with patient-centric strategies. Their core offering, e-MetaBio, is a cross-sector interoperable data hub unifying biomedical data across healthcare, research, and biobanking, with specialized sub-platforms including e-MetaHealth, e-MetaBank, e-MetaHep, e-MetaRes, and e-Embryo. These platforms facilitate data capture, storage, analysis, and secure exchange, adhering to GDPR and HIPAA compliance. 
+
+Metabio emphasizes data harmonization through standards like HL7/FHIR and provides tools for cohort discovery, real-time analytics, and dynamic consent management. They offer modular, scalable platforms for biobank management (e-MetaBank), electronic medical records (e-MetaHep), research (e-MetaRes), and lifelong digital health records (e-Embryo). The company has secured patents and certifications, and actively pursues interoperability with existing healthcare IT systems. They support clinical, real-world, and patient-reported data, enabling advanced visualization and analysis.
+
+Metabio offers a suite of solutions focused on biobanking, data management, and consent. Their e-Embryo platform provides e-diaries for maternal health data tracking, while BioLink is a decentralized marketplace for secure biospecimen and data exchange, leveraging blockchain for transparency and patient control. DRT e-Consent is a real-time, tiered platform enabling dynamic, patient-controlled data consent across healthcare, finance, and research, ensuring GDPR/HIPAA compliance. 
+
+Metabio also provides consulting services through BioStrat Consulting, assisting organizations in designing, optimizing, and establishing compliant, sustainable biobanks. Their Mapping Service assesses existing infrastructure and workflows to build scalable digital environments. Solutions have been applied to rare disease biobank creation, optimizing biobanks for pharma partnerships, and improving data workflows.
+
+Metabio offers services focused on IT integration and training for healthcare and biobanking organizations. Their Mapping Service analyzes existing infrastructure and workflows to design scalable solutions, improving data exchange and interoperability—benefiting hospital departments and biobanks seeking pharmaceutical collaborations. They also provide a customizable Training Service, delivered through workshops and digital modules, to equip staff with the skills needed to effectively utilize new digital systems like e-MetaBank, reducing errors and accelerating adoption. This training extends to onboarding new hires and providing ongoing support, ensuring sustained expertise and maximizing technology investments.
+
+Metabio offers a suite of interconnected data platforms – e-MetaBio, e-MetaHealth, e-MetaBank, e-MetaHep, e-MetaRes, and e-Embryo – designed to unify and leverage biomedical data across healthcare, research, and biobanking. e-MetaBio serves as a central hub, integrating data from these sub-platforms and external sources, while e-MetaHealth focuses on patient-centered real-world data capture with dynamic consent. e-MetaBank manages biospecimen lifecycles, and e-MetaHep provides a standards-based EMR for hospitals. e-MetaRes supports secure research with multi-criteria queries, and e-Embryo is a lifelong digital health record from conception to adulthood. 
+
+These platforms handle diverse data types including clinical records, genomic data, lifestyle information, diagnostic results, and biospecimen metadata. They emphasize data standardization (HL7, FHIR, SNOMED, LOINC) and interoperability, enabling data exchange and analysis.  
+
+Metabio provides tiered training and 24/7 customer support to ensure system reliability and user adoption. The company focuses on long-term partnerships and proactive system maintenance. Data access is governed by GDPR/HIPAA-compliant consent mechanisms, and platforms offer features for data security, traceability, and compliance with evolving regulations like the European Health Data Space.
+
+Metab.io offers several platforms focused on health data management and patient empowerment. e-Embryo provides e-diaries for monitoring high-risk pregnancies and consolidating prenatal/pediatric records, enhancing care coordination and parental confidence. BioLink is a decentralized marketplace utilizing blockchain to facilitate secure exchange of biospecimens, data, and services between patients, hospitals, biobanks, and researchers, with features for cataloging, procurement, and transparent transactions. DRT e-Consent is a dynamic, real-time consent platform enabling individuals to control data access, update preferences, and ensure compliance with regulations like GDPR, CCPA, and HIPAA. These platforms emphasize patient-centric data governance, transparency, and secure data exchange, supported by a commitment to data privacy as outlined in their policy adhering to GDPR, CCPA, and other relevant frameworks. Several research publications detail the development and application of these technologies.
+
+Metabio offers a suite of interconnected platforms designed to unify and leverage biomedical data across healthcare, research, and biobanking. Core to their ecosystem is e-MetaBio, a cross-sector data hub facilitating data exchange and advanced analytics. Specialized platforms include e-MetaBank for comprehensive biobank management, e-MetaHep for standards-based electronic medical records, e-MetaHealth for patient-centered data integration, e-MetaRes for secure research environments, and e-Embryo, a lifelong digital health record. 
+
+These platforms capture diverse data types – clinical, genomic, lifestyle, and biospecimen – and utilize standards like HL7/FHIR to ensure interoperability. Data is secured through encryption, access controls, and GDPR/HIPAA compliance, with dynamic consent mechanisms empowering data control. 
+
+Metabio seeks collaborations and investment to expand its impact within the biospecimen sector and offers internships for biomedical and IT graduates. They do not sell or rent personal data, sharing it only with trusted service providers under strict confidentiality agreements. Data is retained only as long as necessary or required by law, with deletion or anonymization upon expiry.
+
+Metabio offers a suite of interconnected platforms and services focused on advancing life science, biobanking, and healthcare infrastructure. Core offerings include e-MetaBio, an all-in-one platform federating data from sub-platforms, and BioLink, a decentralized marketplace for biospecimens and data with patient-centric consent management via DRT e-Consent. These platforms facilitate secure data exchange, transparent transactions, and dynamic consent updates, ensuring GDPR/HIPAA compliance. 
+
+Metabio also provides BioStrat Consulting, a service utilizing a structured methodology to design, establish, and optimize biobanks, and a Mapping Service to assess and improve digital infrastructure and workflows. Solutions are customizable and deployable on-premises or in the cloud, integrating with existing systems via FHIR, HL7, and RESTful APIs. Monetization includes platform licensing, fee-based process/data integration, and service contracts.
+
+Metabio offers services focused on IT integration and training within healthcare and biobanking environments. Their Mapping Service analyzes existing infrastructure and workflows to design scalable solutions for data integration, interoperability, and automation, addressing challenges like data silos and inefficient processes. They’ve assisted university hospitals in unifying IT systems across departments and biobanks in expanding services for pharmaceutical collaborations. Complementing this, Metabio’s Training Service provides customized, role-specific programs – including hands-on workshops and digital modules – to ensure staff proficiency in new digital systems like e-MetaBank, reducing errors and accelerating adoption. Training extends to onboarding and continuous development, safeguarding long-term technology investments and maintaining expertise through staff changes.
+
+Metabio offers training and customer support services for its e-MetaHep platform, designed to unify electronic medical records and integrate real-world data. Training programs are tiered to address varying user skill levels (physicians, nurses, IT staff) utilizing interactive simulations. Customer Support provides responsive assistance via phone and email, proactive monitoring, regular system updates, and dedicated account management to ensure system reliability, security, and compliance. This service aims to improve operational efficiency, collaboration, and patient care through better data accessibility and accuracy, representing a long-term partnership focused on maximizing digital investment return.
+
+MetaBio offers e-MetaBank for multi-center biobank optimization, enabling integration of new partner institutions and standardized workflows. They also provide e-MetaHep, an EHR integration solution deployed by a university hospital to connect departments and legacy lab systems. MetaBio emphasizes rapid issue resolution and workflow stability through specialized 24/7 customer support and coordinated system updates, ensuring continuous patient data access and minimizing clinical downtime.
+
+BioStrat Consulting, a service of Metabio, specializes in the design, establishment, and optimization of biobanks, utilizing a proprietary Biobank Development Mechanism focused on sustainability, compliance, and operational efficiency. They offer consulting services throughout the biobank lifecycle, including infrastructure design, digital system implementation, and strategic planning. Metabio’s Mapping Service assesses existing infrastructure and workflows to create scalable, efficient digital environments, identifying areas for integration, modernization, and automation. 
+
+BioStrat has successfully aided institutions in establishing new biobanks aligned with international standards and optimizing existing ones to attract pharmaceutical partnerships through improved data governance and workflow efficiency. Their services encompass workflow, technical procedure, and protocol mapping, with a focus on building trust and enabling collaborative networks within the healthcare and research ecosystem. They are members of ISBER and provide solutions for data standardization, KPI monitoring, and long-term sustainability, including cost-recovery models.
+
+Metabio offers services focused on IT integration, scalability, and training for healthcare and research organizations. Their Mapping Service analyzes existing infrastructure and workflows to design customized roadmaps for improved data exchange and system interoperability, as demonstrated in projects with a university hospital and a biobank seeking pharmaceutical collaborations. Metabio’s Training Service provides tailored, expert-led programs—including hands-on workshops and digital modules—to ensure staff proficiency in new digital systems like e-MetaBank, reducing errors and accelerating adoption. These services aim to improve operational efficiency, facilitate collaboration, and ensure sustainable growth for clients managing large datasets and complex workflows.
+
+Metabio offers implementation training for its e-MetaHep platform, providing tiered programs and interactive simulations to facilitate adoption and interoperability. They also provide comprehensive Customer Support, including 24/7 troubleshooting, system updates, and dedicated account management, ensuring system reliability and compliance. BioStrat Consulting, a Metabio service, specializes in biobank development, offering a structured methodology focused on sustainability, compliance, and operational efficiency, from infrastructure design to strategic planning. Metabio’s Mapping Service assesses existing infrastructure and data workflows to identify opportunities for optimization, integration, and automation, creating a scalable and efficient digital environment. These services cover workflow, technical procedure, and protocol mapping.
+
+Metabio offers services focused on IT integration, scalability, and training for healthcare and research organizations. Their Mapping Service analyzes existing infrastructure and workflows to recommend system integrations and create roadmaps for improved data exchange and scalability, as demonstrated in projects with a university hospital and a biobank seeking pharmaceutical collaborations. Additionally, Metabio’s Training Service provides customized, role-specific programs – including hands-on workshops and digital modules – to facilitate staff adoption of new digital systems like e-MetaBank, reducing errors and ensuring sustainable expertise. These services aim to streamline workflows, improve data sharing, and support long-term growth for clients.
+
+Metabio offers training and customer support services for its e-MetaHep platform, designed to unify electronic medical records and integrate real-world data. Training programs are tiered to suit different user groups—physicians, nurses, and IT staff—utilizing interactive simulations and case studies. Customer Support provides responsive assistance via phone and email, proactive monitoring, and regular system updates to ensure reliability, security, and compliance. A university hospital successfully utilized this support for 24/7 troubleshooting and integration of legacy lab systems with e-MetaHep, minimizing downtime and enabling seamless patient data access. The services emphasize long-term partnership and maximizing return on investment.
+
+Metab provides services focused on maintaining regulatory alignment for hospital systems, utilizing a technological foundation built for interoperability, scalability, and security. Their platforms leverage data standards including HL7, FHIR, LOINC, and SNOMED to integrate with healthcare, research, and biobanking systems. Contact information includes email at info@metab.io, phone number 302310304034, and a location in Thessaloniki, Greece. Key personnel listed include founder/CEO Panagiotis Katsaounis, CIO Desislava Ivanova, and CTO Konstantinos Votis, alongside business development contacts for Africa and the Middle East/Asia Pacific regions.
+
+Metabio develops AI/ML solutions across several healthcare areas including biospecimen quality assessment, care for individuals with intellectual disabilities, prenatal/antenatal care, and lung cancer metastasis. Their technology stack utilizes modular architectures with RESTful APIs, FHIR-based pipelines, Linux, MySQL/MariaDB databases, and fully homomorphic encryption. 
+
+Metabio offers biobanking consulting services through BioStrat Consulting, employing a proprietary “Biobank Development Mechanism” focused on sustainability, compliance, and operational efficiency. Services include infrastructure design, digital systems implementation, KPI definition, and strategic planning, with a focus on attracting pharmaceutical partnerships. 
+
+Additionally, Metabio’s Mapping Service provides on-site assessments of existing infrastructure and workflows to identify areas for optimization, integration, and automation, creating a scalable and efficient digital environment. They emphasize interoperability and long-term viability through detailed assessments and collaborative approaches.
+
+Metabio’s Mapping Service assists hospitals in unifying disparate IT systems across departments like radiology, pathology, and laboratories. The service profiles existing infrastructure and workflows to identify bottlenecks and designs customized roadmaps for system integration, automation, and interoperability. A university hospital case study demonstrated streamlined workflows, reduced diagnostic delays, minimized errors from manual data transfer, and prepared infrastructure for national health data initiatives.
+
+Metabio offers services to enhance biobank operations, focusing on scalability and digital system adoption. Their Mapping Service analyzes workflows and aligns systems to international standards, facilitating collaboration with pharmaceutical partners and automated biosample tracking. Metabio’s Training Service provides customized, role-specific programs—delivered on-site, remotely, or in hybrid formats—to build staff confidence and ensure effective use of digital systems like e-MetaBank. These training programs address biospecimen tracking, annotation, and logistics, resulting in reduced errors, faster adoption rates, and sustained expertise even with staff turnover. Impacts include improved dataset sharing, collaboration readiness, and scalable growth for biobanks.
+
+Metabio offers training and customer support services for its e-MetaHep platform, designed to unify electronic medical records and integrate real-world data. Training programs are tiered to suit different user groups, utilizing simulations and case studies. Customer Support provides responsive assistance via phone and email, proactive monitoring, and regular system updates to ensure reliability, security, and compliance. A university hospital successfully used Metabio’s 24/7 support to integrate EHRs across departments and align legacy lab systems, minimizing downtime and ensuring continuous patient data access. The services emphasize long-term partnership and maximizing return on investment.
+
+Cancer BioBank offers collection, processing, and molecular profiling of tumor and blood samples with associated clinical and research data to support personalized oncology research. It serves hospitals, researchers, and pharmaceutical companies, emphasizing GDPR-compliant, donor-controlled consent via Metabio’s Dynamic Consent platform. Additionally, the company provides a biomedical IoT platform for remote patient monitoring, integrating medical devices and sensors to optimize treatment, deliver personalized services, and identify at-risk patients, with features like blockchain-powered security and context-aware visualization.",semantic,ollama,gemma3:27b,openai
+MGRID,https://mgrid.net/,,mgrid.net,5104,1714,"BI Explorer is a web-based Business Intelligence tool for medical professionals, offering dashboards, reports, and interactive tables for data analysis. It enables users to identify outliers, performance deviations, and correlations between medication and lab results, as well as conduct trend and competitive analyses and risk factor assessments. The tool supports multi-tenant deployment and integrates with authentication services to manage and mask Personally Identifiable Information (PII) based on user roles. Data can be filtered across demographics, diagnoses, medications, processes, and lab results, and grouped at various organizational levels with standard aggregate calculations.
+
+MGRID’s QueryBuilder enables self-service data access for research via a web interface, allowing users to define queries by selecting and filtering clinical data. Presets for standard queries, including KPIs like BMI distribution, can be created, shared, and scheduled for periodic delivery to research workspaces, subject to data steward approval via the Data Authorisation Service. 
+
+The service benefits data managers by providing controlled data access and auditability, supporting numerous researchers with limited staff. MGRID offers on-site or cloud deployment and integrates with authentication and pseudonymisation services. 
+
+Contact is via info@mgrid.net, with offices in Groningen and Breukelen, Netherlands. Willem Dijkstra (w.p.dijkstra@mgrid.net) is responsible for MGRID, and Jan Sipke van der Veen (j.s.vanderveen@mgrid.net) serves as Data Protection Officer. MGRID has a responsible disclosure program for security vulnerabilities (security@mgrid.net) and commits to responding within 15 business days.",semantic,ollama,gemma3:27b,openai
+MRDM,https://mrdm.com/,,mrdm.com,73774,12032,"This company offers a platform for healthcare providers to collect, process, and analyze outcomes data for auditing, benchmarking, and research purposes. Data collection methods include batch uploads, FHIR API integration, manual entry, and EHR integration, supporting clinical, PROM, and PREM data. Smart algorithms process data, enabling automated verification, risk adjustment, and the application of custom analytics. Reporting features provide insights into registry performance, identify outliers, and facilitate benchmarking against peers. The platform supports multi-centre research with data anonymization/pseudonymization and adheres to FAIR data principles. Solutions are configurable, allowing users to adapt disease groups, reporting modules, and data models. Data sharing with third parties is self-managed via authorisations.
+
+MRDM offers solutions for uploading and distributing data, emphasizing user control and transparency. They collect and process patient-identifiable medical data from healthcare institutions and suppliers, providing access to reliable information for improved healthcare. The company is GDPR compliant and holds HIPAA and ISO27001 certifications. Currently, they manage data from 200 healthcare providers, serving 6500 users across 1.5 million patient records and 34 outcome sets. 
+
+MRDM has partnered with the NVRO and DICA to make clinical registries – specifically the Colorectal and Breast cancer Radiotherapy registries – internationally reusable by adhering to FAIR principles (Findable, Accessible, Interoperable, Reusable). This involves creating FAIR sharing pages, establishing access protocols, converting data to RDF format, and publishing data reuse licenses. 
+
+Contact information is available at [https://mrdm.com/](https://mrdm.com/) and for SSO setup/servicedesk inquiries at servicedesk@mrdm.nl.
+
+MRDM develops and operates data platforms, notably the ICHOM Global Benchmarking Platform, facilitating healthcare outcomes measurement and international benchmarking. They also support quality registries, like the DGEA endoscopy registry and DICA radiotherapeutic registries, automating data capture and reducing administrative burden for healthcare providers. MRDM achieved ISO27001 and NEN7510 certifications, emphasizing data security and privacy. They are part of the Samenwerkende Data Verwerkers (SDV) initiative, aiming to further reduce administrative load and enhance privacy. Data processed includes patient demographics, clinical data, and website/cookie information, used for service optimization, personalization, and research. They are making data FAIR (Findable, Accessible, Interoperable, Reusable) to improve data utility and are actively working to expand this approach across all DICA registries. Contact for inquiries is servicedesk@mrdm.nl.
+
+MRDM processes healthcare data on behalf of legally responsible parties, such as hospitals, for purposes like quality improvement, cost control, and research – always with a pre-defined goal set by the client. They do not independently determine data usage. Data is stored securely on the Google Cloud Platform in Eemshaven, Netherlands, with encryption and strict access controls; Google has no access to the data. MRDM complies with NEN7510 and ISO27001 standards and undergoes regular audits. 
+
+They offer data analytics and dashboards – like the Codman dashboard for the SAZ heart failure program – to facilitate data-driven decision-making and improve patient care by monitoring processes and outcomes. 
+
+For privacy inquiries, contact privacy-office@mrdm.nl or the Data Protection Officer at functionaris.gegevensbescherming@mrdm.nl. Service and general inquiries can be directed to servicedesk@mrdm.nl. MRDM’s address is Claude Debussylaan 88, 1082 MD Amsterdam.
+
+MRDM partners with the Dutch Institute for Clinical Auditing (DICA) to deliver a benchmarking platform for healthcare providers, covering 35 medical conditions with data from 1 million registered patients across 150 providers. The platform utilizes 500 quality outcome indicators, updated weekly, and allows daily data updates with secure data sharing options. DICA and MRDM are focused on making clinical registries internationally reusable by adhering to FAIR principles (Findable, Accessible, Interoperable, Reusable) – currently implemented for colorectal and breast cancer radiotherapy registries. This involves creating FAIR sharing pages, establishing access protocols, converting data to RDF format, and publishing data reuse licenses. The platform supports short improvement cycles and provides up-to-date information, enabling providers to benchmark performance against peers and improve patient care.
+
+MRDM collects, processes, and analyzes patient-identifiable medical data from healthcare institutions and data suppliers, offering advanced analytics to improve healthcare decision-making. They currently serve 200 healthcare providers with 6500 users, utilizing a database of 1.5 million patient records and 34 outcome sets. 
+
+Their Outcomes Platform facilitates data collection (batch upload, FHIR API, EHR integration, manual entry) and processing via smart algorithms, enabling benchmarking, auditing, and research. Data can be collected for clinical, PROM, and PREM purposes, with options for risk adjustment and data enrichment. Reporting features include near real-time performance monitoring, trend analysis, and peer comparison. 
+
+MRDM emphasizes data security and privacy, complying with GDPR, HIPAA, ISO27001, and NEN 7510 certifications. They offer configurable solutions, allowing clients to adapt data models and add disease groups. Data sharing is facilitated through Personal Health Train, enabling self-managed access and reuse, while adhering to FAIR data principles and data minimalisation. Contact is via the MRDM Service Desk (servicedesk@mrdm.nl) with the subject ""FAIR"".
+
+This company provides user-friendly, automated online solutions for data upload and distribution, emphasizing ease of use for clients. A core principle is participant control over their data, with clients dictating usage parameters. They highlight a commitment to careful handling of sensitive medical data, prioritizing privacy and security.
+
+## ICHOM Benchmarking Platform: Comprehensive Summary
+
+This document summarizes the key information about the ICHOM Benchmarking Platform, based on the provided text.
+
+**1. Core Purpose:**
+
+The platform aims to facilitate standardized outcome measurement and benchmarking in healthcare, allowing hospitals to compare their performance against peers internationally and nationally. It focuses on **Patient-Centered Outcome Measures (PCOMs)**.
+
+**2. Key Features & Functionality:**
+
+*   **Data Collection:**
+    *   Manual web-based data entry.
+    *   Batch uploads from existing systems.
+    *   Future plans for automated data extraction.
+    *   Ability to import historical data.
+*   **Data Validation:** Reports provided to ensure data quality.
+*   **Benchmarking & Visualization:**
+    *   Analytics based on ICHOM KPIs.
+    *   Trend analysis.
+    *   Standardized international and national benchmarking (once sufficient participation is reached - 5 providers).
+    *   Interactive dashboards.
+*   **Data Distribution:** Standardized data extracts (CSV).
+*   **Security & Compliance:** GDPR compliant, ISO certified, hosted on Google Cloud Platform in the Netherlands.
+
+**3. Available Sets (as of 2021/onwards):**
+
+*   Breast Cancer (launched)
+*   Stroke (in implementation)
+*   More sets to be added based on hospital interest.
+
+**4. Dashboard Contents:**
+
+*   Outcome analytics based on ICHOM KPIs.
+*   KPI trends over time.
+*   Basic case-mix filters.
+*   Benchmarking against global and national peers (when sufficient data is available).
+*   **Add-ons (future):**
+    *   Local clinic-to-clinic comparison (requires mutual consent).
+    *   Risk adjustment.
+
+**5. Data Submission & Updates:**
+
+*   Data can be submitted manually at any time.
+*   Batch uploads: at least once a year, up to four times a year.
+*   Benchmarks updated quarterly.
+
+**6. Participation & Requirements:**
+
+*   **Official Contact Person:** Each participating institution needs a designated contact person per standard set.
+*   **Account Access:** Access is granted through customer support, confirmed by the official contact person.
+*   **Data Format:** Data must be in the correct format and structure.
+*   **Historical Data:** Can be submitted under specific conditions.
+
+**7. Tools & Technology:**
+
+*   **PROMs/PREMs Collection:** Hospitals can choose their own tools. ICHOM has a list of preferred partners.
+*   **Machine-Readable Sets:** Available for easier data extraction and upload.
+*   **Platform Delivery:** SaaS (Software as a Service).
+
+**8. Support & Contact:**
+
+*   **MRDM Customer Support:** For platform-related questions (ichom@mrdm.com).
+*   **ICHOM Customer Support:** For contracting, invoicing, and content of the sets (benchmarking@ichom.org).
+
+
+
+**9. Cost:**
+
+The document does not explicitly mention the cost of the platform. It indicates a license fee for SaaS access.
+
+
+
+**10. Getting Started:**
+
+*   Express interest to the ICHOM team via benchmarking@ichom.org.
+*   Review the documentation package (master agreement and data processor agreement).
+*   Designate an official contact person.
+*   Request account access.
+
+
+
+This summary provides a comprehensive overview of the ICHOM Benchmarking Platform, covering its features, requirements, and how to get involved....
+
+MRDM partners with ICHOM to operate a global outcomes benchmarking platform, leveraging a decade of experience in healthcare data and a commitment to minimizing administrative burden. The platform facilitates outcome tracking and benchmarking for providers internationally, nationally, and locally, with data access via APIs for research and analytics. Data is hosted on Google Cloud Platform in the Netherlands, with options for regional or nationally accepted cloud providers to meet privacy regulations; the platform is GDPR compliant and ISO27001 certified, with HIPAA certification in progress. MRDM does not sell data; providers control data processing and distribution. Several Dutch hospitals contribute data via batch uploads for quality registrations, and MRDM is involved in automated data capture for registries like the DGEA endoscopy registry. MRDM also participates in the TNO-led Connect2HealthConsumer consortium to develop a privacy-preserving infrastructure for personal health data, utilizing a “personal health train” approach. Contact information is available for inquiries about products, services, and culture.
+
+LOGEX International Healthcare Analytics B.V. can be contacted through their website (https://mrdm.com/company/contact/) or support page (https://support.mrdm.com/). Their office is located in Amsterdam, Netherlands, at Claude Debussylaan 88, 1082 MD. The company utilizes cookies to enhance website user experience, as detailed in their cookie policy.
+
+MRDM utilizes cookies – strictly necessary/functional, performance (using Google Analytics with anonymized/aggregated data – no IP storage, and no other Google Analytics services), and does not use advertising/marketing cookies. Users can manage cookie preferences via browser settings or the MRDM website. 
+
+MRDM partners with DICA to develop Codman Connect, a platform used by 18 collaborations across 59 hospitals and 20 disease groups, enabling data sharing for quality improvement. MRDM is also involved in establishing quality registries for chronic pain, neuromodulation, and perioperative care, aiming for nationwide hospital participation (50% in 2 years, 100% in 5 years) utilizing the DICA platform. A key collaboration involves OncoZON, where Codman Connect facilitates timely data comparison among hospitals to improve cancer care and support OECI membership requirements. 
+
+For inquiries or complaints, contact info@mrdm.nl. Further information on data processing is available in their Privacy Policy.",semantic,ollama,gemma3:27b,openai
+OncoStats,https://oncostats.io/,,oncostats.io,18620,2615,"OncoStats provides a platform and tools leveraging clinical data to improve oncology patient treatment and research. They serve oncology physicians, hospitals/researchers, and pharmaceutical/life sciences companies, offering access to aggregated, structured clinical information. The platform aims to accelerate research, improve decision-making, and enhance efficiency within the clinical workflow – potentially reducing physician time spent on treatment planning by 50-75%. 
+
+Key features include real-time patient matching for clinical trials, customizable dashboards with analytics, and automated reporting of adverse reactions and treatment cycles. OncoStats integrates with existing EHR systems and provides full implementation training and support. They emphasize GDPR compliance and anonymized data, offering a solution designed to improve patient safety, precision of treatments, and hospital reputation.
+
+Oncostats is a clinical tool designed to systematically collect and structure oncology data, providing real-world evidence (RWE) to accelerate scientific research and improve cancer treatment. The platform offers a unique workflow solution for oncologists, aiming to reduce treatment decision time by 50-75% and improve accuracy through integrated guidelines and data-driven insights. 
+
+It facilitates analysis of patient outcomes, adverse reactions, and treatment protocols, supporting pre- and post-regulatory approval activities, health economics research, and value-based care. Oncostats aggregates clinical data from multiple hospital sources, enabling faster patient matching for clinical trials and providing a customizable dashboard with key metrics for clinicians. The company serves hospitals, research institutions, and the pharmaceutical industry, offering full implementation training and support, while ensuring GDPR compliance and data anonymization. They aim to create an international hub for high-quality oncology clinical data.
+
+OncoStats is a clinical tool for oncology data registration, offering systematic, validated, and structured data capture of adverse reactions, protocol administration details (drugs, dosages, timing), and toxicity information. The platform aims to generate real-world evidence (RWE) to improve clinical decision-making and potentially impact international oncology guidelines, particularly for rare cancers. Key personnel listed include CEO Miguel Borges, CTO Roberto Machado, and Data Protection Officer José Nuno Sousa Pinto. Interested parties are directed to the company’s contact page at oncostats.io/contact for investment or further information.",semantic,ollama,gemma3:27b,openai
+OpenHealth Company,https://www.openhealth.fr/,,openhealth.fr,40836,5553,"OpenHealth provides consumer and patient data analytics, healthcare data processing, scoring solutions, and direct marketing services. They offer health data warehouses and a platform for discovering and supplying data sources, including pharmacy and parapharmacy sales data (prescribed & non-prescribed), e-commerce, and foreign data. Data is sourced from a panel of 13,598 pharmacies and 704 parapharmacies, in partnership with CIRCANA (ex-IRI), and covers approximately 50% of the population via anonymized cohorts and PMSI studies. Access to the platform requires a pre-existing contract and subscription. Contact information includes phone number 33 (0)2 97 68 37 00, email info@openhealth.fr, and website https://www.openhealth.fr.
+
+OpenHealth Company subscriptions are for twelve-month terms, automatically renewing unless cancelled via registered mail with acknowledgement of receipt at least three months prior to renewal. Access is granted via personal, confidential user codes and passwords, with the Customer responsible for user compliance with confidentiality obligations. OpenHealth Company may monitor access via IP addresses and investigate unusual activity, potentially suspending service without response. Pricing and payment terms are defined in Special Terms and Conditions. The platform is accessible 24/7 except for force majeure, events beyond control, or necessary maintenance. Customer Service contact is OpenHealth Company Customer Service, 3 Allée Nicolas Leblanc, 56000 VANNES.
+
+This company distributes data services with a focus on service quality and reliability, acknowledging inherent limitations of internet transmission. Customers are responsible for their own technical setup and security. The publisher reserves the right to modify or discontinue services without compensation. All content is protected by intellectual property law; access does not transfer ownership rights. Customers may print, reproduce, or download content for any purpose, retaining copyright notices, but are prohibited from selling, altering, or systematically retrieving data to create collections without written permission. Ownership of supplied customer elements remains with the customer, while all other content remains the property of the publisher.
+
+阉割后的数据，根据提供的文本，以下是针对您提出的问题的答案：
+
+**1. Data Sources (数据来源):**
+
+*   **Pharmacy Data:** Data from 14,000 pharmacies.
+*   **Specific Country Data:** Data from France, Germany, Italy, Spain, Belgium, Netherlands, Poland, Portugal, Austria, Switzerland, UK, Ireland, Sweden, Denmark, Norway, Finland, Czech Republic, Slovakia, Hungary, Romania, Bulgaria, Greece, Croatia, Slovenia, Lithuania, Latvia, Estonia, Luxembourg, and Malta.
+*   **Data Types:** Sell-in and sell-out data (pharmacy, parapharmacy, and potentially Amazon).
+*   **Other Data:** CRM data, integrated client data.
+
+**2. Data Categories (数据类别):**
+
+*   **Pharmaceutical Sales Data:** Sell-in and sell-out data for pharmaceuticals.
+*   **Parapharmaceutical Sales Data:** Sell-in and sell-out data for parapharmaceuticals.
+*   **Amazon Sales Data:** Sell-in and sell-out data from Amazon.
+*   **Patient Data:** (Implied, through data collection and processing, but details are limited).
+
+**3. Geographic Coverage (地理覆盖范围):**
+
+*   Primarily European countries (see list under ""Data Sources"").
+
+**4. Data Specifics (数据细节):**
+
+*   **Frequency:** Real-time data (claimed).
+*   **Volume:** Data from 14,000 pharmacies.
+*   **Data Processing:** Data warehousing, regulatory compliance, data integration.
+
+**5. Data Attributes (数据属性):**
+
+*   **Traceability:** High level of traceability and auditability.
+*   **Security:** Focus on data safety and regulatory compliance.
+*   **Transparency:** Commitment to transparency in data sources and calculations.
+
+**6. Key Features/Services (主要功能/服务):**
+
+*   **Data Collection & Processing:** Collecting and processing health data.
+*   **Data Warehousing:** Building and managing healthcare data warehouses.
+*   **Data Integration:** Integrating data from multiple sources.
+*   **Real-time Data:** Providing real-time health data.
+*   **Data Analytics:** (Implied, through data processing and warehousing).
+
+**7. Contact Information (联系方式):**
+
+*   **Customer Success Center:** csc@openhealth.fr
+*   **Website:** [https://www.openhealth.fr](https://www.openhealth.fr)
+
+**8. Company Values (公司价值观):**
+
+*   **Responsibility:** Data as a public good, duty to patients and health authorities.
+*   **Transparency:** Transparency in data sources and calculations.
+
+**9. Data Attributes (数据属性):**
+
+*   **Traceability:** High level of traceability and auditability.
+*   **Security:** Focus on data safety and regulatory compliance.
+*   **Transparency:** Commitment to transparency in data sources and calculations.
+
+**10. Data Specifics (数据细节):**
+
+*   **Frequency:** Real-time data (claimed).
+*   **Volume:** Data from 14,000 pharmacies.
+*   **Data Processing:** Data warehousing, regulatory compliance, data integration....
+
+OpenHealth offers consumer and patient health data analytics, healthcare data processing, scoring, and direct marketing solutions, alongside health data warehousing. They provide access to a data source catalogue and facilitate data searching, also offering a platform for data suppliers to offer data for sale. Contact information includes phone number 33 (0)2 97 68 37 00 and email contact@openhealth.fr, with a head office located at 3 allée Nicolas Leblanc, 56038 VANNES, FRANCE. Those seeking information on the OpenHealth Group are directed to www.openhealthgroup.com.",semantic,ollama,gemma3:27b,openai
+Patients Know Best,https://patientsknowbest.com/,,patientsknowbest.com,40906,4217,"Patients Know Best (PKB) is a platform providing a personal health record (PHR) for over 5 million registered patients, and integrating with GP data for nearly one million. It enables patients to access, share, and contribute to their health information with professionals, carers, and via the NHS App. PKB supports clinical trials, population health management, and offers solutions for mental health, preventative care, and end-of-life care. The platform integrates with various healthcare systems and partners including Fibricheck, mymhealth, OMRON, and Wellola, and is expanding internationally into regions like Saudi Arabia and Nigeria. PKB prioritizes data security, privacy, and interoperability, and is endorsed by NHS England. Resources include a manual, system status updates, FAQs, and contact information.
+
+Patients Know Best (PKB) offers a platform enabling two-way data transfer with customers, controlled by the patient, utilizing HL7 and REST APIs with OAuth 2.0. The core offering, the Care Information Exchange (CIE), hosts health records for over 2.3 million people in North West London, integrating data from hospitals, GPs, and allowing patient-entered data. CIE facilitates data sharing with providers across the UK and enables patient control over consent and data access. PKB integrates with other platforms like Swiftqueue and Health Help Now. The platform provides access to current and historical data, supports remote monitoring, and facilitates online consultations. PKB does not display advertising and partners with various NHS Trusts and CCGs. Registration requires email and photo ID, and access is available via computer or tablet.
+
+The Care Information Exchange facilitates data sharing between health and care professionals to improve patient care and avoid redundant testing. Information is entered by both patients and professionals, potentially sourced from existing IT systems in practices and hospitals. Users can control who accesses their information, except in emergencies where professionals may access it with a logged record of access and justification. The platform prioritizes security, being hosted within the NHS network, and relies on existing confidentiality duties of care professionals. Users log in using their email address. Individuals must directly inform organizations to opt out of having their information included. The service is not intended for emergency or crisis situations; users should contact NHS 111 or 999 as appropriate.
+
+Patients Know Best software facilitates patient health management and provides tools for clinicians. The platform is utilized by a network of healthcare and social care organizations, including acute trusts like Chelsea Westminster Hospital and Imperial College Healthcare, Clinical Commissioning Groups across London (Brent, Harrow, Ealing), and community & mental health trusts such as Central and North West London NHS Foundation Trust. Social care partners include multiple London Boroughs. Other integrated care and support services include the London Ambulance Service, Urgent Care Centres, and various third-sector organizations. Support resources are available via a manual, FAQs, system status updates, release notes, and contact information, alongside a registration and login portal.
+
+Patients Know Best (PKB) is a platform designed to centralize patient health data from various sources – including GP records, appointments, test results, and wearable devices – into a single, accessible record. Developed initially for Alkaptonuria (AKU) patients at Royal Liverpool University Hospital, PKB enables patients to share their data with healthcare professionals, carers, and family, fostering collaborative care. The platform offers a SaaS model with features like HL7 and REST APIs for data integration, and integrates with services like the NHS App and Swiftqueue. PKB prioritizes data security through encryption and granular access controls, providing patients with audit logs of data access. The company offers a turnkey service for implementation, including training and configuration, and aims to increase revenue for healthcare providers by enabling remote consultations and efficient patient management.",semantic,ollama,gemma3:27b,openai
+PeopleWith,https://www.peoplewith.com/,,peoplewith.com,91576,14717,"PeopleWith offers services including patient registries, market intelligence, clinical services, patient recruitment, medication adherence support, patient management, digital support programs, and patient engagement. They collect personal data via website forms, app registration, and correspondence, including name, address, age, gender, contact details, and feedback. Data collected within the PeopleWith app is used for personalization and matching users with similar profiles. PeopleWith emphasizes patient anonymity and states personal information will not be sold or shared with third parties; anonymized data is used to inform health leaders and scientists. They are committed to GDPR compliance, offering rights to be informed, access, and rectification of personal data, and are registered in Northern Ireland (NI648791). Contact information is available on their website.
+
+鄙人是大型语言模型，由 Google 训练。
+
+This is a very comprehensive privacy policy and terms of service document. Here's a breakdown of the key areas and a summary of the rights it outlines for users, along with some observations:
+
+**Key Areas Covered:**
+
+*   **Data Collection:**  Details what data is collected (email, password, age, gender, optional information like address, ethnicity, phone number, and health feedback).  It clearly distinguishes between required and optional data.
+*   **Data Usage:** Explains how the collected data is used (personalization, service improvement, analytics, anonymized data for research).
+*   **Data Retention:** Specifies how long data is retained (during account use + 2 years, or immediate deletion upon account removal).
+*   **Data Security:**  Outlines security measures (ISO27001 certified cloud platform, encryption at rest and in transit, ongoing security certifications).
+*   **User Rights:**  This is a significant section, detailing GDPR-aligned rights.
+*   **Automatic Data Sharing:**  Explains that anonymized usage data is collected for service improvement.
+*   **Termination:**  Describes how users and the company can terminate the agreement.
+*   **Indemnification:**  Outlines responsibilities and protections for both parties.
+*   **Modification of Terms:**  Reserves the right to modify the terms and conditions.
+*   **Contact Information:** Provides contact details for inquiries and the Data Protection Officer.
+
+**Summary of User Rights (as outlined in the document):**
+
+*   **Right to be Informed:** Transparency about data usage.
+*   **Right of Access:**  Ability to request a copy of personal data.
+*   **Right to Rectification:**  Ability to correct inaccurate data.
+*   **Right to Erasure (Right to be Forgotten):**  Ability to have data deleted.
+*   **Right to Restrict Processing:**  Ability to limit how data is used.
+*   **Right to Object:**  Ability to object to data processing for certain purposes (like direct marketing).
+*   **Right to Data Portability:** (Not explicitly mentioned, but implied by access and rectification rights).
+*   **Right to Opt-Out:**  Specifically mentioned for data processing activities.
+
+**Key Observations:**
+
+*   **GDPR Compliance:** The document is clearly designed to be compliant with the General Data Protection Regulation (GDPR).  The emphasis on user rights and transparency is strong.
+*   **Transparency:** The policy is relatively detailed and attempts to explain data practices in a clear and understandable way.
+*   **Security Focus:**  The document highlights security measures, which is important for building user trust.
+*   **Anonymization:**  The use of anonymized data for analytics and service improvement is a good practice.
+*   **Clear Contact Information:**  Providing contact details for inquiries and the Data Protection Officer is essential.
+*   **Legal Jargon:** While generally clear, some sections still contain legal jargon that may be difficult for the average user to understand.
+*   **Medical Disclaimer:** The document includes a disclaimer that the application is not a medical diagnosis tool.
+
+**In conclusion, this is a well-written and comprehensive privacy policy and terms of service document that prioritizes user rights and data security. It demonstrates a commitment to GDPR compliance and transparency.**
+
+If you have any specific questions about this document, feel free to ask....
+
+PeopleWith provides life science companies with access to patient-generated health data to enhance strategies throughout the product lifecycle. They offer both standard (low-resolution EMR/EHR data) and high-resolution insight, layering objective and subjective patient data onto clinical records to capture information between appointments. This high-resolution data informs research, development, and commercialization decisions for pharmaceutical and biotechnology clients, specifically benefiting Market Access, Medical, HEOR, Sales, and Marketing teams. PeopleWith accesses this data through partnerships and collaborations with patients and clinical teams, providing compliant and rapid access to insights.
+
+People With provides contact information for general enquiries at info@peoplewith.com and technical support via support@peoplewith.com. The company’s registered address is People With Limited, Unit D10, Omagh Enterprise Centre, Gortrush Industrial Estate, Omagh, Co. Tyrone, BT78 5LU. They welcome feedback and state a team member will respond to inquiries promptly.
+
+This company provides a contact form as the primary method for submitting inquiries. No further details regarding services, data handling, or business practices are present in this segment. It solely indicates a means of communication with the company.
+
+PeopleWith provides support for inquiries related to their PeopleWith App, Clinical Dashboard, and Life Science offerings, accepting general comments and questions via a contact form. Submission of the form requires agreement to their Privacy Policy. The company confirms a team member will respond to submitted inquiries. No specific contact details beyond the form are provided.
+
+PeopleWith Limited, registered in Northern Ireland (NI648791) and with the ICO (ZA745747), offers a health technology platform enabling individuals to monitor and share health data with healthcare professionals. The platform provides services including patient insight, real-world evidence generation, patient registries, and market intelligence for pharmaceutical and life science clients. Data collected includes symptom tracking, medication adherence, vital signs, and optional demographic information, all handled in compliance with GDPR and HIPAA, prioritizing user anonymity and control. Users can access and rectify their data, while PeopleWith utilizes anonymized data for analytics and service improvement. Contact is available via email (info, support, dpo) and through the platform, with downloadable applications available on the Apple App Store and Google Play Store.
+
+PeopleWith Limited utilizes user data collected through its application for service improvements via anonymized and aggregated analytics; users cannot opt-out of this data use. The company does not share user information for third-party marketing, but may communicate regarding research, updates, new features, events, and other company products, with opt-out options available via email (info@peoplewith.com) for most communications. Data is retained for the duration of application use, plus two years unless deletion is requested, with account deletion resulting in data removal within 48 hours. 
+
+Data security is maintained through ISO27001-certified Microsoft Azure cloud storage, data encryption (including transparent database and in-flight encryption), and adherence to data protection laws. The company is pursuing ISO27001 certification and has a Data Protection Officer (dpo@peoplewith.com). Users can terminate the agreement at any time by deleting their account. PeopleWith Limited is registered with the ICO (ZA745747) and can be contacted at Unit D10 Omagh Enterprise Centre, 41-43 Great Northern Road, Omagh, Co. Tyrone BT78 5LU Northern Ireland.
+
+PeopleWith Limited is a Northern Ireland-based company (NI648791, ICO ZA745747) offering a platform focused on simplifying patient recruitment, engagement, and data management for life science and healthcare organizations. They deliver services including patient registries, real-world evidence generation, and market intelligence. The platform facilitates real-time data collection from patients—including PROs, quality of life metrics, and adherence patterns—supporting clinical research, regulatory submissions, and improved patient outcomes. PeopleWith collaborates with partners like the Society for Endocrinology to develop and integrate patient data with electronic health records. They offer scalable and configurable registries adaptable to various therapeutic areas and geographies, emphasizing data privacy and regulatory compliance. Contact is available via their website, including dedicated sections for patients, healthcare professionals, and the life science industry.
+
+This company focuses on optimizing medication adherence and concordance to improve patient outcomes, reduce complications and healthcare costs, and enhance quality of life. They also aim to help pharmaceutical companies demonstrate treatment effectiveness, build market trust, increase patient persistence, and generate real-world evidence to support value-based care and commercial success. Interested parties are encouraged to contact the company for further information.
+
+PeopleWith Limited is a Northern Ireland-based company (NI648791) registered with the ICO (ZA745747). They offer a platform called Population Insight, providing life sciences companies with micro and macro-level data to enhance brand strategies. Services include Patient Insight, Real-World Evidence, Patient Registries, Market Intelligence, Clinical Services, Patient Recruitment, Medication Adherence support, Digital Support Programmes, and Patient Engagement. The platform delivers detailed patient profiles, identifies population trends, and supports the identification of market opportunities, enabling targeted marketing and equitable product strategies. Contact information is available on their website.
+
+PeopleWith collaborates with UK primary care structures to offer clinical services funded by pharmaceutical and life science companies. These services aim to improve patient outcomes in areas with high disease burden, diagnosis gaps, and stretched NHS resources, focusing on identifying undiagnosed patients, ensuring guideline-based care, and reducing complications. Funding supports extra clinics, audit programs, and training to address primary care capacity gaps and facilitate guideline uptake – while maintaining clinical prescribing independence. Projects align with NHS priorities like prevention and reducing health inequalities, building trust and demonstrating corporate social responsibility. All funding is declared transparently via ABPI Disclosure, ensuring compliance and avoiding direct promotion. PeopleWith supports implementation and offers these services to pharmaceutical companies; contact is encouraged.
+
+̞## PeopleWith: Comprehensive Summary
+
+Here's a comprehensive summary of PeopleWith, based on the provided text, categorized for clarity:
+
+**1. Core Business & Value Proposition:**
+
+*   **Digital Health Platform:** PeopleWith offers a digital health platform designed to empower individuals to monitor their health (both objective & subjective data).
+*   **High-Resolution Data:**  The platform layers patient-generated data with clinical data, creating a ""high-resolution health data asset.""
+*   **Actionable Insights:** This data is used to generate actionable insights for both healthcare professionals and the life science/pharmaceutical industries.
+*   **Compliance:**  Emphasis on compliant data access for the life science industry.
+
+**2. Target Audiences:**
+
+*   **Individuals/Patients:**  The app allows individuals to track symptoms, medications, vital signs, and overall health.
+*   **Healthcare Professionals:** A clinical dashboard is available for professionals to access patient data (details not fully elaborated).
+*   **Life Science/Pharmaceutical Companies:**  PeopleWith provides a solution for accessing patient insights to inform R&D, commercial strategies, and market access.
+
+**3. Key Features (App & Platform):**
+
+*   **Symptom Tracking:** Daily tracking of symptom intensity and progression.
+*   **Medication Management:** Scheduling, reminders, and tracking of medications & supplements.
+*   **Vital Sign Integration:** Integration with wearable devices and home health monitors.
+*   **Personalized Health Reports:** Generation of PDF reports for sharing with healthcare professionals.
+*   **Data Security & Privacy:**  GDPR and HIPAA compliance, user control over data.
+*   **Patient Profiling & Recruitment:**  For life science companies, the platform facilitates identifying and recruiting patients for studies.
+
+**4. Services for Life Science/Pharmaceutical Companies:**
+
+*   **Market Intelligence:** Faster access to insights for strategic decision-making.
+*   **Patient Segmentation:** Identifying specific patient groups.
+*   **Unmet Need Analysis:** Identifying areas where new treatments are needed.
+*   **Patient Journey Mapping:** Understanding the patient experience.
+*   **Patient Recruitment:**  Facilitating enrollment in clinical trials and studies.
+*   **R&D Support:** Providing data to inform research and development efforts.
+
+**5. Company Information:**
+
+*   **Name:** PeopleWith Limited
+*   **Registered Location:** Unit D10, Omagh Enterprise Centre, Gortrush Industrial Estate, Omagh, Co. Tyrone, BT78 5LU, Northern Ireland.
+*   **ICO Registration:** ZA745747
+*   **Website:** [https://www.peoplewith.com](https://www.peoplewith.com)
+*   **Social Media:**
+    *   LinkedIn: [https://www.linkedin.com/company/pwhealth](https://www.linkedin.com/company/pwhealth)
+    *   Facebook: [https://www.facebook.com/PeopleWithApp/](https://www.facebook.com/PeopleWithApp/)
+*   **Contact:**
+    *   General Enquiries: info@peoplewith.com
+    *   Technical Support: support@peoplewith.com
+
+
+
+**6. Key Offerings/Categories:**
+
+*   Patient Insight
+*   Real-World Evidence
+*   Patient Registries
+*   Market Intelligence
+*   Population Insight
+*   Clinical Services
+*   Patient Recruitment
+*   Medication Adherence & Concordance
+*   Digital Support Programmes
+*   Patient Engagement
+
+
+
+**In essence, PeopleWith aims to bridge the gap between patient-generated health data and the needs of the healthcare and life science industries, offering a platform for improved patient care, research, and commercialization.**...",semantic,ollama,gemma3:27b,openai
+Post Sanela Health,https://www.post-sanela.ch/,,post-sanela.ch,85577,11666,"## Zusammenfassung der wichtigsten Informationen aus dem Text:
+
+Dieser Text beschreibt umfassend die Funktionen und Möglichkeiten des Schweizerischen Elektronischen Patientenhandbuchs (EPD) von Post Sanela Health AG. Hier eine Zusammenfassung der wichtigsten Punkte:
+
+**Kernfunktionen & Vorteile des EPD:**
+
+* **Zentrale Datenspeicherung:**  Sichere und digitale Speicherung aller Gesundheitsinformationen (Untersuchungsergebnisse, Medikamentenlisten, Impfdaten, etc.).
+* **Datenfreigabe:** Einfache Weitergabe relevanter Daten an Gesundheitsfachpersonen.
+* **Zugänglichkeit:**  Überall und jederzeit Zugriff auf die eigenen Gesundheitsinformationen.
+* **Impfmodul:** Digitaler Impfausweis mit Übersicht über Impfungen, Infektionskrankheiten und Nebenwirkungen.
+* **Zugriffsprotokoll:** Nachverfolgung aller Bearbeitungen des EPD durch den Nutzer oder Gesundheitsfachpersonen.
+
+**Wichtige Funktionen & Einstellungen:**
+
+* **Zugriffsrechte:**  Verwaltung der Zugriffsrechte für Gesundheitsfachpersonen und Hilfspersonen.
+* **Notfallzugriff:**  Regelung des Zugriffs im Notfall.
+* **EPD-Stellvertretung:**  Ernennung einer Vertrauensperson zur Unterstützung bei der Verwaltung des EPD oder zur vollständigen Übernahme.  (Funktionen, Ernennungsprozess, Auflösung, Anzahl der Stellvertreter werden detailliert beschrieben.)
+* **Impfmodul:** Speichern, Anzeigen und Bearbeiten von Impfdaten.
+
+**Weitere Informationen:**
+
+* **Kontaktinformationen:**  E-Mail-Adresse, LinkedIn-Profil, Postadresse.
+* **Newsletter:** Möglichkeit zur Anmeldung für einen Newsletter für Fachleute.
+* **Datenschutz & Sicherheit:**  Betonung der sicheren und digitalen Speicherung der Daten.
+
+**Zusammenfassend lässt sich sagen, dass das EPD von Post Sanela Health AG eine umfassende Lösung zur Verwaltung der eigenen Gesundheitsdaten darstellt, die sowohl die Sicherheit der Daten als auch die einfache Freigabe an Gesundheitsfachpersonen gewährleistet.**  Der Text legt großen Wert auf die Flexibilität des Systems, insbesondere durch die Möglichkeit, eine EPD-Stellvertretung zu ernennen....
+
+CIP offers individuals full control over their health data, providing immediate access during emergencies. The service allows digital storage of patient directives, accessible to both individuals, family, and healthcare professionals. CIP facilitates a family account linking health data for all members. Beyond secure data archiving, CIP provides additional digital health services, including storage and access to radiology reports, vaccination records, and results from cardiac risk assessments like Cardio Explorer. Data is managed securely, prioritizing trust and controlled access for users and authorized healthcare providers.
+
+Sanela Health AG provides a secure, digitally decentralized electronic patient record (EPR) service based in Switzerland, storing health information like examination results, medication lists, and vaccination certificates. Data is encrypted and access is tracked via a detailed audit log. Users can share data with healthcare professionals and access information anytime, anywhere. 
+
+To switch to Sanela, users submit a signed application to Post Sanela Health AG, Pfingstweidstrasse 60b, 8005 Zürich. Post-switch, users must reconfigure account settings, permissions, and proxy settings. 
+
+Support is available via email (info@post-sanela.ch) and phone (+41 44 272 08 08, Mon-Fri 08:00-12:00 & 13:00-17:00). Further contact information and support locations are available on their website.
+
+The Post Sanela Health AG offers a digital platform – the Electronic Patient Record (EPR) – allowing individuals to securely store and manage their health data, including hospital reports, examination results, medication lists, and vaccination records. Users control data access, and the EPR facilitates emergency access to vital information. Features include digital storage of living wills, automatic storage of radiological results, and a Cardio Explorer for heart risk assessment. 
+
+The system prioritizes security through encryption, Swiss-based data storage, detailed access logs, and compliance with data protection regulations. It is voluntary for citizens but mandatory for certain healthcare institutions. Individuals can grant trusted representatives access to their EPR. 
+
+The Sanela reference community association supports Post Sanela Health AG, representing healthcare institutions and managing the EPR platform in line with Swiss eHealth strategy and legal requirements. They offer memberships to healthcare organizations and process admission applications. Contact information and links to social media are provided.
+
+The association, operating as Post Sanela Health Ltd, facilitates eHealth services for health professionals, associations, and the public, without pursuing commercial profit. It collaborates with numerous medical and pharmaceutical associations, including those from the Cantons of Zurich and Bern, as well as organizations like CURAVIVA Bern and Senevita AG. The organization is transitioning towards an electronic health record (EHR) system and currently offers services like centralized patient information platforms (CIP) across multiple cantons, and structured radiological results within the EHR. Contact information is provided via phone (044 943 16 66) and email (info@post-sanela.ch), with a physical address at Pfingstweidstrasse 60b, 8005 Zurich. They maintain a presence on LinkedIn and offer a newsletter for specialists.
+
+Sanela, a Post company, is transitioning to a new national electronic health record (EHR) system (E-GD) by 2030, converting existing EHRs. The current EHR remains valid with continued connection requirements for stationary care facilities. Individuals can open an EHR to manage health documents and share them with providers, improving information flow. Data is stored securely in Switzerland, with access logs maintained. 
+
+EHR access is restricted to involved healthcare professionals; employers, insurers, and legal counsel are excluded. Individuals can request details on data held within their EHR via written request to Post Sanela Health AG. EHR opening is free in several cantons; otherwise, it costs CHF 15. Minors and those lacking legal capacity require legal representation to open an EHR. 
+
+The digital onboarding service requires a SwissID and compatible smartphone (iOS 16.4+/Android 8+). Those without smartphones can apply at an opening center. Support is available via email/phone for SwissID/SwissSign and general digital onboarding questions. Data privacy is ensured through compliance with the Swiss Federal Act on Electronic Patient Records.
+
+Sanela provides support via email at info@post-sanela.ch and phone at +41 44 272 08 08, Monday-Friday 08:00-12:00 and 13:00-17:00. Initial access credentials are valid for 30 days. For forgotten SwissID/TrustID credentials, users are directed to the respective provider’s customer service. 
+
+Acceptable identification documents for EPD (Electronic Patient Record) access include certified identity provider credentials, qualified electronic signatures, Swiss passports/IDs (current or expired with supporting documentation), and various Swiss residence permits (L, B, C, G, N) as well as documentation for asylum/protection seekers (F, S). For patients up to age twelve, a Swiss health insurance card or birth certificate is also accepted.
+
+Post Sanela Health AG offers a digital patient record (EPR) allowing authorized citizens and healthcare professionals access to medical documents. The platform manages data according to federal law, and facilitates secure information exchange via Sanela-Connect, linking hospitals, practices, and care facilities. Users can control access via normal, restricted, or confidential settings, and grant access to healthcare professionals辍 or designated representatives (EPD Stellvertretung) with options for managing these permissions. Metadata is required when uploading documents. Users have rights regarding their data, including access and correction. Sanela now manages the EPR in the Canton of Ticino and offers integration with VacMe in the Canton of Bern. Contact information and links to social media and newsletters are provided.
+
+Post Sanela Health Ltd provides access to the Electronic Patient Record (EPR) via web portal or system integration, offering a certified Repository as a Service for document archiving. Sanela-Connect facilitates seamless data exchange between healthcare providers – hospitals, practices, and care facilities – ensuring interoperability and integrated care. They support digital self-onboarding for the EPR across Switzerland, with mobile setup options available. The company offers comprehensive support, including a client portal, and caters to both healthcare professionals and the general public. Their services comply with Swiss Federal Act on the EPR and are governed by an administration comprised of Swiss Post, the Sanela reference community association, and Cantosana AG. Contact can be made via info@post-sanela.ch.
+
+Post Sanela Health Ltd. offers access to a nationwide Electronic Patient Record (EPR) platform, connecting healthcare stakeholders across Switzerland. Services include EPR access via web portal or system integration, certified document storage, and digital onboarding. The company supports a broad reference community with the largest catchment area in Switzerland, offering comprehensive customer support and a customer portal. Monetization is based on a cost-effective fee model. Sponsors include Swiss Post, Sanela sponsorship association, and Cantosana AG. Contact is available via info@post-sanela.ch, phone (+41 44 272 08 08), or at Pfingstweidstrasse 60b, CH-8005 Zurich. Legal documentation and terms of business are available on their website.
+
+This provider offers no guarantees regarding the accuracy, reliability, or completeness of information accessed via its websites, acknowledging potential issues like data loss, manipulation, or security breaches. Users access the websites and linked third-party sites at their own risk, and the provider accepts no liability for damages resulting from access or use, including those stemming from non-compliance with data protection regulations on linked sites. While the provider exercises due care in ensuring information correctness and respecting privacy rights at the time of publication, no warranty is provided.
+
+Post Sanela Health SA, located at Pfingstweidstrasse 60b, 8005 Zurich, Switzerland (+41 44 272 08 08, info@post-sanela.ch), provides services related to a digitized patient record system for the Sanela referral community. Their UID is CHE-183.688.919. Banking is handled through Post Finance AG (account 16-137083-0, IBAN CH90 0900 0000 1613 7083 0). The promoting association is the Sanela referral community, with contact via the Association of Zurich Hospitals (+41 44 943 16 66, info@vereinxad.ch). Website design and ongoing development are provided by ongoing GmbH (https://www.ongoing.ch). Legal notices state acceptance of terms upon website access.
+
+This company disclaims responsibility for defects like data loss, viruses, or service interruptions, stating website access is at the user’s own risk. It offers no guarantee regarding the accuracy, reliability, or completeness of information published on its websites. While striving for correct and updated information respecting third-party rights, the company is not liable for content on linked external websites or their data protection practices; accessing such links is at the user’s discretion. Embedding the company’s content on third-party websites is prohibited without explicit consent.",semantic,ollama,gemma3:27b,openai
+Savana,https://savanamed.com/,,savanamed.com,99651,11800,"## Summary of SavanaMed's Privacy Policy
+
+Here's a breakdown of SavanaMed's privacy policy, covering key areas:
+
+**1. Data Collected & How It's Used:**
+
+*   SavanaMed collects personal data through its website.
+*   Data is used for various purposes, including fulfilling requests, legal compliance, investigation of complaints, and providing commercial information (with consent).
+*   Data may be shared with third-party service providers (with agreements to ensure data protection) and, in some cases, with other companies within the Savana Group.
+*   Data is *not* transferred internationally outside of adequate protection frameworks.
+
+**2. Legal Basis for Processing:**
+
+*   **Consent:** For commercial communications, newsletter subscriptions, and specific data sharing (e.g., for research recruitment).
+*   **Contractual Obligation:**  To fulfill services requested by the user.
+*   **Legal Obligation:** To comply with laws and regulations (e.g., responding to legal requests).
+*   **Legitimate Interest:**  For certain processing activities, balanced against user rights.
+
+**3. User Rights:**
+
+You have the following rights regarding your personal data:
+
+*   **Access:**  Know what data is being processed.
+*   **Rectification:** Correct inaccurate data.
+*   **Erasure:**  Delete your data (under certain conditions).
+*   **Restriction of Processing:** Limit how your data is used.
+*   **Objection:**  Oppose processing based on legitimate interest.
+*   **Data Portability:**  Receive your data in a portable format.
+*   **Withdraw Consent:** Revoke previously given consent.
+
+**4. Data Retention:**
+
+*   Data is kept as long as necessary for the purpose it was collected.
+*   After that, it's kept for legal requirements or to defend against claims.
+*   Once those periods expire, the data is deleted.
+
+**5. Security:**
+
+*   SavanaMed is committed to the security of your data.
+*   They implement measures to protect your information.
+
+**6. Contact & Complaints:**
+
+*   You can exercise your rights or file a complaint by contacting:  dpo@savanamed.com
+*   You can also file a complaint with the Spanish Data Protection Agency.
+
+
+
+**Key Takeaways:**
+
+*   SavanaMed is transparent about its data practices.
+*   They prioritize data security and compliance with privacy regulations.
+*   Users have significant control over their personal data.
+*   They have a dedicated Data Protection Officer (DPO) to handle privacy concerns.
+
+
+
+**Where to find more information:**
+
+*   **Full Privacy Policy:**  The document itself provides the most detailed information.
+*   **Ethics and Compliance Channel Privacy Policy:**  Specific details regarding the Ethics and Compliance Channel.
+*   **EvidencIA Community Privacy Policy:** Details regarding data processing for the EvidencIA community....
+
+This company utilizes natural language processing and machine learning to analyze healthcare data, focusing on retrospective studies and real-world evidence generation. Research areas include diabetes, oncology (breast cancer, leukemia), cardiovascular conditions (atrial fibrillation, venous thromboembolism), infectious diseases (COVID-19), and dermatology (onychomycosis). They publish studies on treatment effectiveness, adverse events, and healthcare resource utilization, often in collaboration with research groups like Savana Research Group. Analyses are conducted on data to predict conditions like chronic kidney disease and major bleeding events.
+
+Savana Research Group collaborates with Anguita, C. Suárez, C. Arias-Cabrales, L. Martínez-Sanchez. The group’s work appears to involve research partnerships, as indicated by the listed affiliations, though specific services, data handled, or monetization details are not provided in this segment. No contact information or client details are present.
+
+This company utilizes natural language processing (NLP) and machine learning (ML) to analyze electronic health records (EHRs) and generate real-world evidence. Their work focuses on a variety of disease areas including cancer, cardiovascular disease, liver disease, and neurological disorders, as well as conditions like venous thromboembolism, rheumatoid arthritis, and hyperparathyroidism. They develop predictive models for disease recurrence, adverse events (like bleeding), and patient outcomes. Research is conducted through collaborations and studies like SRealCLL and LiverTAI, and results are published in peer-reviewed journals and presented at conferences like ASCO. The company appears to work with a network of researchers and clinicians, often identified by affiliation with groups like SAVANA Research Group and SENEFRO-BD-SHPT.
+
+This segment lists personnel: Calleja Panero, G. de la Poza, L. Hidalgo, MV. Aguilera Sancho-Tello, and X. It provides no information regarding services, data handling, transparency, monetization, clients, or contact details – only a listing of names potentially associated with the company.
+
+This company utilizes electronic health records and natural language processing (NLP) alongside artificial intelligence and machine learning to conduct research and analysis across multiple disease areas. Research focuses on cardiovascular disease, diabetes, cancer (prostate, and prevalence in hypothyroid patients), Crohn’s disease, respiratory illnesses (asthma, COPD, COVID-19 impact), and gender bias in healthcare. Studies involve identifying associated factors, predicting prognosis, characterizing disease pathways, and evaluating treatment management. Publications and research collaborations appear in numerous peer-reviewed journals, including *European Respiratory Journal*, *Journal of Women’s Health*, and *PLOS One*. The company also develops methodologies for evaluating clinical NLP systems.
+
+This company utilizes machine learning and natural language processing to analyze clinical characteristics and identify prognostic factors for ICU admission of COVID-19 patients. Their work, detailed in a publication within the *Journal of Pharmaceutical Policy and Practice*, focuses on predictive modeling based on patient data to improve critical care outcomes. The research is attributed to Izquierdo, Ancochea, and Soriano, and is accessible via a DOI link for further review.
+
+SavanaMed utilizes big data methods to conduct studies estimating the prevalence of diseases, such as severe asthma in Spain, as detailed in a published study available via JMIR Publications (DOI: 10.2196/21801). The company’s work involves analyzing data to support research protocols and findings are publicly available. SavanaMed provides information regarding its cookie and data policies on its website.
+
+This segment simply affirms capability, indicating the company can fulfill a request or provide a service, though details are absent. No information regarding services, data handling, transparency, monetization, clients, or contact details is provided within this text.
+
+Savana offers a suite of AI-powered solutions – including Savana cNLP, Manager Suite, Data Space, and Next-Generation Registries – designed to transform unstructured clinical data into analysis-ready variables. These solutions facilitate secure, federated research collaborations across hospitals and life sciences companies, ensuring GDPR and HIPAA compliance. Savana handles diverse data types, including free-text EHRs, and outputs structured data for research and regulatory submissions. They offer specialized tools for de-identification, data transformation (OMOP/FHIR), and multilingual processing (English, Spanish, French, German, Portuguese, Italian). Savana acts as a data processor under agreements with hospitals, hosting and processing data within EU, UK, or US cloud regions with encryption and segregation. They emphasize data privacy through pseudonymization, de-identification, and audit trails, with role-based access control and MFA. Savana is ISO 27001/27701 certified and undergoes regular third-party audits. Contact is available via their website.
+
+Savana utilizes an Information Security Management System (ISMS) aligned with ISO/IEC 27001 to protect the confidentiality, integrity, and availability of its information infrastructure and assets. The ISMS focuses on preventing, detecting, containing, and correcting security and personal data breaches, ensuring information is accessed only by authorized individuals and maintaining accuracy/completeness of information assets. Key roles include a Steering Committee, Information Security Responsible (ISR), Data Protection Officer (DPO), and Line Managers, all responsible for promoting awareness and continuous improvement regarding ISMS requirements. The system aims to manage information security risks, adhere to legal/contractual obligations, and support Savana’s strategic goals.
+
+Savana maintains an Information Security Management System (ISMS) guided by a Steering Committee, an Information Security Responsible role, a Data Protection Officer, and defined responsibilities for Line Managers and all Employees. The ISMS operates on a Plan-Do-Check-Act (PDCA) cycle, prioritizing continuous improvement through internal audits, management reviews, and incident handling. Savana regularly assesses information security risks aligned with ISO 27001 requirements and implements appropriate mitigation measures. Information security awareness is integrated into internal training, and the IS policy is accessible to all employees and may be shared with external parties upon justified request. The policy undergoes regular review to ensure ongoing suitability.
+
+Savana offers a suite of solutions including Savana Manager Suite, Data Space, Next Generation Registry, cNLP, DeID Station, Transformations, and Variable Manager, collaborating with hospitals, pharma, MedTech, and research institutions globally. Their core offering, Savana Manager Suite, is a command center for clinical data, leveraging cNLP to structure 100% of EHR data – both structured fields and clinical narratives – into a unified, searchable database. Key features include multi-source data ingestion, scientifically validated cNLP achieving 95% accuracy, and tools for cohort creation, longitudinal patient journey analysis, and data export. Savana emphasizes built-in GDPR/HIPAA compliance with governance and audit trails. They also offer solutions for data de-identification, harmonization, and variable management. Contact information includes email at contact@savanamed.com, phone number +34 910 696 902, and a registered office in Madrid, Spain. Savana’s website utilizes various cookies for functionality, analytics, and advertising, with detailed information available in their Cookies Policy and Privacy Policy. A Data Protection Officer can be contacted at dpo@savanamed.com.
+
+Smart Health Alliance (SHA) offers a federated research network leveraging real-world clinical data to generate regulatory-grade evidence. Their ecosystem, including Savana NGR, Savana Data Space, and Savana cNLP, processes data from 250 hospitals across 10 countries, totaling 6 billion electronic health records, supporting research in 6 languages. Savana NGR transforms EHR data into next-generation registries, utilizing AI-powered NLP for data structuring and de-identification, compliant with GDPR, HIPAA, and EHDS. This enables faster research, regulatory submissions to EMA/FDA, and improved patient outcomes. SHA supports various stakeholders, including life science companies and scientific institutions, offering solutions for clinical trials, post-market surveillance, and population health research. They have achieved recognition including FDA Breakthrough Device Designation and participation in the EHDS Pilot Program, and boast 95% NLP accuracy validated through peer-reviewed studies. Contact is available via their website.",semantic,ollama,gemma3:27b,openai
+Sensotrend,https://www.sensotrend.com/,,sensotrend.com,12596,2165,"Sensotrend specializes in diabetes data solutions, offering a suite of products under “Sensotrend Connect” to transfer data from medical devices and cloud services to healthcare organizations. They facilitate data sharing between patients, healthcare professionals, and researchers, prioritizing patient control and consent management. Key products include tools for automated CGM data transfer, data uploaders for various devices (including Medtronic pumps), and integrations with platforms like Nightscout and the Finnish Kanta PHR system. 
+
+Sensotrend also provides data visualization tools (""Sensotrend Dashboard"") to analyze trends from medical devices and wellness trackers. They emphasize data accessibility, offering raw data formats for algorithmic processing while adhering to privacy regulations. The company is a founding member of MyData Global and advocates for a human-centric data economy. Contact is available via Twitter, LinkedIn, or email at info@sensotrend.com.
+
+Sensotrend Oy is a Finnish company (2606155-7) offering data transfer solutions for individuals with diabetes and their healthcare providers. They provide applications – Sensotrend Dashboard, Sensotrend Uploader, Sensotrend Mobile Medtronic Uploader, and Nightscout Connect EHR – that collect and share data from various devices including glucometers, continuous glucose monitors, and insulin pumps (a comprehensive list of supported devices is available). 
+
+These applications, many built on open-source foundations like Tidepool and Nightscout, facilitate data transfer to healthcare providers, including integration with EHR systems via single sign-on. Sensotrend also offers a solution for storing data in the Finnish national Kanta PHR data store. 
+
+Contact for inquiries is via info@sensotrend.com, with privacy concerns directed to privacy@sensotrend.com.
+
+Sensotrend encourages users to request support for specific devices via email at info@sensotrend.com. They offer solutions enabling data upload from patient devices to clinics, and welcome inquiries regarding implementation via the same email address. They focus on facilitating data transfer for diabetes management.",semantic,ollama,gemma3:27b,openai
+Sqilline,https://sqilline.com/,,sqilline.com,70864,9528,"Sqilline offers a suite of data analytics solutions for healthcare, including Danny DataStruct, Danny Platform, Danny Analytics, and Danny Dashboard. These tools process real-world data from EHRs, hospital systems, and external databases – primarily in oncology and cardiology – to provide insights for pharmaceutical companies, payers, and hospitals. 
+
+Danny Analytics and Dashboard focus on visualizing data, tracking patient outcomes (survival, treatment effectiveness), and supporting value-based care initiatives. Data security is prioritized through encryption, anonymization, GDPR compliance, and role-based access control. System integration allows for on-premises or cloud deployment and compatibility with existing PACS and EMR systems. 
+
+Smart DI is a mobile application for remote review and analysis of patient results, integrated with hospital systems and compliant with HIPAA regulations. Clients include Novartis, Amgen, Janssen, and others. Contact is facilitated through online forms requesting name, email, country, phone number, and job title.
+
+Okay, here's a breakdown of the information provided, focusing on the key features, target audiences, and overall value proposition of Squline's Danny platform and its various applications.  I'll organize it into sections for clarity.
+
+**I. Core Platform: Danny Platform**
+
+*   **What it is:** The foundational software that powers all of Squline's healthcare data solutions. It's a platform for capturing, processing, and integrating Electronic Health Records (EHRs) from multiple sources.
+*   **Key Technologies:** Machine Learning (ML), Natural Language Processing (NLP), and GenAI (Generative AI).
+*   **Core Functionality:**
+    *   Data Integration: Connects to and integrates data from various EHR systems.
+    *   Data Processing: Cleans, structures, and analyzes the data.
+    *   Data Security: Built-in anonymization and flexible deployment options (on-premises or cloud).
+*   **Value Proposition:**  Faster access to better therapies, reduced development costs, mitigated risks, and optimized clinical trial processes.
+
+**II. Danny Applications (Detailed Breakdown)**
+
+Here's a summary of each application, categorized by its primary function and target audience:
+
+**A. Clinical Trial Optimization & Patient Enrollment**
+
+*   **FIND MORE:**
+    *   **Function:** Helps sponsors, investigators, and research sites discover clinical trials and enroll eligible patients. Integrates with ClinicalTrials.gov and Clinical Trials Register EU.
+    *   **Key Features:** Site-targeted patient searches, dynamic map of ongoing studies, automated eligibility checks.
+    *   **Benefits:** Increased accuracy in site selection, reduced investigator time, increased successful clinical trials.
+    *   **Target Audience:** Sponsors, Investigators, Research Sites.
+*   **Danny eClinical Research Platform:** (Overarching platform for eClinical Research)
+    *   **Function:** Digitally transforms clinical trials, streamlining processes and improving efficiency.
+    *   **Key Features:** Integrates EHR data, provides tools for patient selection, manages study results.
+    *   **Target Audience:** Investigators, Sponsors.
+*   **Danny Cohorts:**
+    *   **Function:** Automatically analyzes EHRs to optimize clinical trial time and cost.
+    *   **Target Audience:** Investigators, Sponsors.
+
+**B. Data Analysis & Research**
+
+*   **Danny DataStruct:**
+    *   **Function:** A GenAI-driven solution for ingesting, structuring, and analyzing clinical data.  Allows researchers to ask questions and generate insights from free-text data.
+    *   **Key Features:**  AI-powered data structuring, interactive chatbot, data security features.
+    *   **Benefits:** Faster data analysis, improved research accuracy, streamlined publication process.
+    *   **Target Audience:** Hospitals, Medical University Researchers, Registries.
+
+**C. Rare Disease & Patient Identification**
+
+*   **Danny My Patients:** (Not detailed, but listed as an eClinical Research application) - Likely focuses on identifying eligible patients within a hospital system.
+*   **Danny for Rare Diseases:**
+    *   **Function:** Identifies eligible patients for rare disease screening using AI and ML algorithms.
+    *   **Key Features:** Automated search of EHRs, assessment screen for genetic screening.
+    *   **Target Audience:** Physicians, Pharma.
+
+**III. Target Audiences (Summary)**
+
+*   **Hospitals:** Benefit from improved data analysis, streamlined research processes, and enhanced patient identification.
+*   **Pharma/Sponsors:** Benefit from faster clinical trials, reduced costs, and improved patient enrollment.
+*   **Investigators/Researchers:** Benefit from faster data analysis, streamlined research processes, and improved publication outcomes.
+*   **Registries:** Benefit from automated data structuring and population health monitoring.
+*   **Medical Universities:** Benefit from advanced data analysis and streamlined publication processes.
+
+**IV. Key Value Propositions (Overall)**
+
+*   **Faster Insights:** ...
+
+Sqilline offers Danny Platform, a Big Data healthcare solution integrating Real-World Data (RWD) from EHRs, lab tests, and registries, powered by SAP HANA and proprietary ML/NLP algorithms. The platform extracts both structured and unstructured data, providing comprehensive searches, analyses, predictions, and decision support. Key applications built on this foundation include Danny Cohorts (clinical trial patient selection), Danny Predictions (outcome prediction using validated algorithms), and tools for FH/Rare Disease decision support. 
+
+Danny Platform currently processes over 1.2 million patient records, offering services to physicians, researchers, payers, and pharmaceutical companies. It supports clinical trials via efficient patient identification and RWD analysis, enables predictive analytics for treatment effectiveness, and provides pharmacoeconomic modeling for cost-effectiveness analyses. Data is de-identified and GDPR compliant, with options for on-premises or private cloud installation. Contact information is collected via a web form requesting First Name, Last Name, Email, Country, Phone, and Job Title.
+
+Sqilline’s Danny Platform utilizes AI and ML models to accelerate rare disease diagnosis by screening patient cohorts and identifying high-risk individuals from EHR-based Real-World Data (RWD). The platform parameterizes free text from medical documentation, like epicrisis reports, providing quick and easy access to large volumes of data for longitudinal patient condition and therapy observation. 
+
+Sqilline offers contact options via online form requesting first name, last name, email, country, phone, and job title, as well as 24/7 support via phone (359 2444 1477) and email (support@sqilline.com). They also provide product license support, software updates, and incident reporting, alongside SAP solutions support services.
+
+The company utilizes Service Level Objectives (SLOs) to measure and ensure timely responses and resolutions for customer support cases, demonstrating a commitment to performance and customer satisfaction. Details regarding specific SLOs are not provided in this segment.
+
+Sqilline Health offers a suite of data-driven platforms – Danny Platform, Danny Analytics, and Danny eClinical Research – focused on improving clinical trials and patient outcomes. These platforms integrate and analyze Real World Data (RWD) from Electronic Health Records (EHRs) to facilitate site and patient selection, accelerate study start-up, and enhance data quality. 
+
+Danny eClinical Research specifically supports decentralized and hybrid trials, offering tools for remote monitoring and digital engagement. Danny Platform provides analytics for evaluating treatment outcomes, while Danny Analytics focuses on prediction. 
+
+Sqilline partners with organizations like Euro Games Technology, Sopharma Trading, and LB Bulgaria. They offer contact options through their website and maintain offices in Bulgaria and Germany. Data security is emphasized, with a secure platform and strict user permissions. The company targets pharmaceutical companies, researchers, and physicians, aiming to improve efficiency, reduce costs, and ultimately, enhance patient access to therapies.
+
+Please provide the text segment (""1, sc."") that you want me to summarize. I need the content to be able to fulfill your request and follow the provided instructions. I am ready when you are!
+
+Please provide the text segment you would like me to summarize. I need the content after ""1, et."" to be able to fulfill your request. I am ready when you are!
+
+Sqilline is a software and consulting company specializing in data analytics platforms, machine learning, and AI solutions for healthcare, with a focus on Oncology and Cardiology. They offer the DANNY platform, built on SAP HANA DB, for measuring and analyzing real-world data (RWD) to generate real-world evidence (RWE) supporting pharmaceutical companies, clinical trials, and scientific publications. Sqilline’s business model centers on collecting, structuring, and analyzing clinical data, aligning with European regulatory standards – including FAIR data principles and the EMA’s Data Strategy. The company is a recognized data source within Europe’s RWD ecosystem, listed in the HMA-EMA Catalogue, and emphasizes data trusteeship, transparency, and ethical data use. Contact and solution information is available on their website: [https://sqilline.com/](https://sqilline.com/).",semantic,ollama,gemma3:27b,openai
+Syndena,https://syndena.com/,,syndena.com,27543,3996,"syndena GmbH offers a solution for structuring clinical data and generating real-world evidence, integrating seamlessly into existing hospital IT systems. The process automates data structuring from clinical notes and ensures GDPR compliance. Syndena provides life science and research partners access to structured, anonymised, multicentre data. Key benefits include efficient data analysis, collaborative data use, and high-quality data. Clients and partners include academic institutions, life science/pharma companies (such as Amgen, BMS, AstraZeneca, and Roche), and federated health-data networks like Harmony Alliance. Syndena GmbH is located in Innsbruck, Austria, and can be contacted via roman.weger@syndena.com or phone at 43 699 104 067 39. A data processing agreement is in place to ensure GDPR compliance regarding data processing.
+
+This company primarily handles technical data such as browser and operating system information, collected through the use of cookies—both session and permanent, and potentially third-party cookies—to facilitate site functionality and optimization. Data processing is based on legal grounds including legitimate interest and user consent, with users retaining rights to information, rectification, erasure, restriction of processing, data portability, and objection to processing, including for direct advertising. Users can exercise these rights by contacting the Data Protection Officer, Roman Weger, at +43 699 104 067 39 or roman.weger@syndena.com. Inquiries submitted via the contact form, along with contact details, are stored for handling and potential follow-up, and will not be shared without consent.
+
+syndena offers a tool to accelerate data structuring, analysis, and research, merging real-world data with patient-reported outcomes in the OMOP Common Data Model, automating healthcare data structuring and improving quality for collaborative analysis. Data processing adheres to Art. 6(1)(b) and (f) GDPR, with options for consent. Data transmission to the US is governed by Standard Contractual Clauses (SCC) with both European Commission and Adobe. User data linked to cookies is anonymized/deleted after 26 months. Syndena’s clients and partners include numerous academic institutions (e.g., Johannes Kepler University Linz, Medical University of Vienna), Life Science Pharma companies (e.g., Amgen, Roche, Pfizer), and Federated Health-Data Networks (e.g., Harmony Alliance, HONEUR). Contact information is: syndena GmbH, Innrain 66a, 6020 Innsbruck, Austria, represented by Roman Weger, phone +43 699 104 067 39, email roman.weger@syndena.com.
+
+syndena insights offers a comprehensive solution for managing and optimising real-world healthcare data, primarily for the pharma and life science industries. The platform leverages AI and NLP to structure clinical data from various sources – including 100,000 anonymised patient entries spanning 15 years and 6,000 ePROMs – and convert it into a standardized, GDPR-compliant OMOP Common Data Model. This enables collaborative multicentre data analysis and facilitates the generation of real-world evidence. Syndena supports various business units including clinical trial design, synthetic control arm generation, and market access. Data is available across multiple therapeutic areas including hematology, cardiology, gastroenterology, neurology, rheumatology, dermatology, and oncology. The company provides consulting, training, and technical support for EHDS readiness and data integration. Contact is via roman.weger@syndena.com or +43 699 104 067 39.
+
+This segment indicates user acceptance of terms and conditions, signifying consent regarding data usage and service agreements, but provides no details about the specific services, data handled, or company practices. It solely confirms an agreement to abide by established rules, without outlining what those rules entail. No further information regarding the company’s offerings, data practices, or contact details is present.",semantic,ollama,gemma3:27b,openai
+Vastaanotto.fi,https://vastaanotto.fi/,,vastaanotto.fi,58785,8072,"stemGO Medical offers a patient data system with tiered monthly pricing: a €99 setup fee, followed by €79.90/month for doctors, €34.90 for nurses, and €29.90 for physiotherapists. The system integrates with Kanta Services, providing access to patient history, medical records, prescriptions, vaccination records, and referrals. It features specialized interfaces for doctors, psychotherapists, nurses, physiotherapists, and massage therapists, with monthly billing and a 3-month cancellation notice. The company encourages private practice by offering a cost-effective solution for healthcare providers.
+
+Please provide the text segment (""Sinun asiakkaasi."") so I can summarize it according to your instructions. I need the content to be able to fulfill your request.
+
+Soten Tuottajat Oy, in partnership with Terveyspalvelu Vastaanotto.fi Oy (formerly stemGO Oy), offers a service enabling healthcare professionals to practice independently via the Vastaanotto.fi customer and appointment portal. Professionals can customize their work schedules, pricing, and work location (including remote work or existing facilities). The offering includes access to the A1-class stemGO Medical patient data system, facilitating all aspects of digital healthcare work. 
+
+Vastaanotto.fi aims to provide an accessible and alternative healthcare model, allowing professionals to offer services directly to patients, bypassing traditional organizations. The system supports various healthcare professionals including doctors, nurses, physiotherapists, and psychologists. A key feature is integration with the KANTA national health archive and a usage-based pricing model for the stemGO Medical system, designed to be accessible for smaller practices and reduce financial risk.
+
+Vastaanotto.fi, developed by stemGO Oy, offers a digital healthcare platform – stemGO Medical – enabling flexible, location-independent patient data management for various healthcare professionals. The service aims to transition providers to fully electronic systems, facilitating direct patient connections and secure Kanta integration for record-keeping. It supports both in-person and remote consultations, with a cost-effective model potentially lowering consumer prices – acute remote visits can cost under 10 euros post-Kela reimbursement. StemGO Oy provides a Valvira-approved patient data system alongside billing, administrative, and licensing services. The company targets 50+ healthcare professionals and service providers by 2025, offering a platform for independent practice and collective marketing. 
+
+Terveyspalvelu Vastaanotto.fi Oy (Y-tunnus: 2642956-9) is located at Näsilinnankatu 48 E, 33200 Tampere, and can be contacted at 04577332266 or info@vastaanotto.fi. Soten Tuottajat Oy (Y-tunnus: 3421566-7) acts as a subcontracting service company with the same address and contact details.
+
+Vastaanotto.fi is a marketplace facilitating remote healthcare services. The platform connects customers with independent healthcare professionals and organizations offering services through the stemGO Medical patient data system. Payments are processed post-service via online banking, mobile payment, or card, with refunds available via the original payment method. Service providers are responsible for the quality and legality of their services, while Vastaanotto.fi maintains the platform and does not participate in the direct service agreement. The platform integrates with the Kanta national health archive for secure data transfer and offers features like electronic prescriptions and referrals. StemGO Medical and the customer portal aim to address resource shortages and patient wait times, offering a secure, certified (A3 & A1) system with near real-time data transfer to Kanta, and does not store patient data temporarily. Service providers can operate independently or through a partnership offering administrative support.
+
+## Yhteenveto Vastaanotto.fi:stä ja sen palveluista
+
+Tässä tiivistettynä Vastaanotto.fi:n tarjoamat palvelut ja keskeiset tiedot, pohjautuen annettuun tekstiin:
+
+**Mikä Vastaanotto.fi on?**
+
+Vastaanotto.fi on alusta terveydenhuollon ammattilaisille, joka tarjoaa kokonaisvaltaisen ratkaisun potilastietojen hallintaan, ajanvaraukseen ja asiakaspalveluun. Se mahdollistaa modernin vastaanoton pitämisen ja tarjoaa kaiken tarvittavan yhdessä järjestelmässä.
+
+**Keskeiset ominaisuudet ja palvelut:**
+
+* **Potilastietojärjestelmä (stemGO Medical):** A1-luokan tietoturvallinen potilastietojärjestelmä, joka toimii kaikilla laitteilla.
+* **Ajanvaraus ja asiakasportaali:** Mahdollistaa ajanvarausten hallinnan ja asiakaspalvelun verkossa.
+* **Kanta-yhteys:** Suora yhteys Kanta-palveluihin mahdollistaa tietojen turvallisen jakamisen ja sähköisen lääkemääräyksen.
+* **Laiteriippumattomuus:** Toimii älypuhelimella, tabletilla tai tietokoneella.
+* **Maksutavat:** Integroitu Paytrail-maksupalvelu.
+* **Hinnoittelu:** Maksetaan vain käytöstä, ei pitkäaikaisia sopimuksia.
+* **Profiili- ja ajanvaraussivu:** Jokaiselle palveluntuottajalle oma profiili- ja ajanvaraussivu.
+* **Video- ja chat-vastaanotto:** Mahdollisuus etävastaanottoihin.
+* **Sähköinen lääkemääräys:** Mahdollisuus luoda sähköisiä lääkemääräyksiä.
+* **Asiakaspalvelu:** Tukea saatavilla puhelimitse.
+
+**Kenelle Vastaanotto.fi on tarkoitettu?**
+
+* Lääkärit
+* Hoitajat
+* Fysioterapeutit
+* Muut terveydenhuollon ammattilaiset
+
+**Mitä tarvitaan aloittamiseen?**
+
+* **VRK-kortti:** Sosiaali- ja terveydenhuollon ammattikortti vahvaan tunnistautumiseen.
+* **Kanta-liittyminen:** Virallinen liittymisilmoitus Kantaan ja liittyminen Soteri-rekisteriin tai oma organisaatiotunnus (OID).
+* **Astori-rekisteri:** Varmista, että stemGO Medical on listattu Astori-rekisterissä.
+
+**Miten aloittaa?**
+
+1. **Rekisteröidy tai tee tilaus** Vastaanotto.fi:n sivulla.
+2. **Aktivoi käyttäjälisenssi.**
+3. **Luo profiili ja vastaanotto.**
+4. **Aloita vastaanotto!**
+
+**Yhteistyökumppanit:**
+
+* Valvira
+* Paytrail
+* Kanta
+* Telia
+* Black Talenom
+
+**Lisätietoja:**
+
+* **Liity Soten Tuottajiin:** [https://vastaanotto.fi/liittyminen_sotentuottajat](https://vastaanotto.fi/liittyminen_sotentuottajat)
+* **Vastaanotto.fi:** [https://vastaanotto.fi/](https://vastaanotto.fi/)
+* **Reseptikeskus Oy:** [https://www.reseptikeskus.fi/](https://www.reseptikeskus.fi/)...
+
+Terveyspalvelu Vastaanotto.fi lanseeraa digitaalisen terveyskeskusalustan, joka mahdollistaa terveydenhuollon palveluntuottajille palveluiden tarjoamisen valtakunnallisesti, jopa ilman omaa yritystä. Alusta yhdistää palveluntuottajat ja asiakkaat, vähentää kustannuksia ja parantaa potilaiden valinnanvapautta. Tarjolla on potilastietojärjestelmä stemGO Medical sekä digitaalisen vastaanoton palvelukokonaisuus, sisältäen Kanta-palvelut, ajanvarausominaisuudet ja maksutoiminnot (Paytrail), sekä rajapinnat Netvisoriin ja Procountoriin. Hinnoittelumalleja ovat komissio-, kuukausi- ja asiakaskohtainen hinnoittelu. Lisäpalveluina tarjotaan maksupääte, kirjanpito ja markkinointiin perustuva asiakashankinta (5% asiakashinnasta). Palveluun voi liittyä terveydenhuollon ammattilainen veloituksetta. Yhtiö on saanut uutta rahoitusta operatiivisen henkilöstön kasvattamiseen ja palveluiden kehittämiseen. Yleiset sopimusehdot ovat saatavilla verkossa.
+
+<unused2685>
+
+Terveyspalvelu Vastaanotto.fi offers a patient data system, stemGO Medical, with A1-level Kanta services including medical history, prescriptions, and referrals. The system features industry-specific interfaces and supports various healthcare professionals like doctors, psychotherapists, nurses, physiotherapists, and massage therapists. Pricing models include per-customer, monthly, and annual subscriptions, with invoicing occurring monthly or annually and a 3-month cancellation notice. The company provides software and equipment for digital health stations within pharmacies, partnering with Sarawell Oy and Soten Tuottajat Oy. Vastaanotto.fi prioritizes data protection and privacy, adhering to GDPR principles, and can be contacted at info@vastaanotto.fi or through their website vastaanotto.fi.",semantic,ollama,gemma3:27b,openai
+Wellbee Medical Data,https://www.wellbee.healthcare/,,wellbee.healthcare,20708,3206,"Wellbee is a cloud platform enabling access to unified medical records for insurance companies, doctors, and patients. It gathers data from various medical providers, assembling it into a secure, accessible platform. Users control access to their records, sharing them with doctors, insurers, or family. For insurance companies, Wellbee aims to minimize underwriting times and improve risk assessment. Doctors benefit from holistic patient views and improved interoperability. The platform delivers original medical reports and scannable photos, prioritizing accuracy and transparency. Wellbee is located in Irakleio, Greece and can be contacted via info@wellbee.healthcare or info@ehosp.eu. Further information is available at https://www.wellbee.healthcare.
+
+This company collects personal information directly provided by users, including email addresses and names, when they express interest in services or contact them. Data is processed to provide and improve services, ensure security, comply with legal obligations, and protect vital interests. Processing relies on consent, legal obligations, or vital interests as legal bases, with rights for users to access, rectify, or erase their data, particularly for those in the EEA/UK. Information may be shared during business transfers. Data is retained for as long as necessary, with a maximum of 90 days, and is secured through technical and organizational measures. California residents have specific rights regarding access to their personal information. Users can contact the company at info@ehosp.eu for questions or to exercise their privacy rights, including unsubscribing from marketing communications or requesting data removal.
+
+eHOSP P.C. facilitates services and responds to inquiries via www.wellbee.healthcare/contact or via email at info@ehosp.eu or info@wellbee.healthcare. The company processes personal information on behalf of clients and uses it for internal research, but does not sell it. Consumers have the right to request deletion of their data, to be informed about data collection practices, and to exercise non-discrimination for privacy rights. eHOSP P.C. verifies identity before fulfilling data requests and may request additional information for security purposes, which is deleted after verification. Other rights include objecting to data processing, requesting data correction, designating an authorized agent, and opting out of future data sales. Requests can be submitted via the website, and the company is located at Prasinou Lofou 125, 14122 Irakleio, Greece. The company offers interoperability and access to comprehensive patient medical records.
+
+Wellbee Healthcare utilizes technology to improve customer engagement, underwriting, and claims processes by providing easy access to medical records. Their services aim to enhance risk assessment, customer experience, and loyalty, offering customers control over their health records and transparent insurance policies with premium discounts. The company facilitates instant medical record sharing with worldwide accessibility. Contact information provided includes an address in Irakleio, Greece, and email addresses info@wellbee.healthcare and info@ehosp.eu.",semantic,ollama,gemma3:27b,openai
