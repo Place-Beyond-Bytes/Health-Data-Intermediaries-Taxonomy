@@ -164,9 +164,9 @@ class ValueDeliveryAnalyzer(TaxonomyAnalyzer):
     fields = list(VALUE_DELIVERY_DIMENSIONS)
 
 
-def run_value_delivery_analysis_pipeline(slimmed_csv_file: str, output_file: str = None) -> str:
+def run_value_delivery_analysis_pipeline(input_file: str, output_file: str = None) -> str:
     """Run the Value Delivery analysis pipeline. Returns the path of the output CSV."""
-    return run_analysis_pipeline(ValueDeliveryAnalyzer, slimmed_csv_file, output_file)
+    return run_analysis_pipeline(ValueDeliveryAnalyzer, input_file, output_file)
 
 
 if __name__ == "__main__":

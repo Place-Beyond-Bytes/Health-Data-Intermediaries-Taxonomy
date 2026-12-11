@@ -2,10 +2,11 @@
 
 Two ways to use it:
 
-1. Run all three analyzers one after the other on the same slimmed-text CSV, keep the three individual
-   result tables and additionally write a combined table:
+1. Run all three analyzers one after the other on the same passages.jsonl, keep the three individual
+   result tables and additionally write a combined table and a combined evidence table (one row per quote,
+   with its page URL):
 
-       python -m health_analyzer.taxonomy_combiner run outputs/slimmed.csv
+       python -m health_analyzer.taxonomy_combiner run outputs/passages.jsonl
 
 2. Combine result tables that already exist:
 
@@ -144,7 +145,7 @@ class TaxonomyCombiner:
         combined = self.combine_dataframes(tables)
 
         ensure_output_dir(os.path.dirname(os.path.abspath(output_file)))
-        combined.to_csv(output_file, index=False, encoding="utf-8")
+        combined.to_csv(output_file, index=False, encoding="utf-8-sig")  # BOM: Excel shows umlauts correctly
         self.logger.info(f"Combined table ({len(combined)} companies, {len(combined.columns)} columns) saved to {output_file}")
         return output_file
 
@@ -156,49 +157,66 @@ class TaxonomyCombiner:
 
         return getattr(importlib.import_module(f".{module}", package=__package__), class_name)
 
+    def combine_evidence_csvs(self, evidence_files: Sequence[str], output_file: str) -> str:
+        """Stack the evidence tables of the three analyzers (they share their columns) into one CSV."""
+        frames = [pd.read_csv(path, dtype=str, keep_default_na=False, encoding="utf-8-sig") for path in evidence_files]
+        combined = pd.concat(frames, ignore_index=True)
+        ensure_output_dir(os.path.dirname(os.path.abspath(output_file)))
+        combined.to_csv(output_file, index=False, encoding="utf-8-sig")
+        self.logger.info(f"Combined evidence table ({len(combined)} quotes) saved to {output_file}")
+        return output_file
+
     def run_all(
         self,
-        slimmed_csv_file: str,
+        input_file: str,
         output_dir: Optional[str] = None,
         prefix: Optional[str] = None,
         combined_output: Optional[str] = None,
     ) -> Dict[str, str]:
-        """Run Value Creation, Value Delivery and Value Capture one after the other on the same slimmed CSV.
+        """Run Value Creation, Value Delivery and Value Capture one after the other on the same input.
 
-        Writes the three individual tables ("<prefix>_value_creation.csv", ...) plus the combined table
-        ("<prefix>_value_combined.csv") into output_dir. `prefix` defaults to the input file's name.
+        `input_file` is a passages.jsonl (or a legacy CSV with a summarized_text column).
+        Writes the three individual tables ("<prefix>_value_creation.csv", ...) with their evidence tables
+        ("<prefix>_value_creation_evidence.csv", ...), plus the combined table ("<prefix>_value_combined.csv")
+        and the combined evidence table ("<prefix>_value_evidence.csv") into output_dir.
+        `prefix` defaults to the input file's name.
         Each table is saved as soon as its analyzer is done, so a failure in a later analyzer does not
         lose earlier results (they can still be merged later with combine_csvs).
 
-        Returns {"value_creation": path, "value_delivery": path, "value_capture": path, "combined": path}.
+        Returns {"value_creation": path, "value_delivery": path, "value_capture": path, "combined": path,
+        "evidence": path}.
         """
-        from .taxonomy_base import run_analysis_pipeline
+        from .taxonomy_base import evidence_table_path, run_analysis_pipeline
 
         output_dir = output_dir or config.output_dir
-        prefix = prefix or os.path.splitext(os.path.basename(slimmed_csv_file))[0]
+        prefix = prefix or os.path.splitext(os.path.basename(input_file))[0]
 
         paths: Dict[str, str] = {}
         for label, module, class_name in ANALYZERS:
             analyzer_cls = self._analyzer_class(module, class_name)
             target = os.path.join(output_dir, f"{prefix}_{label}.csv")
             self.logger.info(f"Running {analyzer_cls.analysis_name} analysis ({len(paths) + 1}/{len(ANALYZERS)})")
-            paths[label] = run_analysis_pipeline(analyzer_cls, slimmed_csv_file, target)
+            paths[label] = run_analysis_pipeline(analyzer_cls, input_file, target)
 
         combined_output = combined_output or os.path.join(output_dir, f"{prefix}_value_combined.csv")
         paths["combined"] = self.combine_csvs(
             [paths[label] for label, _, _ in ANALYZERS], combined_output, labels=[label for label, _, _ in ANALYZERS]
         )
+        paths["evidence"] = self.combine_evidence_csvs(
+            [evidence_table_path(paths[label]) for label, _, _ in ANALYZERS],
+            os.path.join(output_dir, f"{prefix}_value_evidence.csv"),
+        )
         return paths
 
 
 def run_combined_analysis_pipeline(
-    slimmed_csv_file: str,
+    input_file: str,
     output_dir: Optional[str] = None,
     prefix: Optional[str] = None,
     combined_output: Optional[str] = None,
 ) -> Dict[str, str]:
-    """Run all three analyzers on one slimmed CSV and write the three tables plus a combined one."""
-    return TaxonomyCombiner().run_all(slimmed_csv_file, output_dir, prefix, combined_output)
+    """Run all three analyzers on one passages.jsonl; write the three tables, a combined table and the evidence."""
+    return TaxonomyCombiner().run_all(input_file, output_dir, prefix, combined_output)
 
 
 def combine_result_tables(input_files: Sequence[str], output_file: str) -> str:
@@ -216,8 +234,8 @@ def main() -> None:
     parser.add_argument("--log-level", default="INFO", help="Logging level")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    run = sub.add_parser("run", help="Run all three analyzers on one slimmed CSV, then combine the results")
-    run.add_argument("slimmed_csv", help="CSV file containing slimmed text data")
+    run = sub.add_parser("run", help="Run all three analyzers on one passages.jsonl, then combine the results")
+    run.add_argument("input_file", help="passages.jsonl from the selection stage (or a CSV with a summarized_text column)")
     run.add_argument("-d", "--output-dir", help="Directory for the four output files (default: configured output dir)")
     run.add_argument("-p", "--prefix", help="File name prefix (default: name of the input file)")
     run.add_argument("-o", "--combined-output", help="Path of the combined CSV (default: <output-dir>/<prefix>_value_combined.csv)")
@@ -234,7 +252,7 @@ def main() -> None:
         if args.command == "run":
             if args.api_key:
                 config.academic_cloud_api_key = args.api_key
-            paths = run_combined_analysis_pipeline(args.slimmed_csv, args.output_dir, args.prefix, args.combined_output)
+            paths = run_combined_analysis_pipeline(args.input_file, args.output_dir, args.prefix, args.combined_output)
             for name, path in paths.items():
                 print(f"{name}: {path}")
         else:

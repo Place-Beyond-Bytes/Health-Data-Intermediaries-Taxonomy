@@ -17,7 +17,7 @@ def main():
     """Main function for standalone crawler execution."""
     parser = argparse.ArgumentParser(description="Health Data Companies Crawler")
     parser.add_argument("companies_csv", help="CSV file containing company names and URLs")
-    parser.add_argument("-o", "--output", help="Output CSV file path")
+    parser.add_argument("-o", "--output", help="Output pages.jsonl path")
     parser.add_argument("--api-key", help="Firecrawl API key")
     parser.add_argument("--max-pages", type=int, help="Maximum pages to crawl per company")
     parser.add_argument("--log-level", default="INFO", help="Logging level")

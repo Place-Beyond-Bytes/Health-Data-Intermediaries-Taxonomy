@@ -92,9 +92,9 @@ class ValueCaptureAnalyzer(TaxonomyAnalyzer):
     fields = list(VALUE_CAPTURE_DIMENSIONS)
 
 
-def run_value_capture_analysis_pipeline(slimmed_csv_file: str, output_file: str = None) -> str:
+def run_value_capture_analysis_pipeline(input_file: str, output_file: str = None) -> str:
     """Run the Value Capture analysis pipeline. Returns the path of the output CSV."""
-    return run_analysis_pipeline(ValueCaptureAnalyzer, slimmed_csv_file, output_file)
+    return run_analysis_pipeline(ValueCaptureAnalyzer, input_file, output_file)
 
 
 if __name__ == "__main__":

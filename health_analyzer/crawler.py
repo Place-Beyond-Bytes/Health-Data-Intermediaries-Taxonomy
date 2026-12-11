@@ -1,16 +1,18 @@
 """Web crawler module using Firecrawl API for health data companies."""
 
 import logging
+import os
 import time
-import json
-from typing import List, Dict, Any, Optional
+from datetime import datetime, timezone
+from typing import List, Dict, Any, Optional, Set, Tuple
 import pandas as pd
 from tqdm import tqdm
 from firecrawl import FirecrawlApp
 
 from .config import config
 from .models import CompanyData, CrawlResult
-from .utils import save_to_csv, extract_domain, clean_text, ensure_output_dir
+from .passages import read_jsonl, write_jsonl
+from .utils import extract_domain, ensure_output_dir
 
 class HealthDataCrawler:
     """Web crawler for health data companies using Firecrawl API."""
@@ -34,8 +36,12 @@ class HealthDataCrawler:
             '/stories/': {'limit': 3}
         }
     
-    def crawl_company_website(self, company_name: str, url: str, country: str) -> CrawlResult:
-        """Crawl a single company website with strict limits on blog/news content."""
+    def crawl_company_website(self, company_name: str, url: str, country: str) -> Tuple[CrawlResult, List[Dict[str, Any]]]:
+        """Crawl a single company website with strict limits on blog/news content.
+
+        Returns (CrawlResult, pages). `pages` has one dict per page (page_url, title, crawled_at, markdown);
+        pages are kept separate so that every later quote can be traced back to its page URL.
+        """
         self.logger.info(f"Starting crawl for {company_name}: {url}")
         
         try:
@@ -84,29 +90,36 @@ class HealthDataCrawler:
             final_data = regular_pages + final_restricted
             self.logger.info(f"Final count for {company_name}: {len(final_data)} (Regular: {len(regular_pages)}, Restricted: {len(final_restricted)})")
 
-            # Combine all markdown content
-            all_markdown = []
+            # One record per page. The markdown is stored as crawled; cleaning happens at segmentation time.
+            crawled_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            pages: List[Dict[str, Any]] = []
+            seen_urls: Set[str] = set()
             for doc in final_data:
-                text_content = doc.get('markdown', '')
-                if text_content.strip():
-                    # Clean the text content
-                    cleaned_content = clean_text(text_content)
-                    all_markdown.append(cleaned_content)
-            
-            combined_markdown = '\n\n'.join(all_markdown)
-            total_content_length = len(combined_markdown)
-            
-            self.logger.info(f"Successfully crawled {company_name}: {len(final_data)} pages, {total_content_length} characters")
-            
+                text_content = doc.get('markdown', '') or ''
+                metadata = doc.get('metadata', {}) or {}
+                page_url = metadata.get('url') or metadata.get('sourceURL') or ''
+                if not text_content.strip() or not page_url or page_url in seen_urls:
+                    continue
+                seen_urls.add(page_url)
+                pages.append({
+                    'page_url': page_url,
+                    'title': metadata.get('title') or '',
+                    'crawled_at': crawled_at,
+                    'markdown': text_content,
+                })
+
+            total_content_length = sum(len(p['markdown']) for p in pages)
+            self.logger.info(f"Successfully crawled {company_name}: {len(pages)} pages, {total_content_length} characters")
+
             return CrawlResult(
                 company_name=company_name,
                 url=url,
                 success=True,
                 country=country,
-                pages_crawled=len(final_data),
+                pages_crawled=len(pages),
                 total_content_length=total_content_length,
                 error_message=None
-            ), combined_markdown
+            ), pages
             
         except Exception as e:
             error_msg = f"Error crawling {company_name} ({url}): {str(e)}"
@@ -119,90 +132,113 @@ class HealthDataCrawler:
                 pages_crawled=0,
                 total_content_length=0,
                 error_message=str(e)
-            ), ""
+            ), []
     
-    def crawl_companies(self, companies_data: List[Dict[str, str]]) -> List[CompanyData]:
-        """Crawl multiple companies from a list of company data."""
+    @staticmethod
+    def _page_records(company_data: CompanyData) -> List[Dict[str, Any]]:
+        """JSONL records of one company: one per page, or one empty record (with the error) if nothing was crawled."""
+        base = {
+            'company_name': company_data.name,
+            'url': str(company_data.url),
+            'country': company_data.country or '',
+            'domain': company_data.domain,
+        }
+        if not company_data.pages:
+            return [{**base, 'page_url': '', 'title': '', 'crawled_at': '', 'markdown': '',
+                     'error': company_data.crawl_error or 'no pages crawled'}]
+        return [{**base, **page} for page in company_data.pages]
+
+    def crawl_companies(
+        self,
+        companies_data: List[Dict[str, str]],
+        output_file: Optional[str] = None,
+        skip_companies: Optional[Set[str]] = None,
+    ) -> List[CompanyData]:
+        """Crawl multiple companies from a list of company data.
+
+        If output_file is given, the pages of every company are appended to that JSONL file as soon as the
+        company is done, so an interrupted run loses nothing. Companies in skip_companies are not crawled.
+        """
         results = []
-        
+        skip_companies = skip_companies or set()
+
         self.logger.info(f"Starting to crawl {len(companies_data)} companies")
-        
+
         for company_info in tqdm(companies_data, desc="Crawling companies"):
             try:
                 company_name = company_info.get('company_name', company_info.get('name', 'Unknown'))
                 url = company_info.get('url', company_info.get('website', ''))
                 country = company_info.get('country')
-                
-                if not url:
+                if country is None or pd.isna(country):
+                    country = ''
+
+                if company_name in skip_companies:
+                    self.logger.info(f"Skipping {company_name} (already crawled)")
+                    continue
+
+                if not isinstance(url, str) or not url:
                     self.logger.warning(f"No URL provided for {company_name}")
                     continue
-                
+
                 # Ensure URL has protocol
                 if not url.startswith(('http://', 'https://')):
                     url = 'https://' + url
-                
+
                 # Crawl the company website
-                crawl_result, markdown_content = self.crawl_company_website(company_name, url, country)
-                
-                # Create CompanyData object
+                crawl_result, pages = self.crawl_company_website(company_name, url, country)
+
                 company_data = CompanyData(
                     name=company_name,
                     url=url,
                     domain=extract_domain(url),
-                    raw_markdown=markdown_content,
-                    country=country
+                    country=country,
+                    pages=pages,
+                    crawl_error=crawl_result.error_message,
                 )
-                
                 results.append(company_data)
-                
+
+                if output_file:
+                    write_jsonl(output_file, self._page_records(company_data), append=True)
+
                 # Add delay between requests
-                time.sleep(45)  # Reduced from 65 seconds for better user experience
-                
+                time.sleep(45)
+
             except Exception as e:
                 self.logger.error(f"Error processing company {company_info}: {e}")
                 continue
-        
+
         self.logger.info(f"Crawling completed for {len(results)} companies")
         return results
-    
+
     def save_crawled_data(self, companies_data: List[CompanyData], output_file: str = None) -> str:
-        """Save crawled data to CSV file."""
+        """Save crawled data to a JSONL file (one line per page)."""
         if output_file is None:
             ensure_output_dir(config.output_dir)
-            output_file = f"{config.output_dir}/{config.raw_csv_filename}"
-        
-        # Convert CompanyData objects to dictionaries
-        csv_data = []
-        for company_data in companies_data:
-            csv_data.append({
-                'company_name': company_data.name,
-                'url': str(company_data.url),
-                'country': company_data.country or '',
-                'domain': company_data.domain,
-                'raw_markdown': company_data.raw_markdown or '',
-                'content_length': len(company_data.raw_markdown or '')
-            })
-        
-        save_to_csv(csv_data, output_file)
-        self.logger.info(f"Crawled data saved to {output_file}")
-        
+            output_file = os.path.join(config.output_dir, config.pages_jsonl_filename)
+
+        write_jsonl(output_file, (rec for company in companies_data for rec in self._page_records(company)))
+        self.logger.info(f"Crawled pages saved to {output_file}")
         return output_file
 
 
-def run_crawling_pipeline(companies_csv_file: str, output_file: str = None) -> str:
+def run_crawling_pipeline(companies_csv_file: str, output_file: str = None, resume: bool = False) -> str:
     """
     Run the complete crawling pipeline.
-    
+
     Args:
         companies_csv_file: Path to CSV file containing company names and URLs
-        output_file: Path for output file (optional)
-    
+        output_file: Path of the pages.jsonl to write (optional)
+        resume: Keep an existing output file and only crawl companies that are not in it yet
+
     Returns:
         Path to the output file
     """
     logger = logging.getLogger(__name__)
     logger.info("Starting crawling pipeline")
-    
+
+    if output_file is None:
+        output_file = os.path.join(config.output_dir, config.pages_jsonl_filename)
+
     # Load companies data
     try:
         df = pd.read_csv(companies_csv_file)
@@ -211,18 +247,22 @@ def run_crawling_pipeline(companies_csv_file: str, output_file: str = None) -> s
     except Exception as e:
         logger.error(f"Failed to load companies from {companies_csv_file}: {e}")
         raise
-    
+
     # Initialize crawler
     crawler = HealthDataCrawler()
-    
-    # Crawl companies
-    crawled_data = crawler.crawl_companies(companies_data)
-    
-    # Save results
-    output_path = crawler.save_crawled_data(crawled_data, output_file)
-    
-    logger.info(f"Crawling pipeline completed. Output: {output_path}")
-    return output_path
+
+    skip: Set[str] = set()
+    if resume and os.path.exists(output_file):
+        skip = {record['company_name'] for record in read_jsonl(output_file)}
+        logger.info(f"Resuming: {len(skip)} companies already in {output_file}")
+    else:
+        write_jsonl(output_file, [])  # start with an empty file
+
+    # Crawl companies (pages are appended to output_file company by company)
+    crawler.crawl_companies(companies_data, output_file=output_file, skip_companies=skip)
+
+    logger.info(f"Crawling pipeline completed. Output: {output_file}")
+    return output_file
 
 
 # Standalone execution support
@@ -235,7 +275,8 @@ if __name__ == "__main__":
         """Main function for standalone execution."""
         parser = argparse.ArgumentParser(description="Health Data Companies Crawler")
         parser.add_argument("companies_csv", help="CSV file containing company names and URLs")
-        parser.add_argument("-o", "--output", help="Output CSV file path")
+        parser.add_argument("-o", "--output", help="Output pages.jsonl path")
+        parser.add_argument("--resume", action="store_true", help="Only crawl companies that are not yet in the output file")
         parser.add_argument("--api-key", help="Firecrawl API key")
         parser.add_argument("--log-level", default="INFO", help="Logging level")
         
@@ -250,7 +291,7 @@ if __name__ == "__main__":
                 config.firecrawl_api_key = args.api_key
             
             # Run crawling pipeline
-            output_path = run_crawling_pipeline(args.companies_csv, args.output)
+            output_path = run_crawling_pipeline(args.companies_csv, args.output, resume=args.resume)
             print(f"✅ Crawling completed successfully! Output: {output_path}")
             
         except Exception as e:

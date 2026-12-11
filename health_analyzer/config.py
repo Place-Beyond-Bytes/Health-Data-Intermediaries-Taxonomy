@@ -38,8 +38,16 @@ class Config(BaseSettings):
     max_pages_per_company: int = Field(default=35, env="MAX_PAGES_PER_COMPANY")
     batch_size: int = Field(default=5, env="BATCH_SIZE")
     
+    # Passage selection (stage 2): how much text per company is passed on to the classifier
+    max_selected_chars: int = Field(default=40000, env="MAX_SELECTED_CHARS")
+    selection_batch_chars: int = Field(default=20000, env="SELECTION_BATCH_CHARS")
+    selection_max_tokens: int = Field(default=20000, env="SELECTION_MAX_TOKENS")
+
     # Output Configuration
     output_dir: str = Field(default="output", env="OUTPUT_DIR")
+    pages_jsonl_filename: str = Field(default="pages.jsonl")
+    passages_jsonl_filename: str = Field(default="passages.jsonl")
+    # Legacy (CSV based slim / summarize stages)
     raw_csv_filename: str = Field(default="raw_crawled_data.csv")
     slimmed_csv_filename: str = Field(default="slimmed_text_data.csv")
     summarized_csv_filename: str = Field(default="summarized_text_data.csv")

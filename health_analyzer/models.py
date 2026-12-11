@@ -1,6 +1,6 @@
 """Data models for the health analyzer pipeline."""
 
-from typing import Optional
+from typing import Any, Dict, List, Optional
 from pydantic import BaseModel, Field, HttpUrl
 
 
@@ -13,6 +13,10 @@ class CompanyData(BaseModel):
     domain: str = Field(..., description="Domain name extracted from URL")
     raw_markdown: Optional[str] = Field(None, description="Raw markdown content from crawling")
     slimmed_text: Optional[str] = Field(None, description="Text relevant to analysis fields")
+    pages: Optional[List[Dict[str, Any]]] = Field(
+        None, description="Crawled pages, one dict per page: page_url, title, crawled_at, markdown"
+    )
+    crawl_error: Optional[str] = Field(None, description="Error message if the crawl failed")
     
     class Config:
         json_encoders = {

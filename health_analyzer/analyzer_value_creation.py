@@ -165,9 +165,9 @@ class ValueCreationAnalyzer(TaxonomyAnalyzer):
     ]
 
 
-def run_value_creation_analysis_pipeline(slimmed_csv_file: str, output_file: str = None) -> str:
+def run_value_creation_analysis_pipeline(input_file: str, output_file: str = None) -> str:
     """Run the Value Creation analysis pipeline. Returns the path of the output CSV."""
-    return run_analysis_pipeline(ValueCreationAnalyzer, slimmed_csv_file, output_file)
+    return run_analysis_pipeline(ValueCreationAnalyzer, input_file, output_file)
 
 
 if __name__ == "__main__":

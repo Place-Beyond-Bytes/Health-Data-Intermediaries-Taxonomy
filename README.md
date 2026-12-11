@@ -1,16 +1,16 @@
 # Health Data Intermediary Analyzer
 
-A four-stage LLM pipeline that turns a list of company websites into a structured, evidence-backed classification of **health data intermediaries** – organisations whose core role is to connect distinct providers and users of health-related data by enabling or coordinating their sharing, access or joint use.
+A three-stage LLM pipeline that turns a list of company websites into a structured, evidence-backed classification of **health data intermediaries** – organisations whose core role is to connect distinct providers and users of health-related data by enabling or coordinating their sharing, access or joint use.
 
-Each organisation is classified on a research taxonomy with three parts – **Value Creation**, **Value Delivery** and **Value Capture** – 25 fields in total. Every classification comes with a verbatim excerpt from the website that justifies it.
+Each organisation is classified on a research taxonomy with three parts – **Value Creation**, **Value Delivery** and **Value Capture** – 25 fields in total. **Every label is backed by a verbatim quote from the website, and every quote carries the URL of the page it was found on.** Quotes are checked by code against the stored website text; labels without a verifiable quote are dropped.
 
 ```mermaid
 flowchart LR
     A["companies.csv<br/>name, url, country"] --> B["1 · Crawl<br/>Firecrawl"]
-    B -->|raw_markdown| C["2 · Slim<br/>drop irrelevant passages"]
-    C -->|slimmed_text| D["3 · Summarize<br/>semantic chunks → summaries"]
-    D -->|summarized_text| E["4 · Taxonomy<br/>Creation · Delivery · Capture"]
-    E --> F["3 result tables<br/>+ 1 combined table"]
+    B -->|pages.jsonl<br/>one record per page| C["2 · Select<br/>passages with IDs,<br/>DeepSeek keeps the relevant ones"]
+    C -->|passages.jsonl| D["3 · Classify<br/>Creation · Delivery · Capture<br/>label + passage_id + quote"]
+    D --> V["verify quotes<br/>→ page URL"]
+    V --> F["result tables<br/>+ evidence tables"]
 ```
 
 ---
@@ -21,29 +21,28 @@ flowchart LR
 2. [Setup](#setup)
 3. [Quick start](#quick-start)
 4. [Stage 1 – Crawling](#stage-1--crawling)
-5. [Stage 2 – Slimming](#stage-2--slimming)
-6. [Stage 3 – Summarizing](#stage-3--summarizing)
-7. [Stage 4 – Running the taxonomy classes](#stage-4--running-the-taxonomy-classes)
+5. [Stage 2 – Selecting passages](#stage-2--selecting-passages)
+6. [Stage 3 – Running the taxonomy classes](#stage-3--running-the-taxonomy-classes)
+7. [The output tables](#the-output-tables)
 8. [The taxonomy](#the-taxonomy)
 9. [Configuration reference](#configuration-reference)
 10. [Repository layout](#repository-layout)
 11. [Extending the taxonomy](#extending-the-taxonomy)
-12. [Known limitations](#known-limitations)
+12. [Tests](#tests)
+13. [Legacy slim / summarize route](#legacy-slim--summarize-route)
+14. [Known limitations](#known-limitations)
 
 ---
 
 ## Pipeline at a glance
 
-| # | Stage | Module | Input → Output column | Model / service |
-|---|-------|--------|-----------------------|-----------------|
-| 1 | Crawl | `crawler.py` | company list → `raw_markdown` | [Firecrawl](https://www.firecrawl.dev/) |
-| 2 | Slim | `slimmer.py` | `raw_markdown` → `slimmed_text` | OpenAI-compatible chat model |
-| 3 | Summarize | `summarizer.py` | `slimmed_text` → `summarized_text` | OpenAI **or** local Ollama; embeddings for chunking |
-| 4 | Classify | `analyzer_value_*.py` + `taxonomy_base.py` | `summarized_text` → taxonomy tables | DeepSeek v4 Flash via Academic Cloud |
+| # | Stage | Module | Input → Output | Model / service |
+|---|-------|--------|----------------|-----------------|
+| 1 | Crawl | `crawler.py` | company list → `pages.jsonl` (one record per page) | [Firecrawl](https://www.firecrawl.dev/) |
+| 2 | Select | `passages.py`, `selector.py` | `pages.jsonl` → `passages.jsonl` (passages with IDs, `selected` flag) | DeepSeek v4 Flash via Academic Cloud |
+| 3 | Classify + verify | `analyzer_value_*.py` + `taxonomy_base.py` | `passages.jsonl` → result tables + evidence tables | DeepSeek v4 Flash via Academic Cloud |
 
-Every stage reads one CSV and writes one CSV, so each stage can be run, inspected and re-run on its own. The reason for stages 2 and 3 is simple: a crawled website can be hundreds of thousands of characters long, most of it navigation, marketing and legal boilerplate. The taxonomy classifier only needs the passages that describe what the organisation does with data, so the text is reduced step by step before the (more expensive, more careful) classification call.
-
-For scale, in the sample batches in this repository a crawl is typically 250,000–680,000 characters per company, slimming reduces that to roughly 80,000–215,000, and summarizing to roughly 6,000–32,000 characters (see `original_length`, `slimmed_length` and `summarized_length` in the intermediate CSVs).
+Every stage reads one file and writes one file, so each stage can be run, inspected and re-run on its own. A crawled website can be hundreds of thousands of characters long, most of it navigation, marketing and legal boilerplate. Stage 2 therefore reduces it to the passages that describe what the organisation does with data – **without rewriting any text**. That is what keeps the evidence traceable: the classifier only ever sees verbatim website passages whose page URL is known.
 
 ---
 
@@ -63,17 +62,15 @@ Create a `.env` file in the repository root (it is git-ignored):
 
 ```ini
 FIRECRAWL_API_KEY=fc-...            # stage 1
-OPENAI_API_KEY=sk-...               # stages 2 and 3 (slimming, summarizing, embeddings)
-ACADEMIC_CLOUD_API_KEY=...          # stage 4 (taxonomy classification)
+ACADEMIC_CLOUD_API_KEY=...          # stages 2 and 3 (passage selection, taxonomy classification)
 
 # Optional
-OPENAI_MODEL=gpt-4.1-mini           # model used for slimming / summarizing
 OUTPUT_DIR=outputs                  # default is "output"
 MAX_PAGES_PER_COMPANY=35
-USE_OLLAMA=false                    # summarize locally instead of with OpenAI
-OLLAMA_BASE_URL=http://localhost:11434
-OLLAMA_MODEL=granite3.3:8b
+MAX_SELECTED_CHARS=40000            # text per company that is passed on to the classifier
 ```
+
+`OPENAI_API_KEY`, Ollama and the other legacy settings are only needed for the [legacy route](#legacy-slim--summarize-route).
 
 Verify the setup:
 
@@ -102,22 +99,25 @@ python main.py run-all input/partner_Websites.csv --output-dir outputs
 **…or run the stages one by one** (recommended for larger batches, because every stage is slow and costs API credits):
 
 ```powershell
-python main.py crawl        input/partner_Websites.csv -o outputs/raw.csv
-python main.py slim         outputs/raw.csv               -o outputs/slimmed.csv
-python main.py summarize    outputs/slimmed.csv           -o outputs/summarized.csv
-python main.py analyze-value outputs/summarized.csv       -d outputs -p batch1
+python main.py crawl         input/partner_Websites.csv -o outputs/pages.jsonl
+python main.py select        outputs/pages.jsonl        -o outputs/passages.jsonl
+python main.py analyze-value outputs/passages.jsonl     -d outputs -p batch1
 ```
 
-The last command writes four files:
+The last command writes:
 
 ```
-outputs/batch1_value_creation.csv
-outputs/batch1_value_delivery.csv
-outputs/batch1_value_capture.csv
-outputs/batch1_value_combined.csv      ← one row per company, all 25 fields + evidence
+outputs/batch1_value_creation.csv            ┐
+outputs/batch1_value_delivery.csv            ├ one row per company: label + evidence column per field
+outputs/batch1_value_capture.csv             ┘
+outputs/batch1_value_combined.csv            ← one row per company, all 25 fields + evidence
+outputs/batch1_value_creation_evidence.csv   ┐
+outputs/batch1_value_delivery_evidence.csv   ├ one row per quote: field, label, quote, page URL
+outputs/batch1_value_capture_evidence.csv    ┘
+outputs/batch1_value_evidence.csv            ← all quotes of the three parts in one table
 ```
 
-The standalone scripts (`run_crawler.py`, `run_slimmer.py`, `run_summarizer.py`) offer the same stages with extra provider options – see the docstring at the top of each script.
+An interrupted crawl can be continued with `python main.py crawl … --resume`: companies that are already in the output file are skipped.
 
 ---
 
@@ -136,62 +136,45 @@ For each company the crawler asks Firecrawl to crawl the website starting at the
 
 **Blog / news cap.** News and blog posts are rarely informative about what an organisation *is*, yet they can easily dominate a crawl. After crawling, pages whose URL contains `/news/`, `/blog/`, `/articles/`, `/posts/`, `/stories/` or their German, French, Spanish and Dutch equivalents (`/neuigkeiten/`, `/actualités/`, `/noticias/`, `/nieuws/`) are limited to **3 pages per path**. All other pages are kept.
 
-**Cleaning.** The markdown of each kept page is normalised (whitespace collapsed, markdown markers and unusual characters removed) and all pages are concatenated into one text per company. The crawler waits 45 seconds between companies to respect Firecrawl's rate limits.
+**One record per page.** Pages are *not* concatenated: the page URL travels with the text from here on. The markdown is stored exactly as crawled (the light cleaning happens in stage 2), and a company's pages are appended to the output file as soon as the company is done, so an interrupted run loses nothing. The crawler waits 45 seconds between companies to respect Firecrawl's rate limits.
 
-**Output** (`raw_crawled_data.csv`):
+**Output** (`pages.jsonl`, one JSON object per line):
 
-| Column | Meaning |
-|--------|---------|
+| Field | Meaning |
+|-------|---------|
 | `company_name`, `url`, `country`, `domain` | identity of the organisation |
-| `raw_markdown` | concatenated, cleaned text of all kept pages |
-| `content_length` | length of `raw_markdown` in characters |
+| `page_url`, `title` | the page |
+| `crawled_at` | UTC timestamp of the crawl |
+| `markdown` | the page's markdown as returned by Firecrawl |
+| `error` | only on the single placeholder record of a company that yielded no pages |
 
 ---
 
-## Stage 2 – Slimming
+## Stage 2 – Selecting passages
 
-**Code:** [`health_analyzer/slimmer.py`](health_analyzer/slimmer.py) · **CLI:** `python main.py slim` · **Script:** `run_slimmer.py`
+**Code:** [`health_analyzer/passages.py`](health_analyzer/passages.py), [`health_analyzer/selector.py`](health_analyzer/selector.py) · **CLI:** `python main.py select`
 
-Slimming is **extractive** – the model deletes, it does not rewrite.
+Selection is **extractive by ID** – the model chooses passages, it never rewrites them.
 
-1. **Chunking.** `raw_markdown` is split into chunks of at most 16,000 characters with LangChain's `MarkdownTextSplitter`, which prefers to break at headings and paragraph boundaries and uses no overlap. (`--simple-chunking` in `run_slimmer.py` switches to a `RecursiveCharacterTextSplitter` with 500 characters of overlap.)
-2. **Filtering.** Each chunk is sent to an OpenAI-compatible chat model (`temperature 0.1`, `max_tokens 3000`) with a prompt that says: return *only* the unchanged relevant text segments, keep the original wording, add no commentary. Passages are kept if they concern services, data types and categories, transparency, dataset offerings, monetisation, clients and partners, contact information or technical/business details. Marketing fluff, news and blogs, careers, policies, navigation and header/footer text are dropped.
-3. **Merging.** The filtered chunks are joined back together. If the model returns nothing for a chunk, the first 1,000 characters of that chunk are kept as a fallback so no part of the site silently disappears.
+1. **Segmentation** (no LLM). Each page is cleaned lightly (images removed, links reduced to their text, blank lines tidied; headings and line breaks are kept) and cut into passages of at most 2,000 characters at heading and paragraph boundaries. Every passage gets a stable ID such as `P03-S012` (page 3, passage 12) and remembers its page URL, title and heading path. Blocks that already occurred on an earlier page (menus, footers, cookie notices) and tiny fragments (`Home`) are dropped, so a repeated text is attributed to the first page that contains it.
+2. **Selection.** The passages of a company are sent to DeepSeek in batches of about 20,000 characters. The model returns `{"keep": [{"id": "P03-S012", "score": 3}, …]}` – the IDs of passages that describe services, data, participants, access, governance or the business model, with a relevance score from 1 to 3. If a response cannot be used, the whole batch is kept (nothing silently disappears).
+3. **Budget.** If the selected passages exceed `MAX_SELECTED_CHARS` (default 40,000 characters), the lowest-scoring passages are dropped first; ties are resolved in favour of earlier passages. The remaining passages keep their document order.
 
-Requests are retried up to three times with exponential backoff (rate-limit aware) and spaced one second apart.
+**Output** (`passages.jsonl`, one line per passage – *all* passages are kept, with `selected` marking the ones the classifier will see):
 
-**Output** (`slimmed_text_data.csv`): the identity columns plus `original_length`, `slimmed_length`, `slimmed_text` and `chunking_method`.
+| Field | Meaning |
+|-------|---------|
+| `company_name`, `company_url` | identity of the organisation |
+| `passage_id` | e.g. `P03-S012`, unique within a company |
+| `page_url`, `page_title`, `heading` | where the passage comes from |
+| `text` | the passage text, exactly what the models see |
+| `selected`, `score` | result of the selection |
 
----
-
-## Stage 3 – Summarizing
-
-**Code:** [`health_analyzer/summarizer.py`](health_analyzer/summarizer.py) · **CLI:** `python main.py summarize` · **Script:** `run_summarizer.py`
-
-Slimmed text can still be long and repetitive (several pages that all describe the same platform). Summarizing condenses it into a compact, continuous text that preserves what the taxonomy needs.
-
-1. **Semantic chunking.** Instead of cutting at fixed sizes, LangChain's `SemanticChunker` embeds the sentences and starts a new chunk where the meaning shifts most (percentile breakpoint at 98). Embeddings come from OpenAI (default, fast) or from a local Ollama model (`--use-ollama-embeddings`, slower).
-2. **Chunk summaries.** Each chunk is summarised by an LLM – either OpenAI or a local **Ollama** model (`--ollama`) – into continuous prose of under 2,000 characters (`temperature 0.3`). The prompt forbids inventing information and tells the model to summarise *only* the given segment, not the company as a whole, because the segments are recombined afterwards.
-3. **Combining.** The chunk summaries are concatenated. If the result still exceeds 40,000 characters, a final meta-summary pass condenses it.
-
-Choosing providers:
-
-```powershell
-# OpenAI embeddings + local summarizer
-python run_summarizer.py outputs/slimmed.csv -o outputs/summarized.csv --ollama --ollama-model "granite3.3:8b" --api-key $env:OPENAI_API_KEY --use-openai-embeddings
-
-# Fully local
-python run_summarizer.py outputs/slimmed.csv -o outputs/summarized.csv --ollama --ollama-model "granite3.3:8b" --use-ollama-embeddings
-
-# Fully OpenAI
-python run_summarizer.py outputs/slimmed.csv -o outputs/summarized.csv --openai --api-key $env:OPENAI_API_KEY --use-openai-embeddings
-```
-
-**Output** (`summarized_text_data.csv`): identity columns, `slimmed_length`, `summarized_length`, **`summarized_text`**, and provenance columns (`chunking_method`, `llm_provider`, `llm_model`, `embedding_provider`) so every row records how it was produced.
+A company without any passage is written as a single record with an empty `passage_id`, so it still appears (as an `ERROR: No valid content` row) in the result tables.
 
 ---
 
-## Stage 4 – Running the taxonomy classes
+## Stage 3 – Running the taxonomy classes
 
 **Code:** [`taxonomy_base.py`](health_analyzer/taxonomy_base.py), [`analyzer_value_creation.py`](health_analyzer/analyzer_value_creation.py), [`analyzer_value_delivery.py`](health_analyzer/analyzer_value_delivery.py), [`analyzer_value_capture.py`](health_analyzer/analyzer_value_capture.py), [`taxonomy_combiner.py`](health_analyzer/taxonomy_combiner.py) · **CLI:** `python main.py analyze-value`
 
@@ -200,7 +183,7 @@ python run_summarizer.py outputs/slimmed.csv -o outputs/summarized.csv --openai 
 The three taxonomy parts are thin subclasses of one shared base class, so the prompts, parsing and validation cannot drift apart:
 
 ```
-TaxonomyAnalyzer                      taxonomy_base.py   – prompt, API call, parsing, evidence checks, CSV export
+TaxonomyAnalyzer                      taxonomy_base.py   – prompt, API call, parsing, evidence verification, CSV export
 ├── ValueCreationAnalyzer             analyzer_value_creation.py   – 2 intermediary fields + 7 dimensions
 ├── ValueDeliveryAnalyzer             analyzer_value_delivery.py   – 11 dimensions
 └── ValueCaptureAnalyzer              analyzer_value_capture.py    – 5 dimensions
@@ -211,12 +194,14 @@ A subclass only declares its `fields`, a list of `FieldSpec` objects. A `FieldSp
 
 ### What happens for one company
 
-1. **Prompt assembly.** One prompt per company *per analyzer* contains: general instructions, the evidence rules, one block per field (definition plus numbered characteristics with descriptions), the required JSON shape, the organisation name and the `summarized_text`. All fields of an analyzer are answered in a single call.
+1. **Prompt assembly.** One prompt per company *per analyzer* contains: general instructions, the evidence rules, one block per field (definition plus numbered characteristics with descriptions), the required JSON shape, the organisation name and the selected passages, grouped by page (`=== PAGE: <url> | <title> ===`, then `[P03-S012] passage text`). All fields of an analyzer are answered in a single call.
 2. **Model call.** DeepSeek v4 Flash (`deepseek-v4-flash-0731`) is called through the OpenAI-compatible Academic Cloud endpoint with `temperature 0.1` and a large token budget (50,000) that leaves room for the model's internal reasoning before the JSON answer. Failed or empty responses are retried up to three times with exponential backoff. One second is waited between companies.
-3. **Parsing.** The JSON object is extracted from the response. For each field there is an answer key and a companion `<field>_evidence` key.
+3. **Parsing.** The JSON object is extracted from the response. For each field there is an answer key and a companion `<field>_evidence` key whose value is a list of `{"label", "passage_id", "quote"}` objects – at least one per returned label.
 4. **Normalisation.** Labels are split on `;`, de-duplicated and put in the order in which they are listed in the taxonomy. Labels that are not part of the taxonomy are kept but logged as warnings; fields that should have exactly one label log a warning if the model returned several.
-5. **Evidence enforcement.** Evidence is mandatory. If a field has a real answer but **no** supporting excerpt, the answer is replaced by the field's fallback (`Insufficient information`, or `Unclear` for the two intermediary fields) – an unsupported answer is discarded rather than trusted. Excerpts are also checked against the input text; any excerpt that does not appear verbatim (after whitespace and case normalisation) is logged as a warning, which makes hallucinated quotes easy to find.
-6. **Export.** Results are written as `Company Name, URL, <field>, <field> (Evidence), …`.
+5. **Quote verification.** Every quote is looked up in the passages (case-, punctuation-, markdown- and whitespace-insensitive, whole words only; `...` may join parts of one passage). The quote is accepted if it is found in the cited passage (`exact`) or – if the model cited the wrong ID – in another passage, in which case the ID and page URL are corrected (`other_passage`). The page URL of the passage that contains the quote is attached to it.
+6. **Repair.** Quotes that cannot be found but cite an existing passage get one repair attempt: a single extra call per company and analyzer asks the model to copy a supporting excerpt from exactly that passage (or to say that there is none). Repaired quotes are verified again.
+7. **Evidence enforcement.** A label is kept only if at least one of its quotes was found. Labels without a verifiable quote are dropped (and logged); if no label remains, the answer becomes the field's fallback (`Insufficient information`, or `Unclear` for the two intermediary fields). A hallucinated quote can therefore never support an answer.
+8. **Export.** See [The output tables](#the-output-tables).
 
 If a company has no usable text or the API call fails, the row is written with `Unknown` values and an `ERROR: …` message in the first column, so one failing company never aborts a batch.
 
@@ -227,25 +212,25 @@ If a company has no usable text or the API call fails, the row is written with `
 - Use only the listed labels, spelled exactly as shown, so outputs can be aggregated and clustered.
 - Return all supported labels separated by `; ` where several apply, or exactly one label where the dimension asks for one.
 - If the text does not allow a decision, return `Insufficient information`.
-- Give 1–3 verbatim excerpts (max. 25 words each) as evidence.
+- For every returned label give 1–3 verbatim excerpts (max. 25 words each) as evidence, each with the ID of the passage it is copied from.
 
 ### Running the analyzers
 
 All three at once, plus the combined table (this is what `analyze-value` does):
 
 ```powershell
-python main.py analyze-value outputs/summarized.csv -d outputs -p batch1
-# equivalent: python -m health_analyzer.taxonomy_combiner run outputs/summarized.csv -d outputs -p batch1
+python main.py analyze-value outputs/passages.jsonl -d outputs -p batch1
+# equivalent: python -m health_analyzer.taxonomy_combiner run outputs/passages.jsonl -d outputs -p batch1
 ```
 
-Each table is saved as soon as its analyzer has finished, so a failure in the third analyzer does not lose the first two.
+Each table (and its evidence table) is saved as soon as its analyzer has finished, so a failure in the third analyzer does not lose the first two.
 
 A single analyzer:
 
 ```powershell
-python -m health_analyzer.analyzer_value_creation outputs/summarized.csv -o outputs/creation.csv
-python -m health_analyzer.analyzer_value_delivery outputs/summarized.csv -o outputs/delivery.csv
-python -m health_analyzer.analyzer_value_capture  outputs/summarized.csv -o outputs/capture.csv
+python -m health_analyzer.analyzer_value_creation outputs/passages.jsonl -o outputs/creation.csv
+python -m health_analyzer.analyzer_value_delivery outputs/passages.jsonl -o outputs/delivery.csv
+python -m health_analyzer.analyzer_value_capture  outputs/passages.jsonl -o outputs/capture.csv
 ```
 
 Merge result tables that already exist:
@@ -260,15 +245,47 @@ From Python:
 
 ```python
 from health_analyzer.analyzer_value_creation import ValueCreationAnalyzer
+from health_analyzer.passages import load_company_passages
 from health_analyzer.taxonomy_combiner import run_combined_analysis_pipeline
 
-paths = run_combined_analysis_pipeline("outputs/summarized.csv", output_dir="outputs", prefix="batch1")
-print(paths["combined"])
+paths = run_combined_analysis_pipeline("outputs/passages.jsonl", output_dir="outputs", prefix="batch1")
+print(paths["combined"], paths["evidence"])
 
-analyzer = ValueCreationAnalyzer()
-result = analyzer.analyze_company("Example Org", "https://example.org", "summarized website text …")
+company = load_company_passages("outputs/passages.jsonl")[0]
+result = ValueCreationAnalyzer().analyze_company(company["company_name"], company["url"], company["passages"])
 print(result.values["value_creation_logic"], "|", result.values["value_creation_logic_evidence"])
+for item in result.evidence:                      # one entry per verified quote
+    print(item.field, item.label, item.page_url, item.quote)
 ```
+
+---
+
+## The output tables
+
+**Result tables** (`*_value_creation.csv`, `*_value_delivery.csv`, `*_value_capture.csv`, `*_value_combined.csv`) – one row per company, `Company Name, URL`, then for every field the label(s) and an `(Evidence)` column. The evidence cell holds the verified quotes, each followed by its page URL; if several labels are returned, every quote is prefixed with the label it supports:
+
+```
+Revenue Model                Subscription / membership; Licensing (per-dataset)
+Revenue Model (Evidence)     Subscription / membership: "Universities pay an annual subscription" (https://acme.example/pricing) | Licensing (per-dataset): "charged per dataset licence" (https://acme.example/pricing)
+```
+
+An evidence cell of `None` means the answer is `Insufficient information` (or `Unclear`) or that no quote could be verified.
+
+**Evidence tables** (`*_evidence.csv`, and `*_value_evidence.csv` for all three parts together) – one row per quote, convenient for filtering and for spot checks in Excel:
+
+| Column | Meaning |
+|--------|---------|
+| `Company Name`, `Company URL` | the organisation |
+| `Taxonomy Part` | `value creation`, `value delivery` or `value capture` |
+| `Field`, `Label` | the field and the label the quote supports |
+| `Quote` | the excerpt, as returned by the model and found in the text |
+| `Page URL`, `Page Title` | the page the quote was found on |
+| `Passage ID` | the passage in `passages.jsonl` (`text` shows the full surrounding passage) |
+| `Match` | `exact` (found in the cited passage) or `other_passage` (the model cited the wrong passage; corrected) |
+
+All CSV files are written as UTF-8 with a byte order mark, so Excel displays umlauts and other special characters correctly. The intermediate `pages.jsonl` / `passages.jsonl` are not meant for Excel: single pages and passages exceed its 32,767-character cell limit.
+
+**What the check proves.** A quote is guaranteed to occur in the stored website text, on the stated page, at the time of the crawl. It does not prove that the quote *supports* the label – that is what the evidence tables are for when you spot-check results. Pages can change after the crawl; `pages.jsonl` keeps the text and the crawl timestamp the quotes were checked against.
 
 ---
 
@@ -327,15 +344,15 @@ All settings live in [`health_analyzer/config.py`](health_analyzer/config.py) an
 | Variable | Default | Used by |
 |----------|---------|---------|
 | `FIRECRAWL_API_KEY` | – | crawl |
-| `OPENAI_API_KEY` | – | slim, summarize, OpenAI embeddings |
-| `OPENAI_BASE_URL` | `https://api.openai.com/v1` | slim, summarize (any OpenAI-compatible endpoint) |
-| `OPENAI_MODEL` | `gpt-3.5-turbo` | slim, summarize |
-| `USE_OLLAMA` | `false` | summarize (`run-all`) |
-| `OLLAMA_BASE_URL` / `OLLAMA_MODEL` | `http://localhost:11434` / `gemma2:27b` | summarize, Ollama embeddings |
-| `ACADEMIC_CLOUD_API_KEY` | – | taxonomy analysis |
-| `ACADEMIC_CLOUD_BASE_URL` | `https://chat-ai.academiccloud.de/v1` | taxonomy analysis |
+| `ACADEMIC_CLOUD_API_KEY` | – | passage selection, taxonomy analysis |
+| `ACADEMIC_CLOUD_BASE_URL` | `https://chat-ai.academiccloud.de/v1` | passage selection, taxonomy analysis |
+| `ACADEMIC_CLOUD_MODEL` | `deepseek-v4-flash-0731` | passage selection, taxonomy analysis |
 | `MAX_PAGES_PER_COMPANY` | `35` | crawl |
+| `MAX_SELECTED_CHARS` | `40000` | selection: text per company passed to the classifier |
+| `SELECTION_BATCH_CHARS` | `20000` | selection: passage text per model call |
+| `SELECTION_MAX_TOKENS` | `20000` | selection: token budget per call (covers hidden reasoning) |
 | `OUTPUT_DIR` | `output` | default location of all result files |
+| `OPENAI_API_KEY`, `OPENAI_BASE_URL`, `OPENAI_MODEL`, `USE_OLLAMA`, `OLLAMA_BASE_URL`, `OLLAMA_MODEL` | – | [legacy route](#legacy-slim--summarize-route) only |
 
 `python main.py config-info` prints the active values.
 
@@ -345,26 +362,30 @@ All settings live in [`health_analyzer/config.py`](health_analyzer/config.py) an
 
 ```
 .
-├── main.py                       CLI entry point (crawl / slim / summarize / analyze-value / run-all / …)
+├── main.py                       CLI entry point (crawl / select / analyze-value / run-all / …)
 ├── run_crawler.py                standalone stage 1
-├── run_slimmer.py                standalone stage 2
-├── run_summarizer.py             standalone stage 3
+├── run_slimmer.py                legacy slim stage (see below)
+├── run_summarizer.py             legacy summarize stage (see below)
 ├── requirements.txt
 ├── health_analyzer/
 │   ├── cli.py                    click commands
 │   ├── config.py                 settings (env / .env)
 │   ├── models.py                 CompanyData, CrawlResult
-│   ├── utils.py                  logging, CSV helpers, text cleaning
-│   ├── crawler.py                stage 1 – Firecrawl crawl
-│   ├── slimmer.py                stage 2 – extractive slimming
-│   ├── summarizer.py             stage 3 – semantic chunking + summaries
-│   ├── taxonomy_base.py          stage 4 – shared TaxonomyAnalyzer, FieldSpec, prompt + evidence logic
+│   ├── utils.py                  logging, CSV helpers
+│   ├── llm.py                    Academic Cloud client + chat call with retries
+│   ├── crawler.py                stage 1 – Firecrawl crawl → pages.jsonl
+│   ├── passages.py               Passage, segmentation, JSONL I/O, quote lookup (PassageIndex)
+│   ├── selector.py               stage 2 – passage selection → passages.jsonl
+│   ├── taxonomy_base.py          stage 3 – shared TaxonomyAnalyzer, FieldSpec, prompt, quote verification, export
 │   ├── analyzer_value_creation.py
 │   ├── analyzer_value_delivery.py
 │   ├── analyzer_value_capture.py
-│   └── taxonomy_combiner.py      run all three analyzers and merge their tables
+│   ├── taxonomy_combiner.py      run all three analyzers and merge their tables
+│   ├── slimmer.py                legacy
+│   └── summarizer.py             legacy
+├── tests/                        offline tests (fake LLM)
 ├── input/                        sample input lists and test batches
-└── outputs/                      sample intermediate and result tables
+└── outputs/                      sample intermediate and result tables (older runs, without page URLs)
 ```
 
 ---
@@ -377,9 +398,28 @@ All settings live in [`health_analyzer/config.py`](health_analyzer/config.py) an
 
 ---
 
+## Tests
+
+The tests need no network access or API key; the language model is replaced by a scripted fake. They cover segmentation, quote lookup, the selection budget, evidence verification (corrected IDs, invented quotes, repair) and the CSV exports:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+---
+
+## Legacy slim / summarize route
+
+Earlier versions condensed the crawled text with `python main.py slim` and `python main.py summarize` (OpenAI / Ollama; see `slimmer.py`, `summarizer.py`) and classified the summary. These commands still work on CSV input, and `analyze-value` still accepts a CSV with a `summarized_text` column. **Evidence from this route cannot be traced to a page**: the summary is a paraphrase, so quotes are only checked against the summary and the page URL column shows the company's start URL. The tables in `outputs/` come from this route. Use `crawl → select → analyze-value` for traceable results.
+
+---
+
 ## Known limitations
 
-- **Evidence is checked, not proven.** Missing evidence downgrades an answer to the fallback label; excerpts that are not found verbatim are only logged as warnings. Review the logs and the evidence columns for important results.
+- **Evidence is checked, not proven.** A quote is verified to exist on the cited page, but not that it supports the label. Labels without a verifiable quote are dropped; spot-check the evidence tables for important results.
+- **Selection can miss passages.** The selection model decides what the classifier sees; relevant text that is not selected cannot support a label. `passages.jsonl` keeps all passages (with `selected`/`score`), so this can be inspected.
+- **Only crawled text is traceable.** Text that is rendered by JavaScript, inside images, or in PDFs may not be in the crawl; Firecrawl's coverage limits what can be cited.
+- **Pages change.** A page URL points to the live page; the text a quote was verified against is the stored copy in `pages.jsonl`.
 - **Single-source text.** Classifications reflect what the organisation says about itself on its own website. Absence of information yields `Insufficient information`, not "No".
 - **Crawling is slow by design** (45 s between companies) and depends on Firecrawl's coverage; JavaScript-heavy or login-protected sites may yield little text.
 - **LLM output is not fully deterministic**, even at low temperature. Re-running a batch can change borderline labels.

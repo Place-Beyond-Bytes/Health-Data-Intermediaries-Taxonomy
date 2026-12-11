@@ -5,6 +5,7 @@ __pycache__/
 # Secrets (config.py loads API keys from .env)
 .env
 .env.*
+!.env.example
 
 # Virtual environments
 .venv/
